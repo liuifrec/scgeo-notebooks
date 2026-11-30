@@ -56,11 +56,9 @@ The tested pre-release source commit is
 [683228b](https://github.com/liuifrec/scgeo/commit/683228b1c52808d3cc5df2de5f6e104932c29328).
 The maintainer's GSE211713 preview of that commit completed 33 plot comparisons,
 99/99 selected unchanged-source checks and zero collapsed-layout warnings.
-This preview used the old application source and a separate preview driver;
-the integrated notebook profile still requires full real-data execution.
+This preview used the old application source and a separate preview driver. The integrated 0.2.1 geometry and molecular notebooks subsequently completed on the workstation: 34 native plot bundles for GSE249479 and 83 for GSE211713. The recovered GSE280305 native notebook completed another 11. The [unified results gallery](../results/README.md) publishes 41 selected original native SVGs and their metadata. This is source-run validation, not a test of the distributed conda package.
 
-For candidate testing only, install into a fresh environment (not the
-published 0.2.0 environment), using:
+For exact reproduction of the validated source-run outputs, install into a fresh environment (not the pinned 0.2.0 tutorial environment), using:
 
 ```bash
 python -m pip install "scgeo[scanpy,notebook] @ git+https://github.com/liuifrec/scgeo.git@683228b1c52808d3cc5df2de5f6e104932c29328" nbformat nbclient ipykernel
@@ -71,9 +69,7 @@ python scripts/execute_scgeo_v020_applications.py --version 0.2.1 --kernel scgeo
 ```
 
 For interactive notebooks set `SCGEO_APPLICATION_VERSION=0.2.1` before
-launching Jupyter. When using the eventual published wheel, unset
-`SCGEO_APPLICATION_EXPECTED_SHA`; do not claim a VCS commit for a wheel
-without separate release provenance. The profile uses adaptive compasses and
+launching Jupyter. The [Bioconda 0.2.1 update](https://github.com/bioconda/bioconda-recipes/pull/72261) has merged; check the [channel installation guide](https://github.com/liuifrec/scgeo/blob/main/docs/BIOCONDA.md) before choosing the native conda distribution. When using a wheel or conda distribution instead of the recorded Git source, unset `SCGEO_APPLICATION_EXPECTED_SHA` and record the actual distribution version, channel/build or artifact hash; do not claim a VCS commit without separate release provenance. The native gallery remains pinned to the exact tested source. The profile uses adaptive compasses and
 atlases, larger pies, stable category colors, shared heatmap/effect scales and
 PC1 axes within each declared hierarchy/contrast family. The abundance axis
 uses the maximum observed state fraction among all retained samples in that

@@ -95,8 +95,7 @@ python -m pip install "scgeo[scanpy,notebook]==0.2.0"
 ```
 
 See the [package installation guide](https://github.com/liuifrec/scgeo/blob/main/docs/INSTALLATION.md)
-for optional workflows and conda-managed environments. This repository is a
-collection of workflows, not an additional Python package to install.
+for optional workflows and conda-managed environments. The pinned 0.2.0 commands above preserve the original tutorial environment. The [Bioconda 0.2.1 recipe update](https://github.com/bioconda/bioconda-recipes/pull/72261) merged on 29 November 2026. Linux/macOS users can check the corresponding channel build and perform a fresh installation using the [ScGeo Bioconda status and verification guide](https://github.com/liuifrec/scgeo/blob/main/docs/BIOCONDA.md). Recipe acceptance is distinct from a verified installation of the distributed artifact. For exact reproduction of the 0.2.1 native gallery, retain the source commit and inputs specified in its application guides. This repository is a collection of workflows, not an additional Python package to install.
 
 For the new tutorial track, use its [separate environment and runner](notebooks/tutorials/v0.2.0/README.md). The runner verifies source snapshots and figure/table hashes, and preserves output-free source notebooks.
 
