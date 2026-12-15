@@ -1,0 +1,729 @@
+{
+  "status": "completed_aggregate_snapshot",
+  "files": [
+    {
+      "path": "analysis_summary.json",
+      "source": "analysis/analysis_summary.json",
+      "source_sha256": "19847f47a767fd500dad85c4806d2804dc0ca3e6be4cf8ec03fa8880c5b998ef",
+      "snapshot_sha256": "19847f47a767fd500dad85c4806d2804dc0ca3e6be4cf8ec03fa8880c5b998ef",
+      "bytes": 11281,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "application.executed.ipynb",
+      "source": "analysis/application.executed.ipynb",
+      "source_sha256": "7b1973764cfda52d05c9db96a7b48b011ba4ddec83f148b3348112476a9fb4dd",
+      "snapshot_sha256": "7b1973764cfda52d05c9db96a7b48b011ba4ddec83f148b3348112476a9fb4dd",
+      "bytes": 637258,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "complete_run_checksums.json",
+      "source": "analysis/checksums.json",
+      "source_sha256": "2cfafa0054dad3f9a529e95001c9aff53091aef0b78cb7db4c1c0d9adaa33b82",
+      "snapshot_sha256": "2cfafa0054dad3f9a529e95001c9aff53091aef0b78cb7db4c1c0d9adaa33b82",
+      "bytes": 17637,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "communication_candidate_samples.csv.gz",
+      "source": "analysis/communication_candidate_samples.csv.gz",
+      "source_sha256": "f33d37250a2498a4d15e714b334ac61c7c8e42e3f4ff3012a8c275d9d82ead85",
+      "snapshot_sha256": "f33d37250a2498a4d15e714b334ac61c7c8e42e3f4ff3012a8c275d9d82ead85",
+      "bytes": 4879180,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "communication_condition_contrasts.csv.gz",
+      "source": "analysis/communication_condition_contrasts.csv",
+      "source_sha256": "4471867c293fda82cb1ddb7455cae83756a484459359c22e7106abbd40d3e963",
+      "snapshot_sha256": "7669321540d592674f16b004d6c6234194f4add22293639c4dc7a1700fb4cf06",
+      "bytes": 79681,
+      "operation": "gzip_without_value_changes"
+    },
+    {
+      "path": "displayed_candidate_samples.csv",
+      "source": "analysis/displayed_candidate_samples.csv",
+      "source_sha256": "ea91d5e7eb598b74e1446571edfb2a62de2c5c72bd2757cbd8f6303debac827d",
+      "snapshot_sha256": "ea91d5e7eb598b74e1446571edfb2a62de2c5c72bd2757cbd8f6303debac827d",
+      "bytes": 151854,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "displayed_candidates.csv",
+      "source": "analysis/displayed_candidates.csv",
+      "source_sha256": "4d839381da7732d5b28d33a75160167e05d9556cbe3ca98cd12a20a0dedac85b",
+      "snapshot_sha256": "4d839381da7732d5b28d33a75160167e05d9556cbe3ca98cd12a20a0dedac85b",
+      "bytes": 5863,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "displayed_integrated_evidence.csv.gz",
+      "source": "analysis/displayed_integrated_evidence.csv.gz",
+      "source_sha256": "454043bedb7c221a2048e5de4a6fa419afb40c857acf367a9657fd3f9fa990ac",
+      "snapshot_sha256": "454043bedb7c221a2048e5de4a6fa419afb40c857acf367a9657fd3f9fa990ac",
+      "bytes": 19811,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "environment_verification.json",
+      "source": "analysis/environment_verification.json",
+      "source_sha256": "efbc3591e4aec6bf62414aca5a7c6c1f3a904fca6d06ff6e8747ab6cca5b4ae7",
+      "snapshot_sha256": "efbc3591e4aec6bf62414aca5a7c6c1f3a904fca6d06ff6e8747ab6cca5b4ae7",
+      "bytes": 11715,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "evidence_join_audit.json",
+      "source": "analysis/evidence_join_audit.json",
+      "source_sha256": "e14b7c204b689be94e941d140e1978179ab4722ddac6876e351f57ad7ddb86cd",
+      "snapshot_sha256": "e14b7c204b689be94e941d140e1978179ab4722ddac6876e351f57ad7ddb86cd",
+      "bytes": 578,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "execution_receipt.json",
+      "source": "analysis/execution_receipt.json",
+      "source_sha256": "073064c30eab67980c16e1970d8fc1808c96392c2850119a58193f6756ef98fe",
+      "snapshot_sha256": "073064c30eab67980c16e1970d8fc1808c96392c2850119a58193f6756ef98fe",
+      "bytes": 3585,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "gene_contributions.csv.gz",
+      "source": "analysis/gene_contributions.csv.gz",
+      "source_sha256": "263d73d9dd285ec0a784a8b61a4b8617c0feb9ec80609a12bc65d687f4a3cddf",
+      "snapshot_sha256": "263d73d9dd285ec0a784a8b61a4b8617c0feb9ec80609a12bc65d687f4a3cddf",
+      "bytes": 1036873,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "integrated_evidence.csv.gz",
+      "source": "analysis/integrated_evidence.csv.gz",
+      "source_sha256": "cb4e50db1392efa850cc733232dc9fd2e2641e462f810b3182eaa1989921fddc",
+      "snapshot_sha256": "cb4e50db1392efa850cc733232dc9fd2e2641e462f810b3182eaa1989921fddc",
+      "bytes": 7608688,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "interaction_program_links.csv.gz",
+      "source": "analysis/interaction_program_links.csv",
+      "source_sha256": "11ac8077a97356208d971ca9fd2ca48ab51fd810cf49b862bd91fc06719f4b16",
+      "snapshot_sha256": "9bedc9ba145f2486320774d5b77d47883027a869f7e03360d7c387e353bd2712",
+      "bytes": 14822,
+      "operation": "gzip_without_value_changes"
+    },
+    {
+      "path": "mapping_audit.json",
+      "source": "analysis/mapping_audit.json",
+      "source_sha256": "c62969d807fb3ba6150a36e0569a52d81e4e2028eb1514c15dfccd859c52e48c",
+      "snapshot_sha256": "c62969d807fb3ba6150a36e0569a52d81e4e2028eb1514c15dfccd859c52e48c",
+      "bytes": 1036,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "molecular_accounting_summary.csv",
+      "source": "analysis/molecular_accounting_summary.csv",
+      "source_sha256": "6efb1236f4b68cd9dad46f1b27e323aa3f896ba53132a6d84f82bdb6309b3cb6",
+      "snapshot_sha256": "6efb1236f4b68cd9dad46f1b27e323aa3f896ba53132a6d84f82bdb6309b3cb6",
+      "bytes": 288,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "population_coverage.csv",
+      "source": "analysis/population_coverage.csv",
+      "source_sha256": "5abfc76271d9b90ac5596aeed2176eb67f04cad92d490306c18111b2a48a9dc0",
+      "snapshot_sha256": "5abfc76271d9b90ac5596aeed2176eb67f04cad92d490306c18111b2a48a9dc0",
+      "bytes": 6222,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "program_contrasts.csv",
+      "source": "analysis/program_contrasts.csv",
+      "source_sha256": "4ead30c890bb7f9d411d6edb3ad6ff1b39b85a9a72d99a3b29d74fb243dfcaef",
+      "snapshot_sha256": "4ead30c890bb7f9d411d6edb3ad6ff1b39b85a9a72d99a3b29d74fb243dfcaef",
+      "bytes": 2424,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "program_contributions.csv",
+      "source": "analysis/program_contributions.csv",
+      "source_sha256": "aebaff5b69abe23ff5d9556b924eca18560fd4057a98eef9c340e21418e6e31c",
+      "snapshot_sha256": "aebaff5b69abe23ff5d9556b924eca18560fd4057a98eef9c340e21418e6e31c",
+      "bytes": 338,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "program_membership.csv",
+      "source": "analysis/program_membership.csv",
+      "source_sha256": "bcc7381fdca5c59aab2ad69aaf9e46638d71fee73e0f8503d6f6cc07b3bb947b",
+      "snapshot_sha256": "bcc7381fdca5c59aab2ad69aaf9e46638d71fee73e0f8503d6f6cc07b3bb947b",
+      "bytes": 1974,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "receiver_specificity_audit.json",
+      "source": "analysis/receiver_specificity_audit.json",
+      "source_sha256": "3eacc08bdf7aa6548e64a4e079d515a31204674f7c9c0e17ef16ad3a47fa5c32",
+      "snapshot_sha256": "3eacc08bdf7aa6548e64a4e079d515a31204674f7c9c0e17ef16ad3a47fa5c32",
+      "bytes": 28412,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "receiver_specificity_coverage.csv",
+      "source": "analysis/receiver_specificity_coverage.csv",
+      "source_sha256": "386a6b25cdb02b4a938e75b28b21e736cc901e36d6f5214b1f0375f719ecda4c",
+      "snapshot_sha256": "386a6b25cdb02b4a938e75b28b21e736cc901e36d6f5214b1f0375f719ecda4c",
+      "bytes": 5396,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "receiver_specificity_high_confidence_geometry.csv",
+      "source": "analysis/receiver_specificity_high_confidence_geometry.csv",
+      "source_sha256": "c46052aade9429ce02c0f06a4143a00e5fdb14d1c863f64f21628b7c644732d1",
+      "snapshot_sha256": "c46052aade9429ce02c0f06a4143a00e5fdb14d1c863f64f21628b7c644732d1",
+      "bytes": 712,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "receiver_specificity_high_confidence_program_contrasts.csv",
+      "source": "analysis/receiver_specificity_high_confidence_program_contrasts.csv",
+      "source_sha256": "8025a67d07056a88abfa3c4ff1b4c550e0d1501147fcf4ded52b545383855dd9",
+      "snapshot_sha256": "8025a67d07056a88abfa3c4ff1b4c550e0d1501147fcf4ded52b545383855dd9",
+      "bytes": 1012,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "receiver_specificity_high_confidence_sample_centers.csv",
+      "source": "analysis/receiver_specificity_high_confidence_sample_centers.csv",
+      "source_sha256": "1d3deeb19e8623e15d661a9f4d25f6f481e34c82d3b889ef980a9008913f1c23",
+      "snapshot_sha256": "1d3deeb19e8623e15d661a9f4d25f6f481e34c82d3b889ef980a9008913f1c23",
+      "bytes": 35514,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "receiver_specificity_high_confidence_sample_programs.csv",
+      "source": "analysis/receiver_specificity_high_confidence_sample_programs.csv",
+      "source_sha256": "7d1281210a93785edc35d66d0cba0d574f308d1cc842b65a754e8953d5620c0b",
+      "snapshot_sha256": "7d1281210a93785edc35d66d0cba0d574f308d1cc842b65a754e8953d5620c0b",
+      "bytes": 4130,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "receiver_specificity_lineages.csv",
+      "source": "analysis/receiver_specificity_lineages.csv",
+      "source_sha256": "228d0286b93d467e3a3383e5be99bbcb5f20c507ace1a8e78c405347ff22de70",
+      "snapshot_sha256": "228d0286b93d467e3a3383e5be99bbcb5f20c507ace1a8e78c405347ff22de70",
+      "bytes": 51096,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "receiver_specificity_markers.csv.gz",
+      "source": "analysis/receiver_specificity_markers.csv",
+      "source_sha256": "60ebe10cecef76b629a1aa8533c123ebaa6861feb80cfe5c02ebc3a92c69c6bb",
+      "snapshot_sha256": "6720b6562edb9654bc1fe6bbe7702741dd152855a7b3c2cffe6f2012a11f32af",
+      "bytes": 25711,
+      "operation": "gzip_without_value_changes"
+    },
+    {
+      "path": "receiver_specificity_refined_composition.csv",
+      "source": "analysis/receiver_specificity_refined_composition.csv",
+      "source_sha256": "c371a6ce8ed13a024b89ec5d09dca560cc70399d71532e23750c6cd4b2a56010",
+      "snapshot_sha256": "c371a6ce8ed13a024b89ec5d09dca560cc70399d71532e23750c6cd4b2a56010",
+      "bytes": 17630,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "refined_composition.csv",
+      "source": "analysis/refined_composition.csv",
+      "source_sha256": "9bdcd0210c1e47763a7e3a67a513655276bd97ce9c7cfbda7fce2c7a70310a55",
+      "snapshot_sha256": "9bdcd0210c1e47763a7e3a67a513655276bd97ce9c7cfbda7fce2c7a70310a55",
+      "bytes": 15313,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "representation_estimator_sensitivity.csv",
+      "source": "analysis/representation_estimator_sensitivity.csv",
+      "source_sha256": "d73dc772438e657b6c90294e680da0d40681c5cc80bfce611dbe674fc1280bb3",
+      "snapshot_sha256": "d73dc772438e657b6c90294e680da0d40681c5cc80bfce611dbe674fc1280bb3",
+      "bytes": 2222,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "sample_centers.csv",
+      "source": "analysis/sample_centers.csv",
+      "source_sha256": "98c0c72e672964caa2c61c260f5384df893fd448637076ec86f3b32b0fc72e45",
+      "snapshot_sha256": "98c0c72e672964caa2c61c260f5384df893fd448637076ec86f3b32b0fc72e45",
+      "bytes": 118155,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "sample_contrasts.csv",
+      "source": "analysis/sample_contrasts.csv",
+      "source_sha256": "c4d8e5296f92bf9782e57a7754e26003ec8ec2741add555ae84d10bda81e56e6",
+      "snapshot_sha256": "c4d8e5296f92bf9782e57a7754e26003ec8ec2741add555ae84d10bda81e56e6",
+      "bytes": 784,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "sample_programs.csv",
+      "source": "analysis/sample_programs.csv",
+      "source_sha256": "2c8e100c181d59e3d2fa608169851202339bea16b2d8673b70080b3602500ed9",
+      "snapshot_sha256": "2c8e100c181d59e3d2fa608169851202339bea16b2d8673b70080b3602500ed9",
+      "bytes": 22061,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "state_effects.csv",
+      "source": "analysis/state_effects.csv",
+      "source_sha256": "66cba78f8464160493f8fd9d7df890eef9fcd4e8764d3be9534297af714b6765",
+      "snapshot_sha256": "66cba78f8464160493f8fd9d7df890eef9fcd4e8764d3be9534297af714b6765",
+      "bytes": 1527,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/communication_candidates.pdf",
+      "source": "analysis/figures/communication_candidates.pdf",
+      "source_sha256": "47b34a983c14799e529c0ee71da2b445d07df06cbb97947f2a1eb5654f84bd12",
+      "snapshot_sha256": "47b34a983c14799e529c0ee71da2b445d07df06cbb97947f2a1eb5654f84bd12",
+      "bytes": 48565,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/communication_candidates.png",
+      "source": "analysis/figures/communication_candidates.png",
+      "source_sha256": "70c797ecab8aa68997a86f1fe5f44a409f0371f5cd2f02b6b81cdbc84621c2c2",
+      "snapshot_sha256": "70c797ecab8aa68997a86f1fe5f44a409f0371f5cd2f02b6b81cdbc84621c2c2",
+      "bytes": 208365,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/communication_candidates.svg",
+      "source": "analysis/figures/communication_candidates.svg",
+      "source_sha256": "ea7a8006cfe221d96f0fc7ba3cfdbc03b2938c97f6d1441b4da77d37890ac73f",
+      "snapshot_sha256": "ea7a8006cfe221d96f0fc7ba3cfdbc03b2938c97f6d1441b4da77d37890ac73f",
+      "bytes": 38707,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/receiver_programs.pdf",
+      "source": "analysis/figures/receiver_programs.pdf",
+      "source_sha256": "c4d8bafa9015cbf76208b5b119d028bf7d08e52743135dd9197f1576ba3ea072",
+      "snapshot_sha256": "c4d8bafa9015cbf76208b5b119d028bf7d08e52743135dd9197f1576ba3ea072",
+      "bytes": 17781,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/receiver_programs.png",
+      "source": "analysis/figures/receiver_programs.png",
+      "source_sha256": "b1faa3b7cb7275704db1fac1749e760eb6d563ba604d2906b7b82f55ddcf1f17",
+      "snapshot_sha256": "b1faa3b7cb7275704db1fac1749e760eb6d563ba604d2906b7b82f55ddcf1f17",
+      "bytes": 79937,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/receiver_programs.svg",
+      "source": "analysis/figures/receiver_programs.svg",
+      "source_sha256": "f0a2ca9c23e1f6b8803da9932c448543e515d4088b9c5df32b9c4367d565b49d",
+      "snapshot_sha256": "f0a2ca9c23e1f6b8803da9932c448543e515d4088b9c5df32b9c4367d565b49d",
+      "bytes": 18711,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/state_geometry.pdf",
+      "source": "analysis/figures/state_geometry.pdf",
+      "source_sha256": "44ef78b2702a3a2402011f8c57b1c368dae641ea6e109762578ad91f99f3912d",
+      "snapshot_sha256": "44ef78b2702a3a2402011f8c57b1c368dae641ea6e109762578ad91f99f3912d",
+      "bytes": 17568,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/state_geometry.png",
+      "source": "analysis/figures/state_geometry.png",
+      "source_sha256": "a579f3d6d400cfb56c9f60200ed02b5e4ff9535c3e657d5e5395d296bea1059c",
+      "snapshot_sha256": "a579f3d6d400cfb56c9f60200ed02b5e4ff9535c3e657d5e5395d296bea1059c",
+      "bytes": 92625,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "figures/state_geometry.svg",
+      "source": "analysis/figures/state_geometry.svg",
+      "source_sha256": "236dd6d871ee5815975c7f6b7fd3a19bffee8e9052a1ec04bb1cbd85ba143bcd",
+      "snapshot_sha256": "236dd6d871ee5815975c7f6b7fd3a19bffee8e9052a1ec04bb1cbd85ba143bcd",
+      "bytes": 25596,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/run_provenance.json",
+      "source": "analysis/cellphonedb/run_provenance.json",
+      "source_sha256": "33bcc3a93273e64e37be331d2176a6601af3548a429e6b93592b44827513dd1a",
+      "snapshot_sha256": "33bcc3a93273e64e37be331d2176a6601af3548a429e6b93592b44827513dd1a",
+      "bytes": 9078,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/protein_orthology_mapping_audit.csv",
+      "source": "analysis/cellphonedb/protein_orthology_mapping_audit.csv",
+      "source_sha256": "b6674cdab2210a7ece40f322f9ba03172e7088c0d54111215d60d944b5f5ea86",
+      "snapshot_sha256": "b6674cdab2210a7ece40f322f9ba03172e7088c0d54111215d60d944b5f5ea86",
+      "bytes": 140671,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/native_input_feature_map.csv",
+      "source": "analysis/cellphonedb/native_input_feature_map.csv",
+      "source_sha256": "cbc86bd3a3921dd0de0ccaba3d7d6e710b83ff2738463c0edd6e36b6c321b88a",
+      "snapshot_sha256": "cbc86bd3a3921dd0de0ccaba3d7d6e710b83ff2738463c0edd6e36b6c321b88a",
+      "bytes": 111319,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/directional_protein_interaction_universe.csv.gz",
+      "source": "analysis/cellphonedb/directional_protein_interaction_universe.csv",
+      "source_sha256": "a10fbcc000a6927defcbb0d9ec52a855bb7105086d87770ebe309f3b3e8525d7",
+      "snapshot_sha256": "861f93f5acf8c0bf747a03592639bc6d88be92d7c1d791b9dcb7556f49518ed3",
+      "bytes": 48801,
+      "operation": "gzip_without_value_changes"
+    },
+    {
+      "path": "cellphonedb/GSM6499593/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499593/import_provenance.json",
+      "source_sha256": "f247f3e668255c3a823dbc56226b438c6c087484e58be7835c2d1ca85c8fd247",
+      "snapshot_sha256": "f247f3e668255c3a823dbc56226b438c6c087484e58be7835c2d1ca85c8fd247",
+      "bytes": 2500,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499593/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499593/mean_comparability_audit.json",
+      "source_sha256": "4007445da1f00185e206df4b6dfe8d8c969e1ce69e34fa78e05185f6438632f6",
+      "snapshot_sha256": "4007445da1f00185e206df4b6dfe8d8c969e1ce69e34fa78e05185f6438632f6",
+      "bytes": 598,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499593/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499593/native_reuse_receipt.json",
+      "source_sha256": "6ccbdb37a8b69eb8878748033441934261d47b7e556cd9f4d6667f29b4fc1f01",
+      "snapshot_sha256": "6ccbdb37a8b69eb8878748033441934261d47b7e556cd9f4d6667f29b4fc1f01",
+      "bytes": 2537,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499594/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499594/import_provenance.json",
+      "source_sha256": "f793b3f6dc87abfc71be1eb08d6beabfaab493a9270b71efbe5613d220267a4d",
+      "snapshot_sha256": "f793b3f6dc87abfc71be1eb08d6beabfaab493a9270b71efbe5613d220267a4d",
+      "bytes": 2500,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499594/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499594/mean_comparability_audit.json",
+      "source_sha256": "89a08d300f702f628ebe9f720274e9e03e3882c5118079b71c2b72776bc54759",
+      "snapshot_sha256": "89a08d300f702f628ebe9f720274e9e03e3882c5118079b71c2b72776bc54759",
+      "bytes": 596,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499594/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499594/native_reuse_receipt.json",
+      "source_sha256": "be47c58b9b110d9cb697e1ba4a39d46705116ae8261d36853221016fdfe49352",
+      "snapshot_sha256": "be47c58b9b110d9cb697e1ba4a39d46705116ae8261d36853221016fdfe49352",
+      "bytes": 2537,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499595/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499595/import_provenance.json",
+      "source_sha256": "66b020e60b2eeb8ad15fab15f4a56ab32607f089d7e302388c7e52ca5e5b7718",
+      "snapshot_sha256": "66b020e60b2eeb8ad15fab15f4a56ab32607f089d7e302388c7e52ca5e5b7718",
+      "bytes": 2500,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499595/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499595/mean_comparability_audit.json",
+      "source_sha256": "83e206b5e8de48b5575c3c06e7e76ed74ea736f7284caf80cf0ba63a10c0f7ce",
+      "snapshot_sha256": "83e206b5e8de48b5575c3c06e7e76ed74ea736f7284caf80cf0ba63a10c0f7ce",
+      "bytes": 597,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499595/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499595/native_reuse_receipt.json",
+      "source_sha256": "491869ae467175a6dfd94d7c137244dfc37c39a8b14a027a2fec45aa4b309675",
+      "snapshot_sha256": "491869ae467175a6dfd94d7c137244dfc37c39a8b14a027a2fec45aa4b309675",
+      "bytes": 2537,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499596/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499596/import_provenance.json",
+      "source_sha256": "b2f76fc802eed0ed104b6bc9a85bc563ee1ad7c006d19dcbd6853b0408a24942",
+      "snapshot_sha256": "b2f76fc802eed0ed104b6bc9a85bc563ee1ad7c006d19dcbd6853b0408a24942",
+      "bytes": 2500,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499596/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499596/mean_comparability_audit.json",
+      "source_sha256": "72c4865b478e1dac7821d378342b31fa60b5613dc30194d75f73b0b02b713076",
+      "snapshot_sha256": "72c4865b478e1dac7821d378342b31fa60b5613dc30194d75f73b0b02b713076",
+      "bytes": 598,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499596/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499596/native_reuse_receipt.json",
+      "source_sha256": "74e11470278d211997ad14bcbec844e8d5bb21b547a5017d9f129b587c19eab7",
+      "snapshot_sha256": "74e11470278d211997ad14bcbec844e8d5bb21b547a5017d9f129b587c19eab7",
+      "bytes": 2537,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499597/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499597/import_provenance.json",
+      "source_sha256": "41a3c591abfd6e18adfa5597f7b89d95659dc6ec163f93ad5123ce071bdd4262",
+      "snapshot_sha256": "41a3c591abfd6e18adfa5597f7b89d95659dc6ec163f93ad5123ce071bdd4262",
+      "bytes": 2500,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499597/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499597/mean_comparability_audit.json",
+      "source_sha256": "452882b6a3091b955d21892fc171206dbc1aab3fb8076b89f19ba6d55088e88f",
+      "snapshot_sha256": "452882b6a3091b955d21892fc171206dbc1aab3fb8076b89f19ba6d55088e88f",
+      "bytes": 597,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499597/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499597/native_reuse_receipt.json",
+      "source_sha256": "a316e3194ce4e1b5f891ee736b7764adacaefbae34c776a748ded15ea481dd2b",
+      "snapshot_sha256": "a316e3194ce4e1b5f891ee736b7764adacaefbae34c776a748ded15ea481dd2b",
+      "bytes": 2537,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499609/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499609/import_provenance.json",
+      "source_sha256": "e95e4899e148b8e5ef544c1153122342f8b28407a18f68139b4f415376796284",
+      "snapshot_sha256": "e95e4899e148b8e5ef544c1153122342f8b28407a18f68139b4f415376796284",
+      "bytes": 2502,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499609/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499609/mean_comparability_audit.json",
+      "source_sha256": "c07c297e9216d8e708822d283e56f2067d86e5d741d786e43113d8672b145811",
+      "snapshot_sha256": "c07c297e9216d8e708822d283e56f2067d86e5d741d786e43113d8672b145811",
+      "bytes": 598,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499609/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499609/native_reuse_receipt.json",
+      "source_sha256": "3eb62fdfec5a16c338b21dc17dd01b95a6b2ac9ab90a4cc3cf3628840e9cd07d",
+      "snapshot_sha256": "3eb62fdfec5a16c338b21dc17dd01b95a6b2ac9ab90a4cc3cf3628840e9cd07d",
+      "bytes": 2539,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499610/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499610/import_provenance.json",
+      "source_sha256": "37c4f8a10aebc7d945a555bdcee093a7375f498481b502fbb7286468611692a8",
+      "snapshot_sha256": "37c4f8a10aebc7d945a555bdcee093a7375f498481b502fbb7286468611692a8",
+      "bytes": 2502,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499610/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499610/mean_comparability_audit.json",
+      "source_sha256": "33b5b35af65d03b1c75cc1eff6487c5d7f8f436aaf4b874caaebb1bc8c4518db",
+      "snapshot_sha256": "33b5b35af65d03b1c75cc1eff6487c5d7f8f436aaf4b874caaebb1bc8c4518db",
+      "bytes": 597,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499610/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499610/native_reuse_receipt.json",
+      "source_sha256": "d3e4c56247f062246cf00dfcf4838f1b990c1956b6b50e35b83cea16f8f7ee50",
+      "snapshot_sha256": "d3e4c56247f062246cf00dfcf4838f1b990c1956b6b50e35b83cea16f8f7ee50",
+      "bytes": 2539,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499611/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499611/import_provenance.json",
+      "source_sha256": "2ddc293a51034e2eb95ff08c5a42e61b9bbaa2dfdcd4ef108f0efd8e0f581332",
+      "snapshot_sha256": "2ddc293a51034e2eb95ff08c5a42e61b9bbaa2dfdcd4ef108f0efd8e0f581332",
+      "bytes": 2502,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499611/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499611/mean_comparability_audit.json",
+      "source_sha256": "8b015072a7acf446091fb09fa44e47349d1508077f73ff3195fab10bfb1165f8",
+      "snapshot_sha256": "8b015072a7acf446091fb09fa44e47349d1508077f73ff3195fab10bfb1165f8",
+      "bytes": 598,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499611/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499611/native_reuse_receipt.json",
+      "source_sha256": "bbbce8a14e4cb054eec5eba18173c88f4c421bae17fc777a01cfed574d83ff50",
+      "snapshot_sha256": "bbbce8a14e4cb054eec5eba18173c88f4c421bae17fc777a01cfed574d83ff50",
+      "bytes": 2539,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499612/import_provenance.json",
+      "source": "analysis/cellphonedb/GSM6499612/import_provenance.json",
+      "source_sha256": "0fddbb8fb8a2fb78b06849aa424d83af1d22818a71c57247b5cedbdbbdc2e34b",
+      "snapshot_sha256": "0fddbb8fb8a2fb78b06849aa424d83af1d22818a71c57247b5cedbdbbdc2e34b",
+      "bytes": 2502,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499612/mean_comparability_audit.json",
+      "source": "analysis/cellphonedb/GSM6499612/mean_comparability_audit.json",
+      "source_sha256": "62d0b48a6f5be192db7872eaaada14f9a1a2272d38d615edf3fb2c0d9c2d56fd",
+      "snapshot_sha256": "62d0b48a6f5be192db7872eaaada14f9a1a2272d38d615edf3fb2c0d9c2d56fd",
+      "bytes": 598,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "cellphonedb/GSM6499612/native_reuse_receipt.json",
+      "source": "analysis/cellphonedb/GSM6499612/native_reuse_receipt.json",
+      "source_sha256": "a8d0dc5142867e8bbca4edce82355da4f116a10b8cae71e93b478a0ffd275f4d",
+      "snapshot_sha256": "a8d0dc5142867e8bbca4edce82355da4f116a10b8cae71e93b478a0ffd275f4d",
+      "bytes": 2539,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/analysis_specification.json",
+      "source": "preparation/analysis_specification.json",
+      "source_sha256": "f0177de143df910e249a40c5170965691fdaf033250dbbdade1d860b05770ac6",
+      "snapshot_sha256": "f0177de143df910e249a40c5170965691fdaf033250dbbdade1d860b05770ac6",
+      "bytes": 6493,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/sample_manifest.csv",
+      "source": "preparation/sample_manifest.csv",
+      "source_sha256": "eb5735db4a83862aaac5a947ea529950667e8a992d9819beb744f2f62d4bd218",
+      "snapshot_sha256": "eb5735db4a83862aaac5a947ea529950667e8a992d9819beb744f2f62d4bd218",
+      "bytes": 1111,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/preparation_report.json",
+      "source": "preparation/preparation_report.json",
+      "source_sha256": "dcc1557a9b81f510a8ff192b97f3003acae2cc3a6439c38a16f021def23c5835",
+      "snapshot_sha256": "dcc1557a9b81f510a8ff192b97f3003acae2cc3a6439c38a16f021def23c5835",
+      "bytes": 3413,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/annotation_confidence_counts.csv",
+      "source": "preparation/annotation_confidence_counts.csv",
+      "source_sha256": "690c74ff2d0c913e35bee65f218ff9b8190501b493c6e2166e41bf00364b8cea",
+      "snapshot_sha256": "690c74ff2d0c913e35bee65f218ff9b8190501b493c6e2166e41bf00364b8cea",
+      "bytes": 5855,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/orthology/orthology_report.json",
+      "source": "preparation/orthology/orthology_report.json",
+      "source_sha256": "7c0c059ed86f10191009bd085ef60773115acc5dcdf801ec70e499ab3ffe860e",
+      "snapshot_sha256": "7c0c059ed86f10191009bd085ef60773115acc5dcdf801ec70e499ab3ffe860e",
+      "bytes": 528,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/orthology/retrieval.json",
+      "source": "preparation/orthology/retrieval.json",
+      "source_sha256": "49b2f34aafeb9d04a48519c83ac15ae07e5faffec0a65a266b649b19c03a6d90",
+      "snapshot_sha256": "49b2f34aafeb9d04a48519c83ac15ae07e5faffec0a65a266b649b19c03a6d90",
+      "bytes": 1661,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/orthology/query.xml",
+      "source": "preparation/orthology/query.xml",
+      "source_sha256": "98d5552151320b7cf9f276cab7aedf1f10ba4d54323e30ba6ff31b877b6de4b0",
+      "snapshot_sha256": "98d5552151320b7cf9f276cab7aedf1f10ba4d54323e30ba6ff31b877b6de4b0",
+      "bytes": 531,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/orthology/orthology_audit.csv.gz",
+      "source": "preparation/orthology/orthology_audit.csv",
+      "source_sha256": "2503223bdf145fab1a14c5ff30833605003024807d6d51fbf1048cfbd74c5221",
+      "snapshot_sha256": "47a751dcd19d6b43449f3db37b9ada9eb4e4676f0e3389c9db5f66218ed11e5d",
+      "bytes": 853165,
+      "operation": "gzip_without_value_changes"
+    },
+    {
+      "path": "preparation_provenance/orthology/strict_mouse_human.csv.gz",
+      "source": "preparation/orthology/strict_mouse_human.csv",
+      "source_sha256": "91ad5722b2a566578d9b520cde9025779cf3cb7e1209eb6571a7ff07de367823",
+      "snapshot_sha256": "906c9d4e53ba5ea889b9f15d48c53049fc9d835604e1ce214787cd9ea99515cc",
+      "bytes": 275938,
+      "operation": "gzip_without_value_changes"
+    },
+    {
+      "path": "preparation_provenance/preparation/gene_universe_and_hvgs.csv.gz",
+      "source": "preparation/preparation/gene_universe_and_hvgs.csv",
+      "source_sha256": "e79a15afb35f2dece3a825332e66e7e2048cc2e7c8d4f4578bf22a4e334b3eb9",
+      "snapshot_sha256": "193409e365e71fcef4c8762559d43cf56bcfe1402c5f3867c2b2bb08feefd22c",
+      "bytes": 1198362,
+      "operation": "gzip_without_value_changes"
+    },
+    {
+      "path": "preparation_provenance/preparation/qc/qc_filter_rules.csv",
+      "source": "preparation/preparation/qc/qc_filter_rules.csv",
+      "source_sha256": "fbd0c7e8734afce97743c300794c5bfd5c75b033d8dc76bfad4316baabd74bb9",
+      "snapshot_sha256": "fbd0c7e8734afce97743c300794c5bfd5c75b033d8dc76bfad4316baabd74bb9",
+      "bytes": 1441,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/preparation/qc/qc_summary_by_mouse_pre_doublet.csv",
+      "source": "preparation/preparation/qc/qc_summary_by_mouse_pre_doublet.csv",
+      "source_sha256": "d561f94df2b29435e08e684a11405e5b9b425219f7dd8d2c427ce7a0e458a930",
+      "snapshot_sha256": "d561f94df2b29435e08e684a11405e5b9b425219f7dd8d2c427ce7a0e458a930",
+      "bytes": 1156,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/preparation/annotation/marker_definitions.csv",
+      "source": "preparation/preparation/annotation/marker_definitions.csv",
+      "source_sha256": "1379785c9ccc1b19f36c30812a3975561771173307d5bde2be2644d18332fb7b",
+      "snapshot_sha256": "1379785c9ccc1b19f36c30812a3975561771173307d5bde2be2644d18332fb7b",
+      "bytes": 5521,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/preparation/annotation/cluster_marker_scores.csv",
+      "source": "preparation/preparation/annotation/cluster_marker_scores.csv",
+      "source_sha256": "3f00a4b1126a99c7bc972b9c95fdc597aa09d6b3f1dc5e6443a943778059bf73",
+      "snapshot_sha256": "3f00a4b1126a99c7bc972b9c95fdc597aa09d6b3f1dc5e6443a943778059bf73",
+      "bytes": 3212,
+      "operation": "byte_copy"
+    },
+    {
+      "path": "preparation_provenance/preparation/annotation/state_marker_scores.csv",
+      "source": "preparation/preparation/annotation/state_marker_scores.csv",
+      "source_sha256": "a52ec672d823e015640be62d49fe921144bef31d0395fb748539e5c16c8bd5c2",
+      "snapshot_sha256": "a52ec672d823e015640be62d49fe921144bef31d0395fb748539e5c16c8bd5c2",
+      "bytes": 7063,
+      "operation": "byte_copy"
+    }
+  ],
+  "source_execution_notebook_sha256": "7b1973764cfda52d05c9db96a7b48b011ba4ddec83f148b3348112476a9fb4dd",
+  "includes": "all candidate sample rows, condition contrasts, integrated evidence, programs, geometry, figures and provenance",
+  "omits": "raw matrices, per-cell data, native per-cell CPDB inputs and recomputable native wide outputs",
+  "compression": "Large CSV/TSV files are losslessly gzip-compressed; no table rows are filtered"
+}

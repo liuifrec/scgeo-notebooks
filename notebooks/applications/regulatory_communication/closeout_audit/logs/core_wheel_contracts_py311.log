@@ -1,0 +1,9 @@
+........................................................................ [ 53%]
+...............................................................          [100%]
+=============================== warnings summary ===============================
+tests/test_communication_evidence.py::test_categorical_molecular_roles_with_reverse_and_unresolved_rows
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo/tests/test_communication_evidence.py:123: FutureWarning: Mismatched null-like values nan and None found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.
+    pd.testing.assert_frame_equal(actual.astype(object), expected.astype(object))
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+135 passed, 1 warning in 4.29s

@@ -1,0 +1,21 @@
+{
+  "headers": {
+    "connection": "close",
+    "content-security-policy": "frame-ancestors 'self'",
+    "content-type": "text/plain; charset=utf-8",
+    "date": "Tue, 15 Dec 2026 02:24:41 GMT",
+    "server": "envoy",
+    "transfer-encoding": "chunked",
+    "via": "1.1 788c5a18883f334d0b09e6cda9d22c86.cloudfront.net (CloudFront)",
+    "x-amz-cf-id": "MtiorkV7t6D6sa2VXCf-gv-Aum0bV5ITPHrFjqt8bMcyqLkPl5d7Uw==",
+    "x-amz-cf-pop": "CMH68-P1",
+    "x-cache": "Miss from cloudfront",
+    "x-envoy-upstream-service-time": "489",
+    "x-frame-options": "SAMEORIGIN"
+  },
+  "query_sha256": "98d5552151320b7cf9f276cab7aedf1f10ba4d54323e30ba6ff31b877b6de4b0",
+  "raw_sha256": "c9c5fca938d6c1a2619ea7d173f135d56a676ee6e4847bcc0fae9affacc48fe1",
+  "registry_sha256": "2625f7a09f75861044f81cda6c8c4163e5e84d39e9dba15fbaf0bc3edab35d4b",
+  "retrieved_utc": "2026-12-15T02:24:53.788599+00:00",
+  "url": "https://www.ensembl.org/biomart/martservice?query=%3C%3Fxml%20version%3D%221.0%22%20encoding%3D%22UTF-8%22%3F%3E%3C%21DOCTYPE%20Query%3E%3CQuery%20virtualSchemaName%3D%22default%22%20formatter%3D%22TSV%22%20header%3D%221%22%20uniqueRows%3D%221%22%20count%3D%22%22%20datasetConfigVersion%3D%220.6%22%3E%3CDataset%20name%3D%22mmusculus_gene_ensembl%22%20interface%3D%22default%22%3E%3CAttribute%20name%3D%22ensembl_gene_id%22/%3E%3CAttribute%20name%3D%22external_gene_name%22/%3E%3CAttribute%20name%3D%22hsapiens_homolog_ensembl_gene%22/%3E%3CAttribute%20name%3D%22hsapiens_homolog_associated_gene_name%22/%3E%3CAttribute%20name%3D%22hsapiens_homolog_orthology_type%22/%3E%3CAttribute%20name%3D%22hsapiens_homolog_orthology_confidence%22/%3E%3C/Dataset%3E%3C/Query%3E"
+}

@@ -1,0 +1,19 @@
+{
+  "original_core": "419757b7504d9cffaeb9530e2a8cbdd90dda9e32",
+  "original_applications": "d8752fa5aea1ae96c7b1d213e4ddd024163557fc",
+  "prior_root": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2",
+  "attachment_status": "No attached independent review or audit visible; path requested; proceeding with user-listed cases.",
+  "retained_inventory_sha256": "26fe73671b01845cc4940ef7451cef0f422c86cbd1fda909f46d2e0a63453890",
+  "repository_states": {
+    "scgeo": {
+      "head": "419757b7504d9cffaeb9530e2a8cbdd90dda9e32",
+      "status": "",
+      "worktrees": "worktree /home/liuyuchen/Github/scgeo\nHEAD 6a1a84a2802c64118b9761619874d0227555096e\nbranch refs/heads/feat/regulatory-communication-20261215\n\nworktree /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo\nHEAD 419757b7504d9cffaeb9530e2a8cbdd90dda9e32\nbranch refs/heads/closeout/regulatory-communication-20261215\n\nworktree /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/core_execution_source\nHEAD ec71b9a613e821528757338c77da1b4d76b4bb83\ndetached\n\nworktree /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo\nHEAD 419757b7504d9cffaeb9530e2a8cbdd90dda9e32\nbranch refs/heads/reconcile/regulatory-communication-20261215\n\n"
+    },
+    "notebooks": {
+      "head": "d8752fa5aea1ae96c7b1d213e4ddd024163557fc",
+      "status": "",
+      "worktrees": "worktree /home/liuyuchen/Github/scgeo-notebooks\nHEAD eadd8ada11783bd1881ee78af21c1e36747c43ba\nbranch refs/heads/production/figure4-legend-layout\n\nworktree /home/liuyuchen/Github/scgeo/results/regulatory_communication/notebooks\nHEAD ef813205ce677941faaee698c82517396867b0d8\nbranch refs/heads/applications/regulatory-communication-20261215\n\nworktree /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/notebooks\nHEAD d8752fa5aea1ae96c7b1d213e4ddd024163557fc\nbranch refs/heads/closeout/regulatory-communication-20261215\n\nworktree /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/notebooks\nHEAD d8752fa5aea1ae96c7b1d213e4ddd024163557fc\nbranch refs/heads/reconcile/regulatory-communication-20261215\n\n"
+    }
+  }
+}

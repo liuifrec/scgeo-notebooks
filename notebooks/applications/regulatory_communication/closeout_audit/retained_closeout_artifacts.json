@@ -1,0 +1,3583 @@
+{
+  "kind": "complete retained closeout outputs including noncertified attempts; no environment directories",
+  "root": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3",
+  "file_count": 892,
+  "bytes": 715139120,
+  "files": {
+    "mouse_run_closeout/analysis_summary.json": {
+      "sha256": "19847f47a767fd500dad85c4806d2804dc0ca3e6be4cf8ec03fa8880c5b998ef",
+      "bytes": 11281
+    },
+    "mouse_run_closeout/application.executed.ipynb": {
+      "sha256": "7b1973764cfda52d05c9db96a7b48b011ba4ddec83f148b3348112476a9fb4dd",
+      "bytes": 637258
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/direct_subunit_RNA.csv.gz": {
+      "sha256": "2512f61b3ed323eea4c52f1cdc5a552173cc97580d5b6940cc669c7554a842e7",
+      "bytes": 218914
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/import_provenance.json": {
+      "sha256": "f247f3e668255c3a823dbc56226b438c6c087484e58be7835c2d1ca85c8fd247",
+      "bytes": 2500
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/imported_interactions.csv.gz": {
+      "sha256": "4f6e12f3e87dcda76414f5ec7869c142b04f4b8d4be1d8386bf17288cef090a4",
+      "bytes": 895833
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/input_cell_identity_map.tsv.gz": {
+      "sha256": "2ec30bb414b7bdefb0d5ce50f6c0c17e214209c6bde59462c034866c195d085b",
+      "bytes": 50517
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/mean_comparability_audit.json": {
+      "sha256": "4007445da1f00185e206df4b6dfe8d8c969e1ce69e34fa78e05185f6438632f6",
+      "bytes": 598
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/native_input.h5ad": {
+      "sha256": "e2ebefefcb560db6c4814fa1358836705fd6597208c325c7837235bf0d80da7e",
+      "bytes": 2207019
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/native_means.tsv": {
+      "sha256": "c8277105fe3f058c5491c2df4d79d5a1e82cc23f81ef3a08a162a85e0d07c6f8",
+      "bytes": 526719
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/native_metadata.tsv": {
+      "sha256": "858aa6c5f8da07e1bcb61e4c2854b577ab193308658b66b0f049d3560a95410b",
+      "bytes": 142659
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/native_reuse_receipt.json": {
+      "sha256": "6ccbdb37a8b69eb8878748033441934261d47b7e556cd9f4d6667f29b4fc1f01",
+      "bytes": 2537
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "3249bd42527dc821d3f24681eb98cf4a72990458b52948e93af08cc683048ac1",
+      "bytes": 484359
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "bf15f026ffbb27507df4d4886da833975091c971bd2181a0422115d9140fe4a7",
+      "bytes": 483497
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499593/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "c8277105fe3f058c5491c2df4d79d5a1e82cc23f81ef3a08a162a85e0d07c6f8",
+      "bytes": 526719
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/direct_subunit_RNA.csv.gz": {
+      "sha256": "ad85fc3f5abc2335abe9e953aeed1d84d2a3487a6007c62335bae4065638e9a3",
+      "bytes": 212008
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/import_provenance.json": {
+      "sha256": "f793b3f6dc87abfc71be1eb08d6beabfaab493a9270b71efbe5613d220267a4d",
+      "bytes": 2500
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/imported_interactions.csv.gz": {
+      "sha256": "7aca5ea490daa86984b8f7955ad77f27697d44b46083b9c88dae5327da393109",
+      "bytes": 866276
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/input_cell_identity_map.tsv.gz": {
+      "sha256": "91f153ea4257f50f33294719dfd35f9c10b74008a5e854f66a3339335a2b8401",
+      "bytes": 47893
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/mean_comparability_audit.json": {
+      "sha256": "89a08d300f702f628ebe9f720274e9e03e3882c5118079b71c2b72776bc54759",
+      "bytes": 596
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/native_input.h5ad": {
+      "sha256": "69ab41dfc9c5d87c4a15d87c4e940f1aca499d8a9773be3b5de9ba97d89823b5",
+      "bytes": 1919018
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/native_means.tsv": {
+      "sha256": "13d0781a962a14de5ac9f28fe3701b07a6fe110cf1fef6919a41bdea7a586298",
+      "bytes": 472724
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/native_metadata.tsv": {
+      "sha256": "860aa37d01ae3d4a251cba4db0cc5b97324218541eabdb4d7df2f9002de72ec0",
+      "bytes": 135124
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/native_reuse_receipt.json": {
+      "sha256": "be47c58b9b110d9cb697e1ba4a39d46705116ae8261d36853221016fdfe49352",
+      "bytes": 2537
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "5aa80daa948c704b4b2a65fd99603ed6a6c87920c13cc9bb2c6397e2d6b3d1f2",
+      "bytes": 433119
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "b8512abf58f67489126f00be3786f3ad6979e14dcb9329fd623c244e25f8ca95",
+      "bytes": 423703
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499594/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "13d0781a962a14de5ac9f28fe3701b07a6fe110cf1fef6919a41bdea7a586298",
+      "bytes": 472724
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/direct_subunit_RNA.csv.gz": {
+      "sha256": "9d432e694fd364d4c0cff5da11c91762daa24cf79ec6ad943e9971427d09a4d7",
+      "bytes": 212627
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/import_provenance.json": {
+      "sha256": "66b020e60b2eeb8ad15fab15f4a56ab32607f089d7e302388c7e52ca5e5b7718",
+      "bytes": 2500
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/imported_interactions.csv.gz": {
+      "sha256": "630527f378226a9187638c2a7f498bb940a49f755818d1f7a7314c219533dc40",
+      "bytes": 852605
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/input_cell_identity_map.tsv.gz": {
+      "sha256": "98aa630cdaf3299efc5ac7c705fd318aee1de2776e95dad89563d46d3b0d1734",
+      "bytes": 40604
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/mean_comparability_audit.json": {
+      "sha256": "83e206b5e8de48b5575c3c06e7e76ed74ea736f7284caf80cf0ba63a10c0f7ce",
+      "bytes": 597
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/native_input.h5ad": {
+      "sha256": "00e02b00494d8109c7afd84c21f4d1092f4ff24ae0534c64cf6c1662a1069909",
+      "bytes": 1643423
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/native_means.tsv": {
+      "sha256": "28d97d00223b2099b38b6b8e754211b6e8417c8251cec057ce0bb64d675d459f",
+      "bytes": 450685
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/native_metadata.tsv": {
+      "sha256": "ac5bf396a35db6f7500bfbd6c11f06c110769673fd13c8b371ed3db7af4b7348",
+      "bytes": 111988
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/native_reuse_receipt.json": {
+      "sha256": "491869ae467175a6dfd94d7c137244dfc37c39a8b14a027a2fec45aa4b309675",
+      "bytes": 2537
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "91f18063041845df19e61901da78d8675a7f40f999e6186bc732725885d4b1c1",
+      "bytes": 423089
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "5219c1d8f6c40aa49586bc28a003cc336be6a498f0c5ebd235622d7cfe553880",
+      "bytes": 422547
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499595/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "28d97d00223b2099b38b6b8e754211b6e8417c8251cec057ce0bb64d675d459f",
+      "bytes": 450685
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/direct_subunit_RNA.csv.gz": {
+      "sha256": "d77088186e3ef30edb19c51e77cf37ffae00005dd1bdb0241be68cb80f92d9ed",
+      "bytes": 213281
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/import_provenance.json": {
+      "sha256": "b2f76fc802eed0ed104b6bc9a85bc563ee1ad7c006d19dcbd6853b0408a24942",
+      "bytes": 2500
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/imported_interactions.csv.gz": {
+      "sha256": "24f2fa33523c52e6be562ebb560d05bac346890344a8171e2bded596365dfaf9",
+      "bytes": 858042
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/input_cell_identity_map.tsv.gz": {
+      "sha256": "24f95a4c35cabbbaa8edff146bed093d9a982c86ecead9d5f28c211e597f2b5b",
+      "bytes": 35881
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/mean_comparability_audit.json": {
+      "sha256": "72c4865b478e1dac7821d378342b31fa60b5613dc30194d75f73b0b02b713076",
+      "bytes": 598
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/native_input.h5ad": {
+      "sha256": "0889762c5998d5ca9b9332bd6f6f8cd5dbce2041853d53a02d90ded8a81957c6",
+      "bytes": 1494921
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/native_means.tsv": {
+      "sha256": "d4e8a93e81b06eae74aa6eb4321be00fc626a321bf90a43f2b72ca945a323788",
+      "bytes": 485755
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/native_metadata.tsv": {
+      "sha256": "8889d0e0e074189c437b08f455f104e53aebf5ae40a57eca16115b896bcf67a6",
+      "bytes": 98550
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/native_reuse_receipt.json": {
+      "sha256": "74e11470278d211997ad14bcbec844e8d5bb21b547a5017d9f129b587c19eab7",
+      "bytes": 2537
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "55a831bae5ad73afe5fdddd4bbeebafa6b55e64033a22d744a18094fc5c1c77e",
+      "bytes": 448196
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "e907e025af1aa7702936dc0d9862357c91461c2ae1e096101275cec3a1400f4c",
+      "bytes": 448597
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499596/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "d4e8a93e81b06eae74aa6eb4321be00fc626a321bf90a43f2b72ca945a323788",
+      "bytes": 485755
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/direct_subunit_RNA.csv.gz": {
+      "sha256": "b8b1a96bb73053c767d5e1d0377a0f96975120155dbb1b3257b4987f1910eb4e",
+      "bytes": 215397
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/import_provenance.json": {
+      "sha256": "41a3c591abfd6e18adfa5597f7b89d95659dc6ec163f93ad5123ce071bdd4262",
+      "bytes": 2500
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/imported_interactions.csv.gz": {
+      "sha256": "c2eaf0ce67ea231249e20a35528f5d7ab54bc175b6f0f07493baddb43be8a697",
+      "bytes": 865244
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/input_cell_identity_map.tsv.gz": {
+      "sha256": "6fb12cfd8a76f097c54fb06ddfeaef1b8d5b1c5beb51154dc6e0041bacca4b8f",
+      "bytes": 45566
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/mean_comparability_audit.json": {
+      "sha256": "452882b6a3091b955d21892fc171206dbc1aab3fb8076b89f19ba6d55088e88f",
+      "bytes": 597
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/native_input.h5ad": {
+      "sha256": "440057c0aed0e532aeaad09b7a7a093bcd6b81bfa06634350eb09fbeeea038a9",
+      "bytes": 1943529
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/native_means.tsv": {
+      "sha256": "f48b81e9f393a65899788f05b2f2f8b17eec86329bf79d9b23bed98287a980ca",
+      "bytes": 492630
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/native_metadata.tsv": {
+      "sha256": "e586d5ffd529bb9ab023a8ac8b9899d26d45f885d6092929090afb2167cb28ea",
+      "bytes": 128224
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/native_reuse_receipt.json": {
+      "sha256": "a316e3194ce4e1b5f891ee736b7764adacaefbae34c776a748ded15ea481dd2b",
+      "bytes": 2537
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "0257a9d40f9fdba78500e0d7cd2dcbeafba72e3ae9721894f5e17dc537441e9c",
+      "bytes": 452726
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "20080b375ae3fa668cc43143134d9f1f844b634020156d6679cb464c834a11db",
+      "bytes": 453006
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499597/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "f48b81e9f393a65899788f05b2f2f8b17eec86329bf79d9b23bed98287a980ca",
+      "bytes": 492630
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/direct_subunit_RNA.csv.gz": {
+      "sha256": "b6739105984607061f0fc6cf023a221726cb690c959b06a4e6bdc461f57798aa",
+      "bytes": 217116
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/import_provenance.json": {
+      "sha256": "e95e4899e148b8e5ef544c1153122342f8b28407a18f68139b4f415376796284",
+      "bytes": 2502
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/imported_interactions.csv.gz": {
+      "sha256": "ccc8f861c29b269b97db20dce08505f1aa7e7dd04b6921fe96134a307167ad8a",
+      "bytes": 873062
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/input_cell_identity_map.tsv.gz": {
+      "sha256": "1341c5e4488e08996c21670154f802f1c006f8b1d88b42c0395fbe2358340483",
+      "bytes": 64271
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/mean_comparability_audit.json": {
+      "sha256": "c07c297e9216d8e708822d283e56f2067d86e5d741d786e43113d8672b145811",
+      "bytes": 598
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/native_input.h5ad": {
+      "sha256": "9c3441e291d7d93a9d3da42a595a61015bf5702ef1065003c03b8cfe656bd909",
+      "bytes": 2618941
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/native_means.tsv": {
+      "sha256": "d30cddda00c18cc9f915c4b6acb2c6bebb9f664a0db8bf854cce5228700923f3",
+      "bytes": 503685
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/native_metadata.tsv": {
+      "sha256": "a42c3cc6e41dcc43bb23820e843d98657fde1951ad2abe687b2ba572f3990604",
+      "bytes": 182557
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/native_reuse_receipt.json": {
+      "sha256": "3eb62fdfec5a16c338b21dc17dd01b95a6b2ac9ab90a4cc3cf3628840e9cd07d",
+      "bytes": 2539
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "ce1d0302f1423962681507e5d1049b3937b90cc9027a8c4f3daaeceb4299601d",
+      "bytes": 458383
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "96f8078ea10fecde1dec7b57f65bac96c062a15e4047b1c9b2f1ac2bf6579b0a",
+      "bytes": 459082
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499609/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "d30cddda00c18cc9f915c4b6acb2c6bebb9f664a0db8bf854cce5228700923f3",
+      "bytes": 503685
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/direct_subunit_RNA.csv.gz": {
+      "sha256": "acd39f4aef9dc19ac54de292e77b9c9e908637d05d324b39f75f72534cb8b390",
+      "bytes": 210469
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/import_provenance.json": {
+      "sha256": "37c4f8a10aebc7d945a555bdcee093a7375f498481b502fbb7286468611692a8",
+      "bytes": 2502
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/imported_interactions.csv.gz": {
+      "sha256": "f380f35334f1fe85084b29a5679efc36d0af92545fed9f4b019b714cde200b5a",
+      "bytes": 872323
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/input_cell_identity_map.tsv.gz": {
+      "sha256": "82dc547d73f4971c410bfa93482d57566e862250a53dc2969a8190ab72a378ba",
+      "bytes": 39892
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/mean_comparability_audit.json": {
+      "sha256": "33b5b35af65d03b1c75cc1eff6487c5d7f8f436aaf4b874caaebb1bc8c4518db",
+      "bytes": 597
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/native_input.h5ad": {
+      "sha256": "f651a7d5525d78351df5ec86e9ea716859b64bd14e632a0d189b7d16f5a98ac9",
+      "bytes": 1604126
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/native_means.tsv": {
+      "sha256": "dd96e162c2b2fe7b287b3058261fa622f17f9b52bb224a448bb30fa9ca904c60",
+      "bytes": 481893
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/native_metadata.tsv": {
+      "sha256": "291878022882c75ab4631ab7caf3a04009352f0fc15074c2d7e8830062b1a82d",
+      "bytes": 110822
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/native_reuse_receipt.json": {
+      "sha256": "d3e4c56247f062246cf00dfcf4838f1b990c1956b6b50e35b83cea16f8f7ee50",
+      "bytes": 2539
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "c7c154e82a2fd306165fdf7b14a9f6d351483de44bf6017a50534378c15390e9",
+      "bytes": 451866
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "9c757bb9f961bf97da58ce571215ff040745d1520f6940a012e55177705a3d45",
+      "bytes": 451469
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499610/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "dd96e162c2b2fe7b287b3058261fa622f17f9b52bb224a448bb30fa9ca904c60",
+      "bytes": 481893
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/direct_subunit_RNA.csv.gz": {
+      "sha256": "5abcc5dccc2522423a193d01e03bec53f14c7639020dc962ee782dec55f8cf59",
+      "bytes": 217229
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/import_provenance.json": {
+      "sha256": "2ddc293a51034e2eb95ff08c5a42e61b9bbaa2dfdcd4ef108f0efd8e0f581332",
+      "bytes": 2502
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/imported_interactions.csv.gz": {
+      "sha256": "9b821ea34060a11160fecd09edf136c0bed13bb949f2d007ce402c29e79a6a09",
+      "bytes": 880220
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/input_cell_identity_map.tsv.gz": {
+      "sha256": "1f5ded9c050983522dd264955c80e6e9c484ef7fcc753e058e577fde30c1845a",
+      "bytes": 47032
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/mean_comparability_audit.json": {
+      "sha256": "8b015072a7acf446091fb09fa44e47349d1508077f73ff3195fab10bfb1165f8",
+      "bytes": 598
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/native_input.h5ad": {
+      "sha256": "d38f2e02571d2b9cf5d62598ca1cb83d6b771c38fcf96348c9b417ef89a1f70c",
+      "bytes": 1974416
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/native_means.tsv": {
+      "sha256": "24d6b573408fe6e1f0fa03e789460bc2fe3fa3e0bdabbf4ca4d2aa5bc4451632",
+      "bytes": 507110
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/native_metadata.tsv": {
+      "sha256": "9c78cd7d59c2e816c3bf05995c94dbee1f5eba61038f0bb74c8138ba5d46af21",
+      "bytes": 132244
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/native_reuse_receipt.json": {
+      "sha256": "bbbce8a14e4cb054eec5eba18173c88f4c421bae17fc777a01cfed574d83ff50",
+      "bytes": 2539
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "d093c994a19e83dbab3d7c7b0a554cb65f8a5fe2fdd08bcd5cef13fdb4a3383c",
+      "bytes": 465836
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "ba1066c6cb019e1ec63d76954cfd4eba3d7b4e4b5adf2b8fd6498ac8eb033d2d",
+      "bytes": 466276
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499611/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "24d6b573408fe6e1f0fa03e789460bc2fe3fa3e0bdabbf4ca4d2aa5bc4451632",
+      "bytes": 507110
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/direct_subunit_RNA.csv.gz": {
+      "sha256": "12df2411d202a25644d10f97f378ae34811301d7ce6c9c3cb7b2edf9e926d1f7",
+      "bytes": 211086
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/import_provenance.json": {
+      "sha256": "0fddbb8fb8a2fb78b06849aa424d83af1d22818a71c57247b5cedbdbbdc2e34b",
+      "bytes": 2502
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/imported_interactions.csv.gz": {
+      "sha256": "749156961618be9bc20bbc78e29609f1f2f7141af326ad1c61601bab98f8c482",
+      "bytes": 885031
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/input_cell_identity_map.tsv.gz": {
+      "sha256": "19d83108c2cd25ceb1b9a23423c7adde0d38d7a95552b1e14af63a145b327cf2",
+      "bytes": 53679
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/mean_comparability_audit.json": {
+      "sha256": "62d0b48a6f5be192db7872eaaada14f9a1a2272d38d615edf3fb2c0d9c2d56fd",
+      "bytes": 598
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/native_input.h5ad": {
+      "sha256": "4aa820831d3c2d206f9895a299e275cf55ba93b26795350033aa2cc911493668",
+      "bytes": 2099095
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/native_means.tsv": {
+      "sha256": "c82ba81f3feb0620e8a4a001d6c45105b0b7217ec58bc366d864ffd51f3dbaf6",
+      "bytes": 459973
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/native_metadata.tsv": {
+      "sha256": "5f5b828887e9436143efd27b564a2fc301d9723556ebc4c948077cda808d8743",
+      "bytes": 150074
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/native_reuse_receipt.json": {
+      "sha256": "a8d0dc5142867e8bbca4edce82355da4f116a10b8cae71e93b478a0ffd275f4d",
+      "bytes": 2539
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "eb69469a5276d6a631748222ce5307e92c48a9a87e06fb7912f3f4c85ee7b1ac",
+      "bytes": 417196
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "a0132c21530838677ba0269176ba30f4a4467bbc8b5047abb8a9089a66f3a952",
+      "bytes": 416558
+    },
+    "mouse_run_closeout/cellphonedb/GSM6499612/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "c82ba81f3feb0620e8a4a001d6c45105b0b7217ec58bc366d864ffd51f3dbaf6",
+      "bytes": 459973
+    },
+    "mouse_run_closeout/cellphonedb/directional_protein_interaction_universe.csv": {
+      "sha256": "a10fbcc000a6927defcbb0d9ec52a855bb7105086d87770ebe309f3b3e8525d7",
+      "bytes": 419879
+    },
+    "mouse_run_closeout/cellphonedb/native_input_feature_map.csv": {
+      "sha256": "cbc86bd3a3921dd0de0ccaba3d7d6e710b83ff2738463c0edd6e36b6c321b88a",
+      "bytes": 111319
+    },
+    "mouse_run_closeout/cellphonedb/protein_orthology_mapping_audit.csv": {
+      "sha256": "b6674cdab2210a7ece40f322f9ba03172e7088c0d54111215d60d944b5f5ea86",
+      "bytes": 140671
+    },
+    "mouse_run_closeout/cellphonedb/run_provenance.json": {
+      "sha256": "33bcc3a93273e64e37be331d2176a6601af3548a429e6b93592b44827513dd1a",
+      "bytes": 9078
+    },
+    "mouse_run_closeout/checksums.json": {
+      "sha256": "2cfafa0054dad3f9a529e95001c9aff53091aef0b78cb7db4c1c0d9adaa33b82",
+      "bytes": 17637
+    },
+    "mouse_run_closeout/communication_candidate_samples.csv.gz": {
+      "sha256": "f33d37250a2498a4d15e714b334ac61c7c8e42e3f4ff3012a8c275d9d82ead85",
+      "bytes": 4879180
+    },
+    "mouse_run_closeout/communication_condition_contrasts.csv": {
+      "sha256": "4471867c293fda82cb1ddb7455cae83756a484459359c22e7106abbd40d3e963",
+      "bytes": 2555262
+    },
+    "mouse_run_closeout/displayed_candidate_samples.csv": {
+      "sha256": "ea91d5e7eb598b74e1446571edfb2a62de2c5c72bd2757cbd8f6303debac827d",
+      "bytes": 151854
+    },
+    "mouse_run_closeout/displayed_candidates.csv": {
+      "sha256": "4d839381da7732d5b28d33a75160167e05d9556cbe3ca98cd12a20a0dedac85b",
+      "bytes": 5863
+    },
+    "mouse_run_closeout/displayed_integrated_evidence.csv.gz": {
+      "sha256": "454043bedb7c221a2048e5de4a6fa419afb40c857acf367a9657fd3f9fa990ac",
+      "bytes": 19811
+    },
+    "mouse_run_closeout/environment_verification.json": {
+      "sha256": "efbc3591e4aec6bf62414aca5a7c6c1f3a904fca6d06ff6e8747ab6cca5b4ae7",
+      "bytes": 11715
+    },
+    "mouse_run_closeout/evidence_join_audit.json": {
+      "sha256": "e14b7c204b689be94e941d140e1978179ab4722ddac6876e351f57ad7ddb86cd",
+      "bytes": 578
+    },
+    "mouse_run_closeout/execution_receipt.json": {
+      "sha256": "073064c30eab67980c16e1970d8fc1808c96392c2850119a58193f6756ef98fe",
+      "bytes": 3585
+    },
+    "mouse_run_closeout/figures/communication_candidates.pdf": {
+      "sha256": "47b34a983c14799e529c0ee71da2b445d07df06cbb97947f2a1eb5654f84bd12",
+      "bytes": 48565
+    },
+    "mouse_run_closeout/figures/communication_candidates.png": {
+      "sha256": "70c797ecab8aa68997a86f1fe5f44a409f0371f5cd2f02b6b81cdbc84621c2c2",
+      "bytes": 208365
+    },
+    "mouse_run_closeout/figures/communication_candidates.svg": {
+      "sha256": "ea7a8006cfe221d96f0fc7ba3cfdbc03b2938c97f6d1441b4da77d37890ac73f",
+      "bytes": 38707
+    },
+    "mouse_run_closeout/figures/receiver_programs.pdf": {
+      "sha256": "c4d8bafa9015cbf76208b5b119d028bf7d08e52743135dd9197f1576ba3ea072",
+      "bytes": 17781
+    },
+    "mouse_run_closeout/figures/receiver_programs.png": {
+      "sha256": "b1faa3b7cb7275704db1fac1749e760eb6d563ba604d2906b7b82f55ddcf1f17",
+      "bytes": 79937
+    },
+    "mouse_run_closeout/figures/receiver_programs.svg": {
+      "sha256": "f0a2ca9c23e1f6b8803da9932c448543e515d4088b9c5df32b9c4367d565b49d",
+      "bytes": 18711
+    },
+    "mouse_run_closeout/figures/state_geometry.pdf": {
+      "sha256": "44ef78b2702a3a2402011f8c57b1c368dae641ea6e109762578ad91f99f3912d",
+      "bytes": 17568
+    },
+    "mouse_run_closeout/figures/state_geometry.png": {
+      "sha256": "a579f3d6d400cfb56c9f60200ed02b5e4ff9535c3e657d5e5395d296bea1059c",
+      "bytes": 92625
+    },
+    "mouse_run_closeout/figures/state_geometry.svg": {
+      "sha256": "236dd6d871ee5815975c7f6b7fd3a19bffee8e9052a1ec04bb1cbd85ba143bcd",
+      "bytes": 25596
+    },
+    "mouse_run_closeout/gene_contributions.csv.gz": {
+      "sha256": "263d73d9dd285ec0a784a8b61a4b8617c0feb9ec80609a12bc65d687f4a3cddf",
+      "bytes": 1036873
+    },
+    "mouse_run_closeout/integrated_evidence.csv.gz": {
+      "sha256": "cb4e50db1392efa850cc733232dc9fd2e2641e462f810b3182eaa1989921fddc",
+      "bytes": 7608688
+    },
+    "mouse_run_closeout/interaction_program_links.csv": {
+      "sha256": "11ac8077a97356208d971ca9fd2ca48ab51fd810cf49b862bd91fc06719f4b16",
+      "bytes": 612215
+    },
+    "mouse_run_closeout/mapping_audit.json": {
+      "sha256": "c62969d807fb3ba6150a36e0569a52d81e4e2028eb1514c15dfccd859c52e48c",
+      "bytes": 1036
+    },
+    "mouse_run_closeout/molecular_accounting_summary.csv": {
+      "sha256": "6efb1236f4b68cd9dad46f1b27e323aa3f896ba53132a6d84f82bdb6309b3cb6",
+      "bytes": 288
+    },
+    "mouse_run_closeout/population_coverage.csv": {
+      "sha256": "5abfc76271d9b90ac5596aeed2176eb67f04cad92d490306c18111b2a48a9dc0",
+      "bytes": 6222
+    },
+    "mouse_run_closeout/program_contrasts.csv": {
+      "sha256": "4ead30c890bb7f9d411d6edb3ad6ff1b39b85a9a72d99a3b29d74fb243dfcaef",
+      "bytes": 2424
+    },
+    "mouse_run_closeout/program_contributions.csv": {
+      "sha256": "aebaff5b69abe23ff5d9556b924eca18560fd4057a98eef9c340e21418e6e31c",
+      "bytes": 338
+    },
+    "mouse_run_closeout/program_membership.csv": {
+      "sha256": "bcc7381fdca5c59aab2ad69aaf9e46638d71fee73e0f8503d6f6cc07b3bb947b",
+      "bytes": 1974
+    },
+    "mouse_run_closeout/receiver_specificity_audit.json": {
+      "sha256": "3eacc08bdf7aa6548e64a4e079d515a31204674f7c9c0e17ef16ad3a47fa5c32",
+      "bytes": 28412
+    },
+    "mouse_run_closeout/receiver_specificity_coverage.csv": {
+      "sha256": "386a6b25cdb02b4a938e75b28b21e736cc901e36d6f5214b1f0375f719ecda4c",
+      "bytes": 5396
+    },
+    "mouse_run_closeout/receiver_specificity_high_confidence_geometry.csv": {
+      "sha256": "c46052aade9429ce02c0f06a4143a00e5fdb14d1c863f64f21628b7c644732d1",
+      "bytes": 712
+    },
+    "mouse_run_closeout/receiver_specificity_high_confidence_program_contrasts.csv": {
+      "sha256": "8025a67d07056a88abfa3c4ff1b4c550e0d1501147fcf4ded52b545383855dd9",
+      "bytes": 1012
+    },
+    "mouse_run_closeout/receiver_specificity_high_confidence_sample_centers.csv": {
+      "sha256": "1d3deeb19e8623e15d661a9f4d25f6f481e34c82d3b889ef980a9008913f1c23",
+      "bytes": 35514
+    },
+    "mouse_run_closeout/receiver_specificity_high_confidence_sample_programs.csv": {
+      "sha256": "7d1281210a93785edc35d66d0cba0d574f308d1cc842b65a754e8953d5620c0b",
+      "bytes": 4130
+    },
+    "mouse_run_closeout/receiver_specificity_lineages.csv": {
+      "sha256": "228d0286b93d467e3a3383e5be99bbcb5f20c507ace1a8e78c405347ff22de70",
+      "bytes": 51096
+    },
+    "mouse_run_closeout/receiver_specificity_markers.csv": {
+      "sha256": "60ebe10cecef76b629a1aa8533c123ebaa6861feb80cfe5c02ebc3a92c69c6bb",
+      "bytes": 348362
+    },
+    "mouse_run_closeout/receiver_specificity_refined_composition.csv": {
+      "sha256": "c371a6ce8ed13a024b89ec5d09dca560cc70399d71532e23750c6cd4b2a56010",
+      "bytes": 17630
+    },
+    "mouse_run_closeout/refined_composition.csv": {
+      "sha256": "9bdcd0210c1e47763a7e3a67a513655276bd97ce9c7cfbda7fce2c7a70310a55",
+      "bytes": 15313
+    },
+    "mouse_run_closeout/representation_estimator_sensitivity.csv": {
+      "sha256": "d73dc772438e657b6c90294e680da0d40681c5cc80bfce611dbe674fc1280bb3",
+      "bytes": 2222
+    },
+    "mouse_run_closeout/sample_centers.csv": {
+      "sha256": "98c0c72e672964caa2c61c260f5384df893fd448637076ec86f3b32b0fc72e45",
+      "bytes": 118155
+    },
+    "mouse_run_closeout/sample_contrasts.csv": {
+      "sha256": "c4d8e5296f92bf9782e57a7754e26003ec8ec2741add555ae84d10bda81e56e6",
+      "bytes": 784
+    },
+    "mouse_run_closeout/sample_programs.csv": {
+      "sha256": "2c8e100c181d59e3d2fa608169851202339bea16b2d8673b70080b3602500ed9",
+      "bytes": 22061
+    },
+    "mouse_run_closeout/state_effects.csv": {
+      "sha256": "66cba78f8464160493f8fd9d7df890eef9fcd4e8764d3be9534297af714b6765",
+      "bytes": 1527
+    },
+    "kang_run_closeout/analysis_validation.json": {
+      "sha256": "c22c968dc9b51e05351c313b71577d7136348b3b2f03fe1e704a3abd5bc3e739",
+      "bytes": 1161
+    },
+    "kang_run_closeout/application.executed.ipynb": {
+      "sha256": "7433b5d9a3bb12de63d20ef78afdb6974c0f2206a0da91102ed02961446d761f",
+      "bytes": 3280313
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/counts.h5ad": {
+      "sha256": "72682c41c226b3fa3ae8b47e07c42224ac14b1ce87693a07faac7e562b4e7363",
+      "bytes": 5722946
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted.tsv": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/means_result.tsv": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/metadata.tsv": {
+      "sha256": "bdee1bc250593308a0971f8534268d21de750159e3d5e1b7d7975dc50d748e79",
+      "bytes": 163767
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/run.json": {
+      "sha256": "fc3e15cd822ed7fe5915f08a88b303bc877ba265d30259208e1ae9c36cf7c644",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/counts.h5ad": {
+      "sha256": "02c971807a453ae77a4bf0f6937986815610e7cff44e435d4ef93d86d8084725",
+      "bytes": 5199526
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/deconvoluted.tsv": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/deconvoluted_percents.tsv": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/means_result.tsv": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/metadata.tsv": {
+      "sha256": "8e4f9538fa9c39a7bba497755366668727f5e835d91f91411a385c6a8a90eff9",
+      "bytes": 140773
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/run.json": {
+      "sha256": "48e9c0958ffaf66a907c5c517e43bec52bee3c26896ad6cc184196699b0fe01b",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/counts.h5ad": {
+      "sha256": "f8da9a59a8c31272ae1d6a6c6773cd73c5340e0b0f60806f9803e7ae544f13ad",
+      "bytes": 3735482
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted.tsv": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/means_result.tsv": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/metadata.tsv": {
+      "sha256": "306eec83b15c2402b6040ce205c30aaadf6a5e680c9723f2f5c0e620fd589ed3",
+      "bytes": 103071
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/run.json": {
+      "sha256": "a1979b365be60d163ac49bbd8a18ab634f5ebbd912c5a3daa5e7a97f42e71bea",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/counts.h5ad": {
+      "sha256": "cb6757f08d4a5129771988337c77d7374f7ca9c9837fa488b9a7935674173b78",
+      "bytes": 3635680
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/deconvoluted.tsv": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/deconvoluted_percents.tsv": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/means_result.tsv": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/metadata.tsv": {
+      "sha256": "a7d935dad598f2471952cbf580c44acd3a18672ee653ca56c0c1215b47515ed2",
+      "bytes": 97728
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/run.json": {
+      "sha256": "a0cd9eab3680aa0aabee3fa12a285007193b3b1e095dac5953cf15212a2ad3a6",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/counts.h5ad": {
+      "sha256": "21906e975b44f0e422c3d72d872a0cdd93f3d12f9e1b5f60f51f2fe33f27242f",
+      "bytes": 2540003
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/deconvoluted.tsv": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/means_result.tsv": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/metadata.tsv": {
+      "sha256": "5f726b57f43a13e2c5d4e7cc9cd7d048b4df97a3f21a205d0833805d4e10ee6a",
+      "bytes": 50523
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/run.json": {
+      "sha256": "42b4a8f398079d7b8837bc05ad43ae36e714fea2034ed139207bd02435d6676b",
+      "bytes": 539
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/counts.h5ad": {
+      "sha256": "e93214547618d016f28383b2b786fcf216755354f02a7921937273ef80dfc0f6",
+      "bytes": 3174288
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/deconvoluted.tsv": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/deconvoluted_percents.tsv": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/means_result.tsv": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/metadata.tsv": {
+      "sha256": "fe660b087607d83dd7e9642b828bcc6e0ab33e568b145eb70f94d45c2e519359",
+      "bytes": 68731
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/run.json": {
+      "sha256": "b25a29f9182027d0ee787d2a91205392dc0bbf84ebcd2e2fbf17657a6bb34bd2",
+      "bytes": 539
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_101_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/counts.h5ad": {
+      "sha256": "6639dfca6c8a5ced4b14f2e59f7eb096330d665b4e45a0c517363550596e22cd",
+      "bytes": 1766061
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted.tsv": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/means_result.tsv": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/metadata.tsv": {
+      "sha256": "929944f7b774254e734a123b3f10a9672df741dc348892876e6c6f53d0629d9a",
+      "bytes": 27840
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/run.json": {
+      "sha256": "a99e49e5940593ad03916233d222df230da92058f5e7c85a8f6531674be6dfa7",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/counts.h5ad": {
+      "sha256": "63a4e5e1ebd79d6946e867e4181d9f5e0e28150fae9c86ec4b5c2defde0f0e0c",
+      "bytes": 2113932
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/deconvoluted.tsv": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/deconvoluted_percents.tsv": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/means_result.tsv": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/metadata.tsv": {
+      "sha256": "348f88624bcf2963a1e1fdcd32d0e8f602d3f57eba0d083e3acd230ca86c1415",
+      "bytes": 38656
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/run.json": {
+      "sha256": "028f6d5f64d5cd897756a0033866a3ae8396dbb47ac0c1749efab90f26deaa9b",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/counts.h5ad": {
+      "sha256": "116267e8d7da9d486cdfffdb980a83a7a92a6ec401350fb49af5ac55f9bbe58c",
+      "bytes": 1919819
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/deconvoluted.tsv": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/means_result.tsv": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/metadata.tsv": {
+      "sha256": "30ba029828adf995b45ae1cd03a96993ffb6ff3d17def3c66ffc6da37092c6d1",
+      "bytes": 30754
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/run.json": {
+      "sha256": "efdb23bceb56ab200d9844cda04ea59b953b84f409cd1a2cece322d0cb22c91d",
+      "bytes": 539
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/counts.h5ad": {
+      "sha256": "e568652471a829a0825dc05d5c65cada79b3c46a8d4328d401eaca0f99a10280",
+      "bytes": 1952298
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/deconvoluted.tsv": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/deconvoluted_percents.tsv": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/means_result.tsv": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/metadata.tsv": {
+      "sha256": "03f85e457c4a0a8ee93e8d83e61a1dea2a957f5275cc0e4bda47a67eea80b593",
+      "bytes": 31008
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/run.json": {
+      "sha256": "b5cc56fa2aa47066fbdf24d543628b3ca11dfbad16b974ad3ffb13798d918eca",
+      "bytes": 539
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_107_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/counts.h5ad": {
+      "sha256": "b25dbe70215757568db457b56c2c58ea1ba30464c4a2a2df73a6fe9ed44894b9",
+      "bytes": 4199190
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted.tsv": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/means_result.tsv": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/metadata.tsv": {
+      "sha256": "aa7b5f0bb6eb2db44d18445d7dabaac575629bc19f39ff513c92a8482eeadd56",
+      "bytes": 112267
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/run.json": {
+      "sha256": "111c48e2dc577573f0c4d3449bedc9d68e42778b6ff1293cb6b5d894f76c0ba3",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/counts.h5ad": {
+      "sha256": "3727829d2868948790e1d8a938654c2e9e279e82da8bf6428cd078a1e8c6784e",
+      "bytes": 3559181
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/deconvoluted.tsv": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/deconvoluted_percents.tsv": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/means_result.tsv": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/metadata.tsv": {
+      "sha256": "d94063153ba2731e9a6af527783bbfe02243555ba99dc3875f5a88d174d7f457",
+      "bytes": 87145
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/run.json": {
+      "sha256": "1e20afb123d944f14b1df77c4215254011613a5ec1cc1732f8e6ed798c714423",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/counts.h5ad": {
+      "sha256": "58713a72f63177dcccac2d068e985dd7edb80305650ab66bcb0a469f5c0a69a1",
+      "bytes": 4533275
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted.tsv": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/means_result.tsv": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/metadata.tsv": {
+      "sha256": "0ebecd2e1009c78b2a9bf38148bc2f7beb0e3ab38f49350c20135af9c962f12c",
+      "bytes": 124821
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/run.json": {
+      "sha256": "96f5b84ced39e87072af409a43bfc95aab8b597b34bbb6fded4aa75d51da4099",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/counts.h5ad": {
+      "sha256": "1351537b38fcb590449be5227e2f2ed0466a51358887e128b1d097f452b5c26f",
+      "bytes": 4472942
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/deconvoluted.tsv": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/deconvoluted_percents.tsv": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/means_result.tsv": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/metadata.tsv": {
+      "sha256": "705e9c1a20238aa6f7257a4437a785621e8c9650b4ba89a8475bc864df6b97f2",
+      "bytes": 120209
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/run.json": {
+      "sha256": "2c2e56afd4a70e22ff21675de106f1878dbf47daf0451974db23e43a9b4b7a3e",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/counts.h5ad": {
+      "sha256": "f3cfc4d0b2e3cb25c5dbfa8dbe1d623d9adf40c91315ff296c86d3cb5f18bc10",
+      "bytes": 4192421
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted.tsv": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/means_result.tsv": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/metadata.tsv": {
+      "sha256": "c659fe2682a380efd3062e9a9ffdaec9c5f462bef24d16cb8d97d8f0191b5085",
+      "bytes": 120527
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/run.json": {
+      "sha256": "fda40c2c947851ff8367e555994f40ce25e4ef7244fde83c45345fb9f3cebb3a",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/counts.h5ad": {
+      "sha256": "e17b2f1e6f5e38e4cb2c096ec517d6788c8169d2c6446a379dbb48579e6bbe56",
+      "bytes": 5187022
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/deconvoluted.tsv": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/deconvoluted_percents.tsv": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/means_result.tsv": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/metadata.tsv": {
+      "sha256": "e51ce6ff0931282f9374ed3474f85b92d7a7262119854a51e1be3b5761c028f9",
+      "bytes": 151143
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/run.json": {
+      "sha256": "af7288a92706a4587b43c303e1c04f086521d4966c74447bd4f3ef6899700800",
+      "bytes": 540
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937
+    },
+    "kang_run_closeout/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874
+    },
+    "kang_run_closeout/communication_provenance.json": {
+      "sha256": "14890d817a6d69289256956bc31b0c66a8d960735e893554f3c0c3c919feef72",
+      "bytes": 89743
+    },
+    "kang_run_closeout/environment.json": {
+      "sha256": "6eb1647b34d7e9e1ce3e2acbba5ef46907d944cf17fec0b7d6a7704f2cb6d8b5",
+      "bytes": 11111
+    },
+    "kang_run_closeout/execution_receipt.json": {
+      "sha256": "94c4ce3c11a5de30b2f83cb356672aa090d4f52094397c88cb968fd7e9665cc4",
+      "bytes": 437
+    },
+    "kang_run_closeout/figures/candidate_communication.json": {
+      "sha256": "93050181e77ae2037e53ef119cf99231fb1d7640e6f3a5ce21a1ddc7d27cfa42",
+      "bytes": 4419
+    },
+    "kang_run_closeout/figures/candidate_communication.pdf": {
+      "sha256": "885c9dddea9db2ccd951ff99ffbd902426c0ff120264de3e22a39bec03404caf",
+      "bytes": 25857
+    },
+    "kang_run_closeout/figures/candidate_communication.png": {
+      "sha256": "403768680a2156009feef18cbc5a8ac6a68e314a914a1db5f29cd97171d4f940",
+      "bytes": 321972
+    },
+    "kang_run_closeout/figures/candidate_communication.svg": {
+      "sha256": "e7154eca328bdc0ff25c8626d5f4630e70eb42b0fda256c2ea774f66bf872842",
+      "bytes": 24661
+    },
+    "kang_run_closeout/figures/candidate_communication_data.csv": {
+      "sha256": "1335c8ab1362a0d42994e9bb6d7e04dcf75b034269dd58f578713a7fd0bddaa0",
+      "bytes": 8368
+    },
+    "kang_run_closeout/figures/composition.json": {
+      "sha256": "7237d92d88cdf0eb452136314546691b295ceab75be8f004e67076f914958c48",
+      "bytes": 2100
+    },
+    "kang_run_closeout/figures/composition.pdf": {
+      "sha256": "d4481d231434e1544a7166ccbb0fced5fa1e6642fc87a76949b11d8f4cea2075",
+      "bytes": 20181
+    },
+    "kang_run_closeout/figures/composition.png": {
+      "sha256": "1c58103fa06a0e85960d7cc75b98b95e80fa659bb6eea898a809fb0373c290dd",
+      "bytes": 189566
+    },
+    "kang_run_closeout/figures/composition.svg": {
+      "sha256": "33adc97e13fccf8811adeeefd7d82a661fa3b8deaf666504cb24de9d36698315",
+      "bytes": 44067
+    },
+    "kang_run_closeout/figures/composition_data.csv": {
+      "sha256": "ec4ed317412e2022014e61f3dae86f6375dd6f4be08d0884a4d2fcb7a5590b8a",
+      "bytes": 21058
+    },
+    "kang_run_closeout/figures/native_shift_curves.json": {
+      "sha256": "88148b942def9cca22431fe7c1205c824e87a31ebe01a54ab84657b444398fdf",
+      "bytes": 7843
+    },
+    "kang_run_closeout/figures/native_shift_curves.pdf": {
+      "sha256": "354c33c442f9814524067580add9ab3df5c51963dea2f6062db03a4c2cf4edb8",
+      "bytes": 295383
+    },
+    "kang_run_closeout/figures/native_shift_curves.png": {
+      "sha256": "436ae244df9eef3ce3b3294eae8e403af03846ace99e341e4d8358cd6e6e6297",
+      "bytes": 806952
+    },
+    "kang_run_closeout/figures/native_shift_curves.svg": {
+      "sha256": "7057a7626d219d3d5a92acde926e39b73e338d376d42f714c947c49da2902b5c",
+      "bytes": 573967
+    },
+    "kang_run_closeout/figures/native_shift_curves_cells.csv": {
+      "sha256": "68f2a627d3269144074406ddcdfec8c66f55d06b00648e4a1c67800a65dd38a7",
+      "bytes": 2467592
+    },
+    "kang_run_closeout/figures/native_shift_curves_coverage.csv": {
+      "sha256": "872c32f24dbbd5c14afb69478a31399dbc565b590d2bb1ccb524fd1fe69209c0",
+      "bytes": 1384
+    },
+    "kang_run_closeout/figures/native_shift_curves_curves.csv": {
+      "sha256": "1f96ccde46fe32d2c6dcff90b61332f2c9be581334c1dd831691a0f1734ddd6e",
+      "bytes": 49650
+    },
+    "kang_run_closeout/figures/native_shift_curves_features.csv": {
+      "sha256": "994622b075ee55da347e31386308961726322002ed7586d7c0831852f3524119",
+      "bytes": 243
+    },
+    "kang_run_closeout/figures/native_shift_curves_panel_status.csv": {
+      "sha256": "f7bb47694b8daee0c380618c96a063cec9e29d392961da813ba58b91d962d84f",
+      "bytes": 142
+    },
+    "kang_run_closeout/figures/native_shift_curves_sample_curves.csv": {
+      "sha256": "8f56abdac0bd30a1657e545ef17ead5c1b35181328c522a0063760821c90e87d",
+      "bytes": 355351
+    },
+    "kang_run_closeout/figures/native_shift_curves_sample_expression.csv": {
+      "sha256": "2824c295f1bed697b9064c495414991c83121fe4242712e37b6ae7d4c036524e",
+      "bytes": 4779
+    },
+    "kang_run_closeout/figures/regulatory_programs.json": {
+      "sha256": "9bdc366447a569c4b619420c98f3c15371a2e04c908366a8c1bc988ca501029a",
+      "bytes": 3610
+    },
+    "kang_run_closeout/figures/regulatory_programs.pdf": {
+      "sha256": "cff33ba991a6ebea8f7cab17203951c289756fecab646e2eec1db132d8e0b557",
+      "bytes": 28461
+    },
+    "kang_run_closeout/figures/regulatory_programs.png": {
+      "sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137",
+      "bytes": 733357
+    },
+    "kang_run_closeout/figures/regulatory_programs.svg": {
+      "sha256": "80a511b466686a06bc171f90eadcb5d7316ed2fad8d9d06bc0404c1d8d256c6b",
+      "bytes": 48128
+    },
+    "kang_run_closeout/figures/regulatory_programs_samples.csv": {
+      "sha256": "fb827f9a01948df281d279ace5e2270ef4bc49f529034524fe99bfc7ece7cf3e",
+      "bytes": 9983
+    },
+    "kang_run_closeout/figures/regulatory_programs_summaries.csv": {
+      "sha256": "cba6b95ffa2e93c8699003738e1596fcc8035b29f4df6862846b00113f5b89f8",
+      "bytes": 2790
+    },
+    "kang_run_closeout/figures/state_geometry.json": {
+      "sha256": "f713c431f2abeedcfa36e5866b3bb47a7f81246ed7fc58593b6c8a99574d3626",
+      "bytes": 3129
+    },
+    "kang_run_closeout/figures/state_geometry.pdf": {
+      "sha256": "50f4183910f317aa89a26da2ac3f08493af52e8596f6d2a08d849d321fecfaa7",
+      "bytes": 25319
+    },
+    "kang_run_closeout/figures/state_geometry.png": {
+      "sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33",
+      "bytes": 388378
+    },
+    "kang_run_closeout/figures/state_geometry.svg": {
+      "sha256": "ec8f4e931e38125080f8fb09cd1e73fe9d335444f73019b9454ab1175fb66b02",
+      "bytes": 28618
+    },
+    "kang_run_closeout/figures/state_geometry_centers.csv": {
+      "sha256": "46f11b12265c479f65f074204a858227d5537a888bccd59a1ae1b51405ba9cda",
+      "bytes": 2889
+    },
+    "kang_run_closeout/figures/state_geometry_effects_30pc.csv": {
+      "sha256": "792e3508c939b3d144ba7bd78089cdd7c4b7c7dd40e4316a79657188bbb696f3",
+      "bytes": 1444
+    },
+    "kang_run_closeout/input_audit.json": {
+      "sha256": "8be5b81bf147303fafaee6f545df47f987e3e20c6c9a4e70c5fcabdc81979b14",
+      "bytes": 2025
+    },
+    "kang_run_closeout/integration_validation.json": {
+      "sha256": "d1328096d33a9a9341d74765870c4e7924a091efbc06b30d06021521ef58b811",
+      "bytes": 756
+    },
+    "kang_run_closeout/kernels/regcomm/kernel.json": {
+      "sha256": "025307c42fa48dc1f97c1c02f154ac008246c159a221e911bffbe678f0694188",
+      "bytes": 283
+    },
+    "kang_run_closeout/mplconfig/fontlist-v3.11.0.json": {
+      "sha256": "834e41416c85d761dd560e9ec168f2999bc1546e919f9fe26ee90fb8f2661634",
+      "bytes": 184075
+    },
+    "kang_run_closeout/native_reuse_receipt.json": {
+      "sha256": "d5dde7cda4a2a26a7bf6d08f4e388729fc0b9fc6121cd7142c85982bac69c72e",
+      "bytes": 29590
+    },
+    "kang_run_closeout/normalized.h5ad": {
+      "sha256": "b0fd808ccb800328a837979b337ce8268618b00272b805f047ee74b436094ba0",
+      "bytes": 42419960
+    },
+    "kang_run_closeout/representation_mapping.npz": {
+      "sha256": "10615bcf4c9c72c1bfb5d51d5f052694fc64a522fc8b2918d693df292ff909c0",
+      "bytes": 1088846
+    },
+    "kang_run_closeout/representations.h5ad": {
+      "sha256": "f6ae88f2a8ffeb8176e5029703ac1516415dd06c784fff32cdcf4fd8014a70d9",
+      "bytes": 64000790
+    },
+    "kang_run_closeout/review_validation.json": {
+      "sha256": "059b9c627530e48ac434f2cbc1ef6e1ab1f30ecd4e6837b1611e457b76b8d85d",
+      "bytes": 686
+    },
+    "kang_run_closeout/tables/cellsign_all_priors.csv.gz": {
+      "sha256": "8180bd500c7fbcdf51baf827daa05cb7766add22e38b67d423a3be00bde2cad2",
+      "bytes": 3301
+    },
+    "kang_run_closeout/tables/cellsign_bridge_audit.csv.gz": {
+      "sha256": "a92be336b233a961bda4eabee770434af95d3b684b86609b8fac131bd84b745f",
+      "bytes": 206655
+    },
+    "kang_run_closeout/tables/cellsign_prior.csv.gz": {
+      "sha256": "c2e16aec22675b4ae102a26910f3613caf0baf3494c311f9fffdb457cc768209",
+      "bytes": 567
+    },
+    "kang_run_closeout/tables/communication_samples.csv.gz": {
+      "sha256": "98c1928da55f7edacabe7f9d1b6a025bdfe56f305a56e18f40b09b862b90f03a",
+      "bytes": 9440600
+    },
+    "kang_run_closeout/tables/communication_summary.csv.gz": {
+      "sha256": "d18e2bd8281ad362c149fcaca2dfaed36fbceb602ec8e56e5621fd2c73a45bf2",
+      "bytes": 951645
+    },
+    "kang_run_closeout/tables/component_expression.csv.gz": {
+      "sha256": "20e9671750032e275c5061b86261086ee19d17b6cfcc9e1d727ff6a822707ab3",
+      "bytes": 569819
+    },
+    "kang_run_closeout/tables/component_support.csv.gz": {
+      "sha256": "99df8babbd67f6938153d508528c39e68c3846c3ff2a183924d2a3ab61bccd54",
+      "bytes": 1321626
+    },
+    "kang_run_closeout/tables/composition.csv.gz": {
+      "sha256": "184de9d956f27a5d75fb9c74438c7bb432297e69fbcdd7c64826cf75a23210cb",
+      "bytes": 888
+    },
+    "kang_run_closeout/tables/displayed_communication.csv.gz": {
+      "sha256": "5aba7f4b754ef6c8d79f7781d41304b3bd9b2a98db4f990c3f2b6bc995b2d2d4",
+      "bytes": 1485
+    },
+    "kang_run_closeout/tables/exogenous_ifnb1_check.csv.gz": {
+      "sha256": "ea3f87165d1422ee1137d7bf8940350db4267f8b849a311d0d0401b641a07f6b",
+      "bytes": 1600
+    },
+    "kang_run_closeout/tables/explanation_cells.csv.gz": {
+      "sha256": "1d5d98b510b02ea5070ae53cb3ef921abf06e1481b0d41a2032691bebf9817b1",
+      "bytes": 356116
+    },
+    "kang_run_closeout/tables/explanation_composition.csv.gz": {
+      "sha256": "caf5f7fc8ea0ce3da77d9511ff81cc67cd04b73b8dd97c04fdecd7d8fb1a7b42",
+      "bytes": 101
+    },
+    "kang_run_closeout/tables/explanation_genes.csv.gz": {
+      "sha256": "5804091565e359f02357b49e08fa626cad11fa72bfe6095032c9dba4d65b96a0",
+      "bytes": 1213600
+    },
+    "kang_run_closeout/tables/explanation_local_genes.csv.gz": {
+      "sha256": "1d7e9af7e8fb0dbd14e000e20791644cffda8693e457881092b3a479c349353e",
+      "bytes": 167
+    },
+    "kang_run_closeout/tables/explanation_local_summary.csv.gz": {
+      "sha256": "8f670b45095674ccd6cc24110a010ba5a98598f00708f0096e20cb7c4e7bfdd6",
+      "bytes": 176
+    },
+    "kang_run_closeout/tables/explanation_module_membership.csv.gz": {
+      "sha256": "d08f5764c2b7f3c6b2a4897169ad9a0a932afc7715ce2795f4295d8543b81bfd",
+      "bytes": 80
+    },
+    "kang_run_closeout/tables/explanation_programs.csv.gz": {
+      "sha256": "0af5cbf2bd59a617faa0c44a0eb99a0fcc54d477f07865455e819074403a7b76",
+      "bytes": 116
+    },
+    "kang_run_closeout/tables/explanation_regulators.csv.gz": {
+      "sha256": "54e2b6ea1717433fed8ace5daaa9765690854aa6ed93293f2a7d8c9239ff179f",
+      "bytes": 372
+    },
+    "kang_run_closeout/tables/explanation_regulon_membership.csv.gz": {
+      "sha256": "3149ba747003180d45d7d2fa5632bc42209363810241f3e239f7363cfe8ce0da",
+      "bytes": 1749
+    },
+    "kang_run_closeout/tables/explanation_samples.csv.gz": {
+      "sha256": "059483a9f81821df55d182041dc245cfa8d759355026f9fcd7a461bd78dd8b10",
+      "bytes": 674
+    },
+    "kang_run_closeout/tables/explanation_summary.csv.gz": {
+      "sha256": "f1e3857aa697d33b8e1453ccc68fa98a70a641f6a9ec634dd4219966310d5024",
+      "bytes": 310
+    },
+    "kang_run_closeout/tables/feature_order.csv.gz": {
+      "sha256": "87fb90242be9cd6a07fc9dd1fa7ab8564d0b51437d8c7d7f81aaf0612e264cac",
+      "bytes": 228987
+    },
+    "kang_run_closeout/tables/geometry.csv.gz": {
+      "sha256": "0e2d8d11bce99d3d87e8c804f8851045d6ff794f82fd1d9c6a181e52bf381a15",
+      "bytes": 576
+    },
+    "kang_run_closeout/tables/ifnb1_component_support.csv.gz": {
+      "sha256": "ce8f495fb58bc31b1dd2bd84669df849477f5b0d5109acfc4ae9fe9ab3dc7b44",
+      "bytes": 7597
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1015_ctrl.csv.gz": {
+      "sha256": "584c4670162342f67f3fc3782f9a789208a109b2d86512e0c75d74a7a4b752ce",
+      "bytes": 1039515
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1015_stim.csv.gz": {
+      "sha256": "6bbc2c4e02f60d6087d40d1e1e3d0d402eb31dffa9bf518283fe1af040aa6ff9",
+      "bytes": 1037461
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1016_ctrl.csv.gz": {
+      "sha256": "5ad26cb0eddd05aa76af0b1a482a413aad5f65ef4f3db331e623cfbf1b5d1778",
+      "bytes": 1011701
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1016_stim.csv.gz": {
+      "sha256": "8311719063e36db761c93570f08ade6edf536edf24639ab7b04498d5c72b4b79",
+      "bytes": 994038
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_101_ctrl.csv.gz": {
+      "sha256": "1f9c427f392a5d279651f7eb18e7e0aab0ba9174baef617ce9978431f461bf20",
+      "bytes": 992323
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_101_stim.csv.gz": {
+      "sha256": "6901d0bddfedab0361268263fba7ea10300da1b58953f315728a42a1a44b7544",
+      "bytes": 993230
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1039_ctrl.csv.gz": {
+      "sha256": "1c486a523f50eebb8207bf4d96a90f2e1eddc983f501067d66d6058ca875ca38",
+      "bytes": 979170
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1039_stim.csv.gz": {
+      "sha256": "ec50104ffc6983a76e75c1f76509a974fdee21d4f7f00718aae9b24302c2e5f2",
+      "bytes": 983803
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_107_ctrl.csv.gz": {
+      "sha256": "eca9460942da4bf4ff57f7b68f131588ec181ceb358a68943ca4072ad8573959",
+      "bytes": 973388
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_107_stim.csv.gz": {
+      "sha256": "b1800623d06237e402ffd0726128ee5f6c1e47c74b893ca791eeabf533a03c93",
+      "bytes": 964027
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1244_ctrl.csv.gz": {
+      "sha256": "2b1d6e9dcc4f4f9ebc250fdf06cb4ae853985663895a71bc1a757a87fd4c4f9d",
+      "bytes": 1023988
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1244_stim.csv.gz": {
+      "sha256": "cbe411d0cea3a7384d84561466df9aa97584a19560bcf04991e36ccd1da63a76",
+      "bytes": 1012962
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1256_ctrl.csv.gz": {
+      "sha256": "65c13705416073f0d0b4cd09ad062619cde4d7e08b54cc0bd692c98a3dab8ea7",
+      "bytes": 1031119
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1256_stim.csv.gz": {
+      "sha256": "d30755116daa448079e0fff1897487ebe8994b0eb844aa819862eb26d09d9c09",
+      "bytes": 1024902
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1488_ctrl.csv.gz": {
+      "sha256": "e5a60bc273e47f471ea62c9ec5e44b73f2e222c32cab5994b54445a20dcab6c1",
+      "bytes": 1026502
+    },
+    "kang_run_closeout/tables/imported_GSE96583_patient_1488_stim.csv.gz": {
+      "sha256": "6924aee9254ae9a07f2ee99a729751bfd51d7e891d4ef05afd0ef76eb5cb18b0",
+      "bytes": 1024847
+    },
+    "kang_run_closeout/tables/integrated_evidence.csv.gz": {
+      "sha256": "004fabd7bd311ead3f95fd179f646586f4656cb66174af9fa38fecabfea88946",
+      "bytes": 1822299
+    },
+    "kang_run_closeout/tables/interaction_catalog.csv.gz": {
+      "sha256": "43938524e4c3c1a554d45335dc77a05112f95c143c6e28457d600288a8532a09",
+      "bytes": 33359
+    },
+    "kang_run_closeout/tables/local_geometry_ordered_rank_summary.csv.gz": {
+      "sha256": "65e2ced375e50214b1c01790dc2942e178a79e97e3e1c493d6ec8cc64fb66154",
+      "bytes": 259
+    },
+    "kang_run_closeout/tables/local_geometry_pair_summary.csv.gz": {
+      "sha256": "4e60a95d13e267d37402a691b7d73faf3d0efe0a31d4eacef4e02a34c02277d6",
+      "bytes": 5970
+    },
+    "kang_run_closeout/tables/local_geometry_representation_summary.csv.gz": {
+      "sha256": "ff92a7fdc0fe4e7895d894c340233096edcb637cdff94562518074397ac850da",
+      "bytes": 467
+    },
+    "kang_run_closeout/tables/local_geometry_state_graph_summary.csv.gz": {
+      "sha256": "4c2c5670e11deed3fccd6cf413c7a0ac882848591c32d17f722231137f576fce",
+      "bytes": 324
+    },
+    "kang_run_closeout/tables/local_geometry_state_pair_summary.csv.gz": {
+      "sha256": "ebdbbf57b5c7ee93c3dea8e9e92ddd0767c0ee4643ad32db8704708f7dccf364",
+      "bytes": 4090
+    },
+    "kang_run_closeout/tables/populations.csv.gz": {
+      "sha256": "273bd389f364d8858faaa41f029987cdc7b87ea294e0b6f58846ff41b4077554",
+      "bytes": 2353
+    },
+    "kang_run_closeout/tables/program_samples.csv.gz": {
+      "sha256": "8b228324d99d05459cb89e9428efee0ea91869b9c8b76c27945bcfea61a0e9e4",
+      "bytes": 1414
+    },
+    "kang_run_closeout/tables/program_summary.csv.gz": {
+      "sha256": "5c7e37a49f73d6c8a1cb817d6da8015e2a58463555ea9f9d8b8327f7db8accc0",
+      "bytes": 853
+    },
+    "kang_run_closeout/tables/regulatory_prior.csv.gz": {
+      "sha256": "83390ca10f0cbc70e449362c250341601ee5f584c6cfd53085be06ebca3dcb23",
+      "bytes": 2101
+    },
+    "kang_run_closeout/tables/representation_class_agreement.csv.gz": {
+      "sha256": "0df3976384921f607d87417dc18fa3872c7bdb9b2f415e89d056ece398ab7a33",
+      "bytes": 198
+    },
+    "kang_run_closeout/tables/representation_consensus_state.csv.gz": {
+      "sha256": "ec17670b76669331045efc97ef7fbe3040a2bb3e3d3a75b7c076f91dc008e6d2",
+      "bytes": 539
+    },
+    "kang_run_closeout/tables/representation_per_rep_state.csv.gz": {
+      "sha256": "c91cf6ca9d1debd5e6fff7c3e24a0288ad09b64fbc6e016166296d864386ac6e",
+      "bytes": 784
+    },
+    "kang_run_closeout/tables/representation_rank_correlation.csv.gz": {
+      "sha256": "1b6d7402398cf0a2786e4985d19ae59946ebc9286a7cac5d6df22c2a6028b94e",
+      "bytes": 129
+    },
+    "kang_run_closeout/tables/required_components.csv.gz": {
+      "sha256": "38d29192cabf1f73d5a4217d0483a84c322a2f82d6ef2ec2171496ee7d194a23",
+      "bytes": 10373
+    },
+    "kang_run_closeout/tables/sample_centers.csv.gz": {
+      "sha256": "4c3bc31ee7cac6077eae29e0d7b2387cd348ae365322a31ad56e465acb1bfe8a",
+      "bytes": 13406
+    },
+    "kang_run_closeout/tables/state_report.csv.gz": {
+      "sha256": "27aaf1067758222594da87721d9e04edae0736c84e32612eb022e0369fcc8710",
+      "bytes": 1038
+    },
+    "kang_run_closeout/validation_report.json": {
+      "sha256": "f1545c7100a1824f74d737825f17e19fe0d2922b3c79ca4c60a8db4568d51bca",
+      "bytes": 59624
+    },
+    "kang_kernel_startup_attempt/kernels/regcomm/kernel.json": {
+      "sha256": "025307c42fa48dc1f97c1c02f154ac008246c159a221e911bffbe678f0694188",
+      "bytes": 283
+    },
+    "kang_kernel_startup_attempt/startup_receipt.json": {
+      "sha256": "b6e20aeaecbe2a2d7112f3a874b0c1303fa0439fb1582565d02e884b96874872",
+      "bytes": 236
+    },
+    "kang_kernel_interrupted_attempt/analysis_validation.json": {
+      "sha256": "c22c968dc9b51e05351c313b71577d7136348b3b2f03fe1e704a3abd5bc3e739",
+      "bytes": 1161
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/counts.h5ad": {
+      "sha256": "72682c41c226b3fa3ae8b47e07c42224ac14b1ce87693a07faac7e562b4e7363",
+      "bytes": 5722946
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted.tsv": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/means_result.tsv": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/metadata.tsv": {
+      "sha256": "bdee1bc250593308a0971f8534268d21de750159e3d5e1b7d7975dc50d748e79",
+      "bytes": 163767
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/run.json": {
+      "sha256": "fc3e15cd822ed7fe5915f08a88b303bc877ba265d30259208e1ae9c36cf7c644",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/counts.h5ad": {
+      "sha256": "02c971807a453ae77a4bf0f6937986815610e7cff44e435d4ef93d86d8084725",
+      "bytes": 5199526
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/deconvoluted.tsv": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/deconvoluted_percents.tsv": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/means_result.tsv": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/metadata.tsv": {
+      "sha256": "8e4f9538fa9c39a7bba497755366668727f5e835d91f91411a385c6a8a90eff9",
+      "bytes": 140773
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/run.json": {
+      "sha256": "48e9c0958ffaf66a907c5c517e43bec52bee3c26896ad6cc184196699b0fe01b",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/counts.h5ad": {
+      "sha256": "f8da9a59a8c31272ae1d6a6c6773cd73c5340e0b0f60806f9803e7ae544f13ad",
+      "bytes": 3735482
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted.tsv": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/means_result.tsv": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/metadata.tsv": {
+      "sha256": "306eec83b15c2402b6040ce205c30aaadf6a5e680c9723f2f5c0e620fd589ed3",
+      "bytes": 103071
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/run.json": {
+      "sha256": "a1979b365be60d163ac49bbd8a18ab634f5ebbd912c5a3daa5e7a97f42e71bea",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/counts.h5ad": {
+      "sha256": "cb6757f08d4a5129771988337c77d7374f7ca9c9837fa488b9a7935674173b78",
+      "bytes": 3635680
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/deconvoluted.tsv": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/deconvoluted_percents.tsv": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/means_result.tsv": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/metadata.tsv": {
+      "sha256": "a7d935dad598f2471952cbf580c44acd3a18672ee653ca56c0c1215b47515ed2",
+      "bytes": 97728
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/run.json": {
+      "sha256": "a0cd9eab3680aa0aabee3fa12a285007193b3b1e095dac5953cf15212a2ad3a6",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/counts.h5ad": {
+      "sha256": "21906e975b44f0e422c3d72d872a0cdd93f3d12f9e1b5f60f51f2fe33f27242f",
+      "bytes": 2540003
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/deconvoluted.tsv": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/means_result.tsv": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/metadata.tsv": {
+      "sha256": "5f726b57f43a13e2c5d4e7cc9cd7d048b4df97a3f21a205d0833805d4e10ee6a",
+      "bytes": 50523
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/run.json": {
+      "sha256": "42b4a8f398079d7b8837bc05ad43ae36e714fea2034ed139207bd02435d6676b",
+      "bytes": 539
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/counts.h5ad": {
+      "sha256": "e93214547618d016f28383b2b786fcf216755354f02a7921937273ef80dfc0f6",
+      "bytes": 3174288
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/deconvoluted.tsv": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/deconvoluted_percents.tsv": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/means_result.tsv": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/metadata.tsv": {
+      "sha256": "fe660b087607d83dd7e9642b828bcc6e0ab33e568b145eb70f94d45c2e519359",
+      "bytes": 68731
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/run.json": {
+      "sha256": "b25a29f9182027d0ee787d2a91205392dc0bbf84ebcd2e2fbf17657a6bb34bd2",
+      "bytes": 539
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_101_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/counts.h5ad": {
+      "sha256": "6639dfca6c8a5ced4b14f2e59f7eb096330d665b4e45a0c517363550596e22cd",
+      "bytes": 1766061
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted.tsv": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/means_result.tsv": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/metadata.tsv": {
+      "sha256": "929944f7b774254e734a123b3f10a9672df741dc348892876e6c6f53d0629d9a",
+      "bytes": 27840
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/run.json": {
+      "sha256": "a99e49e5940593ad03916233d222df230da92058f5e7c85a8f6531674be6dfa7",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/counts.h5ad": {
+      "sha256": "63a4e5e1ebd79d6946e867e4181d9f5e0e28150fae9c86ec4b5c2defde0f0e0c",
+      "bytes": 2113932
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/deconvoluted.tsv": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/deconvoluted_percents.tsv": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/means_result.tsv": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/metadata.tsv": {
+      "sha256": "348f88624bcf2963a1e1fdcd32d0e8f602d3f57eba0d083e3acd230ca86c1415",
+      "bytes": 38656
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/run.json": {
+      "sha256": "028f6d5f64d5cd897756a0033866a3ae8396dbb47ac0c1749efab90f26deaa9b",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/counts.h5ad": {
+      "sha256": "116267e8d7da9d486cdfffdb980a83a7a92a6ec401350fb49af5ac55f9bbe58c",
+      "bytes": 1919819
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/deconvoluted.tsv": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/means_result.tsv": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/metadata.tsv": {
+      "sha256": "30ba029828adf995b45ae1cd03a96993ffb6ff3d17def3c66ffc6da37092c6d1",
+      "bytes": 30754
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/run.json": {
+      "sha256": "efdb23bceb56ab200d9844cda04ea59b953b84f409cd1a2cece322d0cb22c91d",
+      "bytes": 539
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/counts.h5ad": {
+      "sha256": "e568652471a829a0825dc05d5c65cada79b3c46a8d4328d401eaca0f99a10280",
+      "bytes": 1952298
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/deconvoluted.tsv": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/deconvoluted_percents.tsv": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/means_result.tsv": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/metadata.tsv": {
+      "sha256": "03f85e457c4a0a8ee93e8d83e61a1dea2a957f5275cc0e4bda47a67eea80b593",
+      "bytes": 31008
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/run.json": {
+      "sha256": "b5cc56fa2aa47066fbdf24d543628b3ca11dfbad16b974ad3ffb13798d918eca",
+      "bytes": 539
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_107_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/counts.h5ad": {
+      "sha256": "b25dbe70215757568db457b56c2c58ea1ba30464c4a2a2df73a6fe9ed44894b9",
+      "bytes": 4199190
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted.tsv": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/means_result.tsv": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/metadata.tsv": {
+      "sha256": "aa7b5f0bb6eb2db44d18445d7dabaac575629bc19f39ff513c92a8482eeadd56",
+      "bytes": 112267
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/run.json": {
+      "sha256": "111c48e2dc577573f0c4d3449bedc9d68e42778b6ff1293cb6b5d894f76c0ba3",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/counts.h5ad": {
+      "sha256": "3727829d2868948790e1d8a938654c2e9e279e82da8bf6428cd078a1e8c6784e",
+      "bytes": 3559181
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/deconvoluted.tsv": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/deconvoluted_percents.tsv": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/means_result.tsv": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/metadata.tsv": {
+      "sha256": "d94063153ba2731e9a6af527783bbfe02243555ba99dc3875f5a88d174d7f457",
+      "bytes": 87145
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/run.json": {
+      "sha256": "1e20afb123d944f14b1df77c4215254011613a5ec1cc1732f8e6ed798c714423",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/counts.h5ad": {
+      "sha256": "58713a72f63177dcccac2d068e985dd7edb80305650ab66bcb0a469f5c0a69a1",
+      "bytes": 4533275
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted.tsv": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/means_result.tsv": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/metadata.tsv": {
+      "sha256": "0ebecd2e1009c78b2a9bf38148bc2f7beb0e3ab38f49350c20135af9c962f12c",
+      "bytes": 124821
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/run.json": {
+      "sha256": "96f5b84ced39e87072af409a43bfc95aab8b597b34bbb6fded4aa75d51da4099",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/counts.h5ad": {
+      "sha256": "1351537b38fcb590449be5227e2f2ed0466a51358887e128b1d097f452b5c26f",
+      "bytes": 4472942
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/deconvoluted.tsv": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/deconvoluted_percents.tsv": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/means_result.tsv": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/metadata.tsv": {
+      "sha256": "705e9c1a20238aa6f7257a4437a785621e8c9650b4ba89a8475bc864df6b97f2",
+      "bytes": 120209
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/run.json": {
+      "sha256": "2c2e56afd4a70e22ff21675de106f1878dbf47daf0451974db23e43a9b4b7a3e",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/counts.h5ad": {
+      "sha256": "f3cfc4d0b2e3cb25c5dbfa8dbe1d623d9adf40c91315ff296c86d3cb5f18bc10",
+      "bytes": 4192421
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted.tsv": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/means_result.tsv": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/metadata.tsv": {
+      "sha256": "c659fe2682a380efd3062e9a9ffdaec9c5f462bef24d16cb8d97d8f0191b5085",
+      "bytes": 120527
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/run.json": {
+      "sha256": "fda40c2c947851ff8367e555994f40ce25e4ef7244fde83c45345fb9f3cebb3a",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/counts.h5ad": {
+      "sha256": "e17b2f1e6f5e38e4cb2c096ec517d6788c8169d2c6446a379dbb48579e6bbe56",
+      "bytes": 5187022
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/deconvoluted.tsv": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/deconvoluted_percents.tsv": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/means_result.tsv": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/metadata.tsv": {
+      "sha256": "e51ce6ff0931282f9374ed3474f85b92d7a7262119854a51e1be3b5761c028f9",
+      "bytes": 151143
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/run.json": {
+      "sha256": "af7288a92706a4587b43c303e1c04f086521d4966c74447bd4f3ef6899700800",
+      "bytes": 540
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937
+    },
+    "kang_kernel_interrupted_attempt/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874
+    },
+    "kang_kernel_interrupted_attempt/communication_provenance.json": {
+      "sha256": "14890d817a6d69289256956bc31b0c66a8d960735e893554f3c0c3c919feef72",
+      "bytes": 89743
+    },
+    "kang_kernel_interrupted_attempt/environment.json": {
+      "sha256": "da20cc7383a7b0daf407489e3625507c9a0b87689618aafb8a4a850e46a009c5",
+      "bytes": 10829
+    },
+    "kang_kernel_interrupted_attempt/figures/composition.json": {
+      "sha256": "7237d92d88cdf0eb452136314546691b295ceab75be8f004e67076f914958c48",
+      "bytes": 2100
+    },
+    "kang_kernel_interrupted_attempt/figures/composition.pdf": {
+      "sha256": "d4481d231434e1544a7166ccbb0fced5fa1e6642fc87a76949b11d8f4cea2075",
+      "bytes": 20181
+    },
+    "kang_kernel_interrupted_attempt/figures/composition.png": {
+      "sha256": "1c58103fa06a0e85960d7cc75b98b95e80fa659bb6eea898a809fb0373c290dd",
+      "bytes": 189566
+    },
+    "kang_kernel_interrupted_attempt/figures/composition.svg": {
+      "sha256": "33adc97e13fccf8811adeeefd7d82a661fa3b8deaf666504cb24de9d36698315",
+      "bytes": 44067
+    },
+    "kang_kernel_interrupted_attempt/figures/composition_data.csv": {
+      "sha256": "ec4ed317412e2022014e61f3dae86f6375dd6f4be08d0884a4d2fcb7a5590b8a",
+      "bytes": 21058
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves.json": {
+      "sha256": "88148b942def9cca22431fe7c1205c824e87a31ebe01a54ab84657b444398fdf",
+      "bytes": 7843
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves.pdf": {
+      "sha256": "354c33c442f9814524067580add9ab3df5c51963dea2f6062db03a4c2cf4edb8",
+      "bytes": 295383
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves.png": {
+      "sha256": "436ae244df9eef3ce3b3294eae8e403af03846ace99e341e4d8358cd6e6e6297",
+      "bytes": 806952
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves.svg": {
+      "sha256": "7057a7626d219d3d5a92acde926e39b73e338d376d42f714c947c49da2902b5c",
+      "bytes": 573967
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves_cells.csv": {
+      "sha256": "68f2a627d3269144074406ddcdfec8c66f55d06b00648e4a1c67800a65dd38a7",
+      "bytes": 2467592
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves_coverage.csv": {
+      "sha256": "872c32f24dbbd5c14afb69478a31399dbc565b590d2bb1ccb524fd1fe69209c0",
+      "bytes": 1384
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves_curves.csv": {
+      "sha256": "1f96ccde46fe32d2c6dcff90b61332f2c9be581334c1dd831691a0f1734ddd6e",
+      "bytes": 49650
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves_features.csv": {
+      "sha256": "994622b075ee55da347e31386308961726322002ed7586d7c0831852f3524119",
+      "bytes": 243
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves_panel_status.csv": {
+      "sha256": "f7bb47694b8daee0c380618c96a063cec9e29d392961da813ba58b91d962d84f",
+      "bytes": 142
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves_sample_curves.csv": {
+      "sha256": "8f56abdac0bd30a1657e545ef17ead5c1b35181328c522a0063760821c90e87d",
+      "bytes": 355351
+    },
+    "kang_kernel_interrupted_attempt/figures/native_shift_curves_sample_expression.csv": {
+      "sha256": "2824c295f1bed697b9064c495414991c83121fe4242712e37b6ae7d4c036524e",
+      "bytes": 4779
+    },
+    "kang_kernel_interrupted_attempt/figures/regulatory_programs.json": {
+      "sha256": "9bdc366447a569c4b619420c98f3c15371a2e04c908366a8c1bc988ca501029a",
+      "bytes": 3610
+    },
+    "kang_kernel_interrupted_attempt/figures/regulatory_programs.pdf": {
+      "sha256": "cff33ba991a6ebea8f7cab17203951c289756fecab646e2eec1db132d8e0b557",
+      "bytes": 28461
+    },
+    "kang_kernel_interrupted_attempt/figures/regulatory_programs.png": {
+      "sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137",
+      "bytes": 733357
+    },
+    "kang_kernel_interrupted_attempt/figures/regulatory_programs.svg": {
+      "sha256": "80a511b466686a06bc171f90eadcb5d7316ed2fad8d9d06bc0404c1d8d256c6b",
+      "bytes": 48128
+    },
+    "kang_kernel_interrupted_attempt/figures/regulatory_programs_samples.csv": {
+      "sha256": "fb827f9a01948df281d279ace5e2270ef4bc49f529034524fe99bfc7ece7cf3e",
+      "bytes": 9983
+    },
+    "kang_kernel_interrupted_attempt/figures/regulatory_programs_summaries.csv": {
+      "sha256": "cba6b95ffa2e93c8699003738e1596fcc8035b29f4df6862846b00113f5b89f8",
+      "bytes": 2790
+    },
+    "kang_kernel_interrupted_attempt/figures/state_geometry.json": {
+      "sha256": "f713c431f2abeedcfa36e5866b3bb47a7f81246ed7fc58593b6c8a99574d3626",
+      "bytes": 3129
+    },
+    "kang_kernel_interrupted_attempt/figures/state_geometry.pdf": {
+      "sha256": "50f4183910f317aa89a26da2ac3f08493af52e8596f6d2a08d849d321fecfaa7",
+      "bytes": 25319
+    },
+    "kang_kernel_interrupted_attempt/figures/state_geometry.png": {
+      "sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33",
+      "bytes": 388378
+    },
+    "kang_kernel_interrupted_attempt/figures/state_geometry.svg": {
+      "sha256": "ec8f4e931e38125080f8fb09cd1e73fe9d335444f73019b9454ab1175fb66b02",
+      "bytes": 28618
+    },
+    "kang_kernel_interrupted_attempt/figures/state_geometry_centers.csv": {
+      "sha256": "46f11b12265c479f65f074204a858227d5537a888bccd59a1ae1b51405ba9cda",
+      "bytes": 2889
+    },
+    "kang_kernel_interrupted_attempt/figures/state_geometry_effects_30pc.csv": {
+      "sha256": "792e3508c939b3d144ba7bd78089cdd7c4b7c7dd40e4316a79657188bbb696f3",
+      "bytes": 1444
+    },
+    "kang_kernel_interrupted_attempt/input_audit.json": {
+      "sha256": "8be5b81bf147303fafaee6f545df47f987e3e20c6c9a4e70c5fcabdc81979b14",
+      "bytes": 2025
+    },
+    "kang_kernel_interrupted_attempt/interruption_receipt.json": {
+      "sha256": "a1f24b58b730247712e998ea3f1560504f01c2a65bd0809ce9332ba1c5911c82",
+      "bytes": 233
+    },
+    "kang_kernel_interrupted_attempt/kernels/regcomm/kernel.json": {
+      "sha256": "025307c42fa48dc1f97c1c02f154ac008246c159a221e911bffbe678f0694188",
+      "bytes": 283
+    },
+    "kang_kernel_interrupted_attempt/mplconfig/fontlist-v3.11.0.json": {
+      "sha256": "27ec30576cc018be2fee4df971fc3620f175d37f51f8c68bab7198590add40b0",
+      "bytes": 184075
+    },
+    "kang_kernel_interrupted_attempt/native_reuse_receipt.json": {
+      "sha256": "d5dde7cda4a2a26a7bf6d08f4e388729fc0b9fc6121cd7142c85982bac69c72e",
+      "bytes": 29590
+    },
+    "kang_kernel_interrupted_attempt/normalized.h5ad": {
+      "sha256": "b0fd808ccb800328a837979b337ce8268618b00272b805f047ee74b436094ba0",
+      "bytes": 42419960
+    },
+    "kang_kernel_interrupted_attempt/representation_mapping.npz": {
+      "sha256": "10615bcf4c9c72c1bfb5d51d5f052694fc64a522fc8b2918d693df292ff909c0",
+      "bytes": 1088846
+    },
+    "kang_kernel_interrupted_attempt/representations.h5ad": {
+      "sha256": "f6ae88f2a8ffeb8176e5029703ac1516415dd06c784fff32cdcf4fd8014a70d9",
+      "bytes": 64000790
+    },
+    "kang_kernel_interrupted_attempt/tables/cellsign_all_priors.csv.gz": {
+      "sha256": "8180bd500c7fbcdf51baf827daa05cb7766add22e38b67d423a3be00bde2cad2",
+      "bytes": 3301
+    },
+    "kang_kernel_interrupted_attempt/tables/cellsign_prior.csv.gz": {
+      "sha256": "c2e16aec22675b4ae102a26910f3613caf0baf3494c311f9fffdb457cc768209",
+      "bytes": 567
+    },
+    "kang_kernel_interrupted_attempt/tables/communication_samples.csv.gz": {
+      "sha256": "98c1928da55f7edacabe7f9d1b6a025bdfe56f305a56e18f40b09b862b90f03a",
+      "bytes": 9440600
+    },
+    "kang_kernel_interrupted_attempt/tables/component_expression.csv.gz": {
+      "sha256": "20e9671750032e275c5061b86261086ee19d17b6cfcc9e1d727ff6a822707ab3",
+      "bytes": 569819
+    },
+    "kang_kernel_interrupted_attempt/tables/component_support.csv.gz": {
+      "sha256": "99df8babbd67f6938153d508528c39e68c3846c3ff2a183924d2a3ab61bccd54",
+      "bytes": 1321626
+    },
+    "kang_kernel_interrupted_attempt/tables/composition.csv.gz": {
+      "sha256": "184de9d956f27a5d75fb9c74438c7bb432297e69fbcdd7c64826cf75a23210cb",
+      "bytes": 888
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_cells.csv.gz": {
+      "sha256": "1d5d98b510b02ea5070ae53cb3ef921abf06e1481b0d41a2032691bebf9817b1",
+      "bytes": 356116
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_composition.csv.gz": {
+      "sha256": "caf5f7fc8ea0ce3da77d9511ff81cc67cd04b73b8dd97c04fdecd7d8fb1a7b42",
+      "bytes": 101
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_genes.csv.gz": {
+      "sha256": "5804091565e359f02357b49e08fa626cad11fa72bfe6095032c9dba4d65b96a0",
+      "bytes": 1213600
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_local_genes.csv.gz": {
+      "sha256": "1d7e9af7e8fb0dbd14e000e20791644cffda8693e457881092b3a479c349353e",
+      "bytes": 167
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_local_summary.csv.gz": {
+      "sha256": "8f670b45095674ccd6cc24110a010ba5a98598f00708f0096e20cb7c4e7bfdd6",
+      "bytes": 176
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_module_membership.csv.gz": {
+      "sha256": "d08f5764c2b7f3c6b2a4897169ad9a0a932afc7715ce2795f4295d8543b81bfd",
+      "bytes": 80
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_programs.csv.gz": {
+      "sha256": "0af5cbf2bd59a617faa0c44a0eb99a0fcc54d477f07865455e819074403a7b76",
+      "bytes": 116
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_regulators.csv.gz": {
+      "sha256": "54e2b6ea1717433fed8ace5daaa9765690854aa6ed93293f2a7d8c9239ff179f",
+      "bytes": 372
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_regulon_membership.csv.gz": {
+      "sha256": "3149ba747003180d45d7d2fa5632bc42209363810241f3e239f7363cfe8ce0da",
+      "bytes": 1749
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_samples.csv.gz": {
+      "sha256": "059483a9f81821df55d182041dc245cfa8d759355026f9fcd7a461bd78dd8b10",
+      "bytes": 674
+    },
+    "kang_kernel_interrupted_attempt/tables/explanation_summary.csv.gz": {
+      "sha256": "f1e3857aa697d33b8e1453ccc68fa98a70a641f6a9ec634dd4219966310d5024",
+      "bytes": 310
+    },
+    "kang_kernel_interrupted_attempt/tables/feature_order.csv.gz": {
+      "sha256": "87fb90242be9cd6a07fc9dd1fa7ab8564d0b51437d8c7d7f81aaf0612e264cac",
+      "bytes": 228987
+    },
+    "kang_kernel_interrupted_attempt/tables/geometry.csv.gz": {
+      "sha256": "0e2d8d11bce99d3d87e8c804f8851045d6ff794f82fd1d9c6a181e52bf381a15",
+      "bytes": 576
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1015_ctrl.csv.gz": {
+      "sha256": "584c4670162342f67f3fc3782f9a789208a109b2d86512e0c75d74a7a4b752ce",
+      "bytes": 1039515
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1015_stim.csv.gz": {
+      "sha256": "6bbc2c4e02f60d6087d40d1e1e3d0d402eb31dffa9bf518283fe1af040aa6ff9",
+      "bytes": 1037461
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1016_ctrl.csv.gz": {
+      "sha256": "5ad26cb0eddd05aa76af0b1a482a413aad5f65ef4f3db331e623cfbf1b5d1778",
+      "bytes": 1011701
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1016_stim.csv.gz": {
+      "sha256": "8311719063e36db761c93570f08ade6edf536edf24639ab7b04498d5c72b4b79",
+      "bytes": 994038
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_101_ctrl.csv.gz": {
+      "sha256": "1f9c427f392a5d279651f7eb18e7e0aab0ba9174baef617ce9978431f461bf20",
+      "bytes": 992323
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_101_stim.csv.gz": {
+      "sha256": "6901d0bddfedab0361268263fba7ea10300da1b58953f315728a42a1a44b7544",
+      "bytes": 993230
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1039_ctrl.csv.gz": {
+      "sha256": "1c486a523f50eebb8207bf4d96a90f2e1eddc983f501067d66d6058ca875ca38",
+      "bytes": 979170
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1039_stim.csv.gz": {
+      "sha256": "ec50104ffc6983a76e75c1f76509a974fdee21d4f7f00718aae9b24302c2e5f2",
+      "bytes": 983803
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_107_ctrl.csv.gz": {
+      "sha256": "eca9460942da4bf4ff57f7b68f131588ec181ceb358a68943ca4072ad8573959",
+      "bytes": 973388
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_107_stim.csv.gz": {
+      "sha256": "b1800623d06237e402ffd0726128ee5f6c1e47c74b893ca791eeabf533a03c93",
+      "bytes": 964027
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1244_ctrl.csv.gz": {
+      "sha256": "2b1d6e9dcc4f4f9ebc250fdf06cb4ae853985663895a71bc1a757a87fd4c4f9d",
+      "bytes": 1023988
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1244_stim.csv.gz": {
+      "sha256": "cbe411d0cea3a7384d84561466df9aa97584a19560bcf04991e36ccd1da63a76",
+      "bytes": 1012962
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1256_ctrl.csv.gz": {
+      "sha256": "65c13705416073f0d0b4cd09ad062619cde4d7e08b54cc0bd692c98a3dab8ea7",
+      "bytes": 1031119
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1256_stim.csv.gz": {
+      "sha256": "d30755116daa448079e0fff1897487ebe8994b0eb844aa819862eb26d09d9c09",
+      "bytes": 1024902
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1488_ctrl.csv.gz": {
+      "sha256": "e5a60bc273e47f471ea62c9ec5e44b73f2e222c32cab5994b54445a20dcab6c1",
+      "bytes": 1026502
+    },
+    "kang_kernel_interrupted_attempt/tables/imported_GSE96583_patient_1488_stim.csv.gz": {
+      "sha256": "6924aee9254ae9a07f2ee99a729751bfd51d7e891d4ef05afd0ef76eb5cb18b0",
+      "bytes": 1024847
+    },
+    "kang_kernel_interrupted_attempt/tables/interaction_catalog.csv.gz": {
+      "sha256": "43938524e4c3c1a554d45335dc77a05112f95c143c6e28457d600288a8532a09",
+      "bytes": 33359
+    },
+    "kang_kernel_interrupted_attempt/tables/local_geometry_ordered_rank_summary.csv.gz": {
+      "sha256": "65e2ced375e50214b1c01790dc2942e178a79e97e3e1c493d6ec8cc64fb66154",
+      "bytes": 259
+    },
+    "kang_kernel_interrupted_attempt/tables/local_geometry_pair_summary.csv.gz": {
+      "sha256": "4e60a95d13e267d37402a691b7d73faf3d0efe0a31d4eacef4e02a34c02277d6",
+      "bytes": 5970
+    },
+    "kang_kernel_interrupted_attempt/tables/local_geometry_representation_summary.csv.gz": {
+      "sha256": "ff92a7fdc0fe4e7895d894c340233096edcb637cdff94562518074397ac850da",
+      "bytes": 467
+    },
+    "kang_kernel_interrupted_attempt/tables/local_geometry_state_graph_summary.csv.gz": {
+      "sha256": "4c2c5670e11deed3fccd6cf413c7a0ac882848591c32d17f722231137f576fce",
+      "bytes": 324
+    },
+    "kang_kernel_interrupted_attempt/tables/local_geometry_state_pair_summary.csv.gz": {
+      "sha256": "ebdbbf57b5c7ee93c3dea8e9e92ddd0767c0ee4643ad32db8704708f7dccf364",
+      "bytes": 4090
+    },
+    "kang_kernel_interrupted_attempt/tables/populations.csv.gz": {
+      "sha256": "273bd389f364d8858faaa41f029987cdc7b87ea294e0b6f58846ff41b4077554",
+      "bytes": 2353
+    },
+    "kang_kernel_interrupted_attempt/tables/program_samples.csv.gz": {
+      "sha256": "8b228324d99d05459cb89e9428efee0ea91869b9c8b76c27945bcfea61a0e9e4",
+      "bytes": 1414
+    },
+    "kang_kernel_interrupted_attempt/tables/program_summary.csv.gz": {
+      "sha256": "5c7e37a49f73d6c8a1cb817d6da8015e2a58463555ea9f9d8b8327f7db8accc0",
+      "bytes": 853
+    },
+    "kang_kernel_interrupted_attempt/tables/regulatory_prior.csv.gz": {
+      "sha256": "83390ca10f0cbc70e449362c250341601ee5f584c6cfd53085be06ebca3dcb23",
+      "bytes": 2101
+    },
+    "kang_kernel_interrupted_attempt/tables/representation_class_agreement.csv.gz": {
+      "sha256": "0df3976384921f607d87417dc18fa3872c7bdb9b2f415e89d056ece398ab7a33",
+      "bytes": 198
+    },
+    "kang_kernel_interrupted_attempt/tables/representation_consensus_state.csv.gz": {
+      "sha256": "ec17670b76669331045efc97ef7fbe3040a2bb3e3d3a75b7c076f91dc008e6d2",
+      "bytes": 539
+    },
+    "kang_kernel_interrupted_attempt/tables/representation_per_rep_state.csv.gz": {
+      "sha256": "c91cf6ca9d1debd5e6fff7c3e24a0288ad09b64fbc6e016166296d864386ac6e",
+      "bytes": 784
+    },
+    "kang_kernel_interrupted_attempt/tables/representation_rank_correlation.csv.gz": {
+      "sha256": "1b6d7402398cf0a2786e4985d19ae59946ebc9286a7cac5d6df22c2a6028b94e",
+      "bytes": 129
+    },
+    "kang_kernel_interrupted_attempt/tables/required_components.csv.gz": {
+      "sha256": "38d29192cabf1f73d5a4217d0483a84c322a2f82d6ef2ec2171496ee7d194a23",
+      "bytes": 10373
+    },
+    "kang_kernel_interrupted_attempt/tables/sample_centers.csv.gz": {
+      "sha256": "4c3bc31ee7cac6077eae29e0d7b2387cd348ae365322a31ad56e465acb1bfe8a",
+      "bytes": 13406
+    },
+    "kang_kernel_interrupted_attempt/tables/state_report.csv.gz": {
+      "sha256": "27aaf1067758222594da87721d9e04edae0736c84e32612eb022e0369fcc8710",
+      "bytes": 1038
+    },
+    "kang_receipt_lifecycle_attempt/analysis_validation.json": {
+      "sha256": "c22c968dc9b51e05351c313b71577d7136348b3b2f03fe1e704a3abd5bc3e739",
+      "bytes": 1161
+    },
+    "kang_receipt_lifecycle_attempt/application.executed.ipynb": {
+      "sha256": "9c5932a9ae33382caa9b416107f82489b14dba8ed6068dd02c7a0511bc97663b",
+      "bytes": 3280313
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/counts.h5ad": {
+      "sha256": "72682c41c226b3fa3ae8b47e07c42224ac14b1ce87693a07faac7e562b4e7363",
+      "bytes": 5722946
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted.tsv": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/means_result.tsv": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/metadata.tsv": {
+      "sha256": "bdee1bc250593308a0971f8534268d21de750159e3d5e1b7d7975dc50d748e79",
+      "bytes": 163767
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/run.json": {
+      "sha256": "fc3e15cd822ed7fe5915f08a88b303bc877ba265d30259208e1ae9c36cf7c644",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/counts.h5ad": {
+      "sha256": "02c971807a453ae77a4bf0f6937986815610e7cff44e435d4ef93d86d8084725",
+      "bytes": 5199526
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/deconvoluted.tsv": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/deconvoluted_percents.tsv": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/means_result.tsv": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/metadata.tsv": {
+      "sha256": "8e4f9538fa9c39a7bba497755366668727f5e835d91f91411a385c6a8a90eff9",
+      "bytes": 140773
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/run.json": {
+      "sha256": "48e9c0958ffaf66a907c5c517e43bec52bee3c26896ad6cc184196699b0fe01b",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/counts.h5ad": {
+      "sha256": "f8da9a59a8c31272ae1d6a6c6773cd73c5340e0b0f60806f9803e7ae544f13ad",
+      "bytes": 3735482
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted.tsv": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/means_result.tsv": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/metadata.tsv": {
+      "sha256": "306eec83b15c2402b6040ce205c30aaadf6a5e680c9723f2f5c0e620fd589ed3",
+      "bytes": 103071
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/run.json": {
+      "sha256": "a1979b365be60d163ac49bbd8a18ab634f5ebbd912c5a3daa5e7a97f42e71bea",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/counts.h5ad": {
+      "sha256": "cb6757f08d4a5129771988337c77d7374f7ca9c9837fa488b9a7935674173b78",
+      "bytes": 3635680
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/deconvoluted.tsv": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/deconvoluted_percents.tsv": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/means_result.tsv": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/metadata.tsv": {
+      "sha256": "a7d935dad598f2471952cbf580c44acd3a18672ee653ca56c0c1215b47515ed2",
+      "bytes": 97728
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/run.json": {
+      "sha256": "a0cd9eab3680aa0aabee3fa12a285007193b3b1e095dac5953cf15212a2ad3a6",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/counts.h5ad": {
+      "sha256": "21906e975b44f0e422c3d72d872a0cdd93f3d12f9e1b5f60f51f2fe33f27242f",
+      "bytes": 2540003
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/deconvoluted.tsv": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/means_result.tsv": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/metadata.tsv": {
+      "sha256": "5f726b57f43a13e2c5d4e7cc9cd7d048b4df97a3f21a205d0833805d4e10ee6a",
+      "bytes": 50523
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/run.json": {
+      "sha256": "42b4a8f398079d7b8837bc05ad43ae36e714fea2034ed139207bd02435d6676b",
+      "bytes": 539
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/counts.h5ad": {
+      "sha256": "e93214547618d016f28383b2b786fcf216755354f02a7921937273ef80dfc0f6",
+      "bytes": 3174288
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/deconvoluted.tsv": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/deconvoluted_percents.tsv": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/means_result.tsv": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/metadata.tsv": {
+      "sha256": "fe660b087607d83dd7e9642b828bcc6e0ab33e568b145eb70f94d45c2e519359",
+      "bytes": 68731
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/run.json": {
+      "sha256": "b25a29f9182027d0ee787d2a91205392dc0bbf84ebcd2e2fbf17657a6bb34bd2",
+      "bytes": 539
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_101_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/counts.h5ad": {
+      "sha256": "6639dfca6c8a5ced4b14f2e59f7eb096330d665b4e45a0c517363550596e22cd",
+      "bytes": 1766061
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted.tsv": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/means_result.tsv": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/metadata.tsv": {
+      "sha256": "929944f7b774254e734a123b3f10a9672df741dc348892876e6c6f53d0629d9a",
+      "bytes": 27840
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/run.json": {
+      "sha256": "a99e49e5940593ad03916233d222df230da92058f5e7c85a8f6531674be6dfa7",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/counts.h5ad": {
+      "sha256": "63a4e5e1ebd79d6946e867e4181d9f5e0e28150fae9c86ec4b5c2defde0f0e0c",
+      "bytes": 2113932
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/deconvoluted.tsv": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/deconvoluted_percents.tsv": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/means_result.tsv": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/metadata.tsv": {
+      "sha256": "348f88624bcf2963a1e1fdcd32d0e8f602d3f57eba0d083e3acd230ca86c1415",
+      "bytes": 38656
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/run.json": {
+      "sha256": "028f6d5f64d5cd897756a0033866a3ae8396dbb47ac0c1749efab90f26deaa9b",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/counts.h5ad": {
+      "sha256": "116267e8d7da9d486cdfffdb980a83a7a92a6ec401350fb49af5ac55f9bbe58c",
+      "bytes": 1919819
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/deconvoluted.tsv": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/means_result.tsv": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/metadata.tsv": {
+      "sha256": "30ba029828adf995b45ae1cd03a96993ffb6ff3d17def3c66ffc6da37092c6d1",
+      "bytes": 30754
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/run.json": {
+      "sha256": "efdb23bceb56ab200d9844cda04ea59b953b84f409cd1a2cece322d0cb22c91d",
+      "bytes": 539
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/counts.h5ad": {
+      "sha256": "e568652471a829a0825dc05d5c65cada79b3c46a8d4328d401eaca0f99a10280",
+      "bytes": 1952298
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/deconvoluted.tsv": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/deconvoluted_percents.tsv": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/means_result.tsv": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/metadata.tsv": {
+      "sha256": "03f85e457c4a0a8ee93e8d83e61a1dea2a957f5275cc0e4bda47a67eea80b593",
+      "bytes": 31008
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/run.json": {
+      "sha256": "b5cc56fa2aa47066fbdf24d543628b3ca11dfbad16b974ad3ffb13798d918eca",
+      "bytes": 539
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_107_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/counts.h5ad": {
+      "sha256": "b25dbe70215757568db457b56c2c58ea1ba30464c4a2a2df73a6fe9ed44894b9",
+      "bytes": 4199190
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted.tsv": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/means_result.tsv": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/metadata.tsv": {
+      "sha256": "aa7b5f0bb6eb2db44d18445d7dabaac575629bc19f39ff513c92a8482eeadd56",
+      "bytes": 112267
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/run.json": {
+      "sha256": "111c48e2dc577573f0c4d3449bedc9d68e42778b6ff1293cb6b5d894f76c0ba3",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/counts.h5ad": {
+      "sha256": "3727829d2868948790e1d8a938654c2e9e279e82da8bf6428cd078a1e8c6784e",
+      "bytes": 3559181
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/deconvoluted.tsv": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/deconvoluted_percents.tsv": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/means_result.tsv": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/metadata.tsv": {
+      "sha256": "d94063153ba2731e9a6af527783bbfe02243555ba99dc3875f5a88d174d7f457",
+      "bytes": 87145
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/run.json": {
+      "sha256": "1e20afb123d944f14b1df77c4215254011613a5ec1cc1732f8e6ed798c714423",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/counts.h5ad": {
+      "sha256": "58713a72f63177dcccac2d068e985dd7edb80305650ab66bcb0a469f5c0a69a1",
+      "bytes": 4533275
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted.tsv": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/means_result.tsv": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/metadata.tsv": {
+      "sha256": "0ebecd2e1009c78b2a9bf38148bc2f7beb0e3ab38f49350c20135af9c962f12c",
+      "bytes": 124821
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/run.json": {
+      "sha256": "96f5b84ced39e87072af409a43bfc95aab8b597b34bbb6fded4aa75d51da4099",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/counts.h5ad": {
+      "sha256": "1351537b38fcb590449be5227e2f2ed0466a51358887e128b1d097f452b5c26f",
+      "bytes": 4472942
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/deconvoluted.tsv": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/deconvoluted_percents.tsv": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/means_result.tsv": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/metadata.tsv": {
+      "sha256": "705e9c1a20238aa6f7257a4437a785621e8c9650b4ba89a8475bc864df6b97f2",
+      "bytes": 120209
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/run.json": {
+      "sha256": "2c2e56afd4a70e22ff21675de106f1878dbf47daf0451974db23e43a9b4b7a3e",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/counts.h5ad": {
+      "sha256": "f3cfc4d0b2e3cb25c5dbfa8dbe1d623d9adf40c91315ff296c86d3cb5f18bc10",
+      "bytes": 4192421
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted.tsv": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/means_result.tsv": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/metadata.tsv": {
+      "sha256": "c659fe2682a380efd3062e9a9ffdaec9c5f462bef24d16cb8d97d8f0191b5085",
+      "bytes": 120527
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/run.json": {
+      "sha256": "fda40c2c947851ff8367e555994f40ce25e4ef7244fde83c45345fb9f3cebb3a",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/counts.h5ad": {
+      "sha256": "e17b2f1e6f5e38e4cb2c096ec517d6788c8169d2c6446a379dbb48579e6bbe56",
+      "bytes": 5187022
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/deconvoluted.tsv": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/deconvoluted_percents.tsv": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/means_result.tsv": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/metadata.tsv": {
+      "sha256": "e51ce6ff0931282f9374ed3474f85b92d7a7262119854a51e1be3b5761c028f9",
+      "bytes": 151143
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/run.json": {
+      "sha256": "af7288a92706a4587b43c303e1c04f086521d4966c74447bd4f3ef6899700800",
+      "bytes": 540
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937
+    },
+    "kang_receipt_lifecycle_attempt/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874
+    },
+    "kang_receipt_lifecycle_attempt/communication_provenance.json": {
+      "sha256": "14890d817a6d69289256956bc31b0c66a8d960735e893554f3c0c3c919feef72",
+      "bytes": 89743
+    },
+    "kang_receipt_lifecycle_attempt/environment.json": {
+      "sha256": "a5f386014a6cdd49e1b4ce807444e90284b2f78c525c353c69841d0ee12ed127",
+      "bytes": 11111
+    },
+    "kang_receipt_lifecycle_attempt/execution_receipt.json": {
+      "sha256": "6cf3d56713524958eb6a3231529075b59ebfcde6ab7e04633400d35b1e634658",
+      "bytes": 437
+    },
+    "kang_receipt_lifecycle_attempt/figures/candidate_communication.json": {
+      "sha256": "93050181e77ae2037e53ef119cf99231fb1d7640e6f3a5ce21a1ddc7d27cfa42",
+      "bytes": 4419
+    },
+    "kang_receipt_lifecycle_attempt/figures/candidate_communication.pdf": {
+      "sha256": "885c9dddea9db2ccd951ff99ffbd902426c0ff120264de3e22a39bec03404caf",
+      "bytes": 25857
+    },
+    "kang_receipt_lifecycle_attempt/figures/candidate_communication.png": {
+      "sha256": "403768680a2156009feef18cbc5a8ac6a68e314a914a1db5f29cd97171d4f940",
+      "bytes": 321972
+    },
+    "kang_receipt_lifecycle_attempt/figures/candidate_communication.svg": {
+      "sha256": "e7154eca328bdc0ff25c8626d5f4630e70eb42b0fda256c2ea774f66bf872842",
+      "bytes": 24661
+    },
+    "kang_receipt_lifecycle_attempt/figures/candidate_communication_data.csv": {
+      "sha256": "1335c8ab1362a0d42994e9bb6d7e04dcf75b034269dd58f578713a7fd0bddaa0",
+      "bytes": 8368
+    },
+    "kang_receipt_lifecycle_attempt/figures/composition.json": {
+      "sha256": "7237d92d88cdf0eb452136314546691b295ceab75be8f004e67076f914958c48",
+      "bytes": 2100
+    },
+    "kang_receipt_lifecycle_attempt/figures/composition.pdf": {
+      "sha256": "d4481d231434e1544a7166ccbb0fced5fa1e6642fc87a76949b11d8f4cea2075",
+      "bytes": 20181
+    },
+    "kang_receipt_lifecycle_attempt/figures/composition.png": {
+      "sha256": "1c58103fa06a0e85960d7cc75b98b95e80fa659bb6eea898a809fb0373c290dd",
+      "bytes": 189566
+    },
+    "kang_receipt_lifecycle_attempt/figures/composition.svg": {
+      "sha256": "33adc97e13fccf8811adeeefd7d82a661fa3b8deaf666504cb24de9d36698315",
+      "bytes": 44067
+    },
+    "kang_receipt_lifecycle_attempt/figures/composition_data.csv": {
+      "sha256": "ec4ed317412e2022014e61f3dae86f6375dd6f4be08d0884a4d2fcb7a5590b8a",
+      "bytes": 21058
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves.json": {
+      "sha256": "88148b942def9cca22431fe7c1205c824e87a31ebe01a54ab84657b444398fdf",
+      "bytes": 7843
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves.pdf": {
+      "sha256": "354c33c442f9814524067580add9ab3df5c51963dea2f6062db03a4c2cf4edb8",
+      "bytes": 295383
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves.png": {
+      "sha256": "436ae244df9eef3ce3b3294eae8e403af03846ace99e341e4d8358cd6e6e6297",
+      "bytes": 806952
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves.svg": {
+      "sha256": "7057a7626d219d3d5a92acde926e39b73e338d376d42f714c947c49da2902b5c",
+      "bytes": 573967
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves_cells.csv": {
+      "sha256": "68f2a627d3269144074406ddcdfec8c66f55d06b00648e4a1c67800a65dd38a7",
+      "bytes": 2467592
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves_coverage.csv": {
+      "sha256": "872c32f24dbbd5c14afb69478a31399dbc565b590d2bb1ccb524fd1fe69209c0",
+      "bytes": 1384
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves_curves.csv": {
+      "sha256": "1f96ccde46fe32d2c6dcff90b61332f2c9be581334c1dd831691a0f1734ddd6e",
+      "bytes": 49650
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves_features.csv": {
+      "sha256": "994622b075ee55da347e31386308961726322002ed7586d7c0831852f3524119",
+      "bytes": 243
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves_panel_status.csv": {
+      "sha256": "f7bb47694b8daee0c380618c96a063cec9e29d392961da813ba58b91d962d84f",
+      "bytes": 142
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves_sample_curves.csv": {
+      "sha256": "8f56abdac0bd30a1657e545ef17ead5c1b35181328c522a0063760821c90e87d",
+      "bytes": 355351
+    },
+    "kang_receipt_lifecycle_attempt/figures/native_shift_curves_sample_expression.csv": {
+      "sha256": "2824c295f1bed697b9064c495414991c83121fe4242712e37b6ae7d4c036524e",
+      "bytes": 4779
+    },
+    "kang_receipt_lifecycle_attempt/figures/regulatory_programs.json": {
+      "sha256": "9bdc366447a569c4b619420c98f3c15371a2e04c908366a8c1bc988ca501029a",
+      "bytes": 3610
+    },
+    "kang_receipt_lifecycle_attempt/figures/regulatory_programs.pdf": {
+      "sha256": "cff33ba991a6ebea8f7cab17203951c289756fecab646e2eec1db132d8e0b557",
+      "bytes": 28461
+    },
+    "kang_receipt_lifecycle_attempt/figures/regulatory_programs.png": {
+      "sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137",
+      "bytes": 733357
+    },
+    "kang_receipt_lifecycle_attempt/figures/regulatory_programs.svg": {
+      "sha256": "80a511b466686a06bc171f90eadcb5d7316ed2fad8d9d06bc0404c1d8d256c6b",
+      "bytes": 48128
+    },
+    "kang_receipt_lifecycle_attempt/figures/regulatory_programs_samples.csv": {
+      "sha256": "fb827f9a01948df281d279ace5e2270ef4bc49f529034524fe99bfc7ece7cf3e",
+      "bytes": 9983
+    },
+    "kang_receipt_lifecycle_attempt/figures/regulatory_programs_summaries.csv": {
+      "sha256": "cba6b95ffa2e93c8699003738e1596fcc8035b29f4df6862846b00113f5b89f8",
+      "bytes": 2790
+    },
+    "kang_receipt_lifecycle_attempt/figures/state_geometry.json": {
+      "sha256": "f713c431f2abeedcfa36e5866b3bb47a7f81246ed7fc58593b6c8a99574d3626",
+      "bytes": 3129
+    },
+    "kang_receipt_lifecycle_attempt/figures/state_geometry.pdf": {
+      "sha256": "50f4183910f317aa89a26da2ac3f08493af52e8596f6d2a08d849d321fecfaa7",
+      "bytes": 25319
+    },
+    "kang_receipt_lifecycle_attempt/figures/state_geometry.png": {
+      "sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33",
+      "bytes": 388378
+    },
+    "kang_receipt_lifecycle_attempt/figures/state_geometry.svg": {
+      "sha256": "ec8f4e931e38125080f8fb09cd1e73fe9d335444f73019b9454ab1175fb66b02",
+      "bytes": 28618
+    },
+    "kang_receipt_lifecycle_attempt/figures/state_geometry_centers.csv": {
+      "sha256": "46f11b12265c479f65f074204a858227d5537a888bccd59a1ae1b51405ba9cda",
+      "bytes": 2889
+    },
+    "kang_receipt_lifecycle_attempt/figures/state_geometry_effects_30pc.csv": {
+      "sha256": "792e3508c939b3d144ba7bd78089cdd7c4b7c7dd40e4316a79657188bbb696f3",
+      "bytes": 1444
+    },
+    "kang_receipt_lifecycle_attempt/input_audit.json": {
+      "sha256": "8be5b81bf147303fafaee6f545df47f987e3e20c6c9a4e70c5fcabdc81979b14",
+      "bytes": 2025
+    },
+    "kang_receipt_lifecycle_attempt/integration_validation.json": {
+      "sha256": "d1328096d33a9a9341d74765870c4e7924a091efbc06b30d06021521ef58b811",
+      "bytes": 756
+    },
+    "kang_receipt_lifecycle_attempt/kernels/regcomm/kernel.json": {
+      "sha256": "025307c42fa48dc1f97c1c02f154ac008246c159a221e911bffbe678f0694188",
+      "bytes": 283
+    },
+    "kang_receipt_lifecycle_attempt/mplconfig/fontlist-v3.11.0.json": {
+      "sha256": "43c49d14f9a2d32d8665a0efe2f4e36b3f3f9c84b59daebc3a5941620dbf1654",
+      "bytes": 184075
+    },
+    "kang_receipt_lifecycle_attempt/native_reuse_receipt.json": {
+      "sha256": "d5dde7cda4a2a26a7bf6d08f4e388729fc0b9fc6121cd7142c85982bac69c72e",
+      "bytes": 29590
+    },
+    "kang_receipt_lifecycle_attempt/normalized.h5ad": {
+      "sha256": "b0fd808ccb800328a837979b337ce8268618b00272b805f047ee74b436094ba0",
+      "bytes": 42419960
+    },
+    "kang_receipt_lifecycle_attempt/representation_mapping.npz": {
+      "sha256": "10615bcf4c9c72c1bfb5d51d5f052694fc64a522fc8b2918d693df292ff909c0",
+      "bytes": 1088846
+    },
+    "kang_receipt_lifecycle_attempt/representations.h5ad": {
+      "sha256": "f6ae88f2a8ffeb8176e5029703ac1516415dd06c784fff32cdcf4fd8014a70d9",
+      "bytes": 64000790
+    },
+    "kang_receipt_lifecycle_attempt/tables/cellsign_all_priors.csv.gz": {
+      "sha256": "8180bd500c7fbcdf51baf827daa05cb7766add22e38b67d423a3be00bde2cad2",
+      "bytes": 3301
+    },
+    "kang_receipt_lifecycle_attempt/tables/cellsign_bridge_audit.csv.gz": {
+      "sha256": "a92be336b233a961bda4eabee770434af95d3b684b86609b8fac131bd84b745f",
+      "bytes": 206655
+    },
+    "kang_receipt_lifecycle_attempt/tables/cellsign_prior.csv.gz": {
+      "sha256": "c2e16aec22675b4ae102a26910f3613caf0baf3494c311f9fffdb457cc768209",
+      "bytes": 567
+    },
+    "kang_receipt_lifecycle_attempt/tables/communication_samples.csv.gz": {
+      "sha256": "98c1928da55f7edacabe7f9d1b6a025bdfe56f305a56e18f40b09b862b90f03a",
+      "bytes": 9440600
+    },
+    "kang_receipt_lifecycle_attempt/tables/communication_summary.csv.gz": {
+      "sha256": "d18e2bd8281ad362c149fcaca2dfaed36fbceb602ec8e56e5621fd2c73a45bf2",
+      "bytes": 951645
+    },
+    "kang_receipt_lifecycle_attempt/tables/component_expression.csv.gz": {
+      "sha256": "20e9671750032e275c5061b86261086ee19d17b6cfcc9e1d727ff6a822707ab3",
+      "bytes": 569819
+    },
+    "kang_receipt_lifecycle_attempt/tables/component_support.csv.gz": {
+      "sha256": "99df8babbd67f6938153d508528c39e68c3846c3ff2a183924d2a3ab61bccd54",
+      "bytes": 1321626
+    },
+    "kang_receipt_lifecycle_attempt/tables/composition.csv.gz": {
+      "sha256": "184de9d956f27a5d75fb9c74438c7bb432297e69fbcdd7c64826cf75a23210cb",
+      "bytes": 888
+    },
+    "kang_receipt_lifecycle_attempt/tables/displayed_communication.csv.gz": {
+      "sha256": "5aba7f4b754ef6c8d79f7781d41304b3bd9b2a98db4f990c3f2b6bc995b2d2d4",
+      "bytes": 1485
+    },
+    "kang_receipt_lifecycle_attempt/tables/exogenous_ifnb1_check.csv.gz": {
+      "sha256": "ea3f87165d1422ee1137d7bf8940350db4267f8b849a311d0d0401b641a07f6b",
+      "bytes": 1600
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_cells.csv.gz": {
+      "sha256": "1d5d98b510b02ea5070ae53cb3ef921abf06e1481b0d41a2032691bebf9817b1",
+      "bytes": 356116
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_composition.csv.gz": {
+      "sha256": "caf5f7fc8ea0ce3da77d9511ff81cc67cd04b73b8dd97c04fdecd7d8fb1a7b42",
+      "bytes": 101
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_genes.csv.gz": {
+      "sha256": "5804091565e359f02357b49e08fa626cad11fa72bfe6095032c9dba4d65b96a0",
+      "bytes": 1213600
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_local_genes.csv.gz": {
+      "sha256": "1d7e9af7e8fb0dbd14e000e20791644cffda8693e457881092b3a479c349353e",
+      "bytes": 167
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_local_summary.csv.gz": {
+      "sha256": "8f670b45095674ccd6cc24110a010ba5a98598f00708f0096e20cb7c4e7bfdd6",
+      "bytes": 176
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_module_membership.csv.gz": {
+      "sha256": "d08f5764c2b7f3c6b2a4897169ad9a0a932afc7715ce2795f4295d8543b81bfd",
+      "bytes": 80
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_programs.csv.gz": {
+      "sha256": "0af5cbf2bd59a617faa0c44a0eb99a0fcc54d477f07865455e819074403a7b76",
+      "bytes": 116
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_regulators.csv.gz": {
+      "sha256": "54e2b6ea1717433fed8ace5daaa9765690854aa6ed93293f2a7d8c9239ff179f",
+      "bytes": 372
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_regulon_membership.csv.gz": {
+      "sha256": "3149ba747003180d45d7d2fa5632bc42209363810241f3e239f7363cfe8ce0da",
+      "bytes": 1749
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_samples.csv.gz": {
+      "sha256": "059483a9f81821df55d182041dc245cfa8d759355026f9fcd7a461bd78dd8b10",
+      "bytes": 674
+    },
+    "kang_receipt_lifecycle_attempt/tables/explanation_summary.csv.gz": {
+      "sha256": "f1e3857aa697d33b8e1453ccc68fa98a70a641f6a9ec634dd4219966310d5024",
+      "bytes": 310
+    },
+    "kang_receipt_lifecycle_attempt/tables/feature_order.csv.gz": {
+      "sha256": "87fb90242be9cd6a07fc9dd1fa7ab8564d0b51437d8c7d7f81aaf0612e264cac",
+      "bytes": 228987
+    },
+    "kang_receipt_lifecycle_attempt/tables/geometry.csv.gz": {
+      "sha256": "0e2d8d11bce99d3d87e8c804f8851045d6ff794f82fd1d9c6a181e52bf381a15",
+      "bytes": 576
+    },
+    "kang_receipt_lifecycle_attempt/tables/ifnb1_component_support.csv.gz": {
+      "sha256": "ce8f495fb58bc31b1dd2bd84669df849477f5b0d5109acfc4ae9fe9ab3dc7b44",
+      "bytes": 7597
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1015_ctrl.csv.gz": {
+      "sha256": "584c4670162342f67f3fc3782f9a789208a109b2d86512e0c75d74a7a4b752ce",
+      "bytes": 1039515
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1015_stim.csv.gz": {
+      "sha256": "6bbc2c4e02f60d6087d40d1e1e3d0d402eb31dffa9bf518283fe1af040aa6ff9",
+      "bytes": 1037461
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1016_ctrl.csv.gz": {
+      "sha256": "5ad26cb0eddd05aa76af0b1a482a413aad5f65ef4f3db331e623cfbf1b5d1778",
+      "bytes": 1011701
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1016_stim.csv.gz": {
+      "sha256": "8311719063e36db761c93570f08ade6edf536edf24639ab7b04498d5c72b4b79",
+      "bytes": 994038
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_101_ctrl.csv.gz": {
+      "sha256": "1f9c427f392a5d279651f7eb18e7e0aab0ba9174baef617ce9978431f461bf20",
+      "bytes": 992323
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_101_stim.csv.gz": {
+      "sha256": "6901d0bddfedab0361268263fba7ea10300da1b58953f315728a42a1a44b7544",
+      "bytes": 993230
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1039_ctrl.csv.gz": {
+      "sha256": "1c486a523f50eebb8207bf4d96a90f2e1eddc983f501067d66d6058ca875ca38",
+      "bytes": 979170
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1039_stim.csv.gz": {
+      "sha256": "ec50104ffc6983a76e75c1f76509a974fdee21d4f7f00718aae9b24302c2e5f2",
+      "bytes": 983803
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_107_ctrl.csv.gz": {
+      "sha256": "eca9460942da4bf4ff57f7b68f131588ec181ceb358a68943ca4072ad8573959",
+      "bytes": 973388
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_107_stim.csv.gz": {
+      "sha256": "b1800623d06237e402ffd0726128ee5f6c1e47c74b893ca791eeabf533a03c93",
+      "bytes": 964027
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1244_ctrl.csv.gz": {
+      "sha256": "2b1d6e9dcc4f4f9ebc250fdf06cb4ae853985663895a71bc1a757a87fd4c4f9d",
+      "bytes": 1023988
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1244_stim.csv.gz": {
+      "sha256": "cbe411d0cea3a7384d84561466df9aa97584a19560bcf04991e36ccd1da63a76",
+      "bytes": 1012962
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1256_ctrl.csv.gz": {
+      "sha256": "65c13705416073f0d0b4cd09ad062619cde4d7e08b54cc0bd692c98a3dab8ea7",
+      "bytes": 1031119
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1256_stim.csv.gz": {
+      "sha256": "d30755116daa448079e0fff1897487ebe8994b0eb844aa819862eb26d09d9c09",
+      "bytes": 1024902
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1488_ctrl.csv.gz": {
+      "sha256": "e5a60bc273e47f471ea62c9ec5e44b73f2e222c32cab5994b54445a20dcab6c1",
+      "bytes": 1026502
+    },
+    "kang_receipt_lifecycle_attempt/tables/imported_GSE96583_patient_1488_stim.csv.gz": {
+      "sha256": "6924aee9254ae9a07f2ee99a729751bfd51d7e891d4ef05afd0ef76eb5cb18b0",
+      "bytes": 1024847
+    },
+    "kang_receipt_lifecycle_attempt/tables/integrated_evidence.csv.gz": {
+      "sha256": "004fabd7bd311ead3f95fd179f646586f4656cb66174af9fa38fecabfea88946",
+      "bytes": 1822299
+    },
+    "kang_receipt_lifecycle_attempt/tables/interaction_catalog.csv.gz": {
+      "sha256": "43938524e4c3c1a554d45335dc77a05112f95c143c6e28457d600288a8532a09",
+      "bytes": 33359
+    },
+    "kang_receipt_lifecycle_attempt/tables/local_geometry_ordered_rank_summary.csv.gz": {
+      "sha256": "65e2ced375e50214b1c01790dc2942e178a79e97e3e1c493d6ec8cc64fb66154",
+      "bytes": 259
+    },
+    "kang_receipt_lifecycle_attempt/tables/local_geometry_pair_summary.csv.gz": {
+      "sha256": "4e60a95d13e267d37402a691b7d73faf3d0efe0a31d4eacef4e02a34c02277d6",
+      "bytes": 5970
+    },
+    "kang_receipt_lifecycle_attempt/tables/local_geometry_representation_summary.csv.gz": {
+      "sha256": "ff92a7fdc0fe4e7895d894c340233096edcb637cdff94562518074397ac850da",
+      "bytes": 467
+    },
+    "kang_receipt_lifecycle_attempt/tables/local_geometry_state_graph_summary.csv.gz": {
+      "sha256": "4c2c5670e11deed3fccd6cf413c7a0ac882848591c32d17f722231137f576fce",
+      "bytes": 324
+    },
+    "kang_receipt_lifecycle_attempt/tables/local_geometry_state_pair_summary.csv.gz": {
+      "sha256": "ebdbbf57b5c7ee93c3dea8e9e92ddd0767c0ee4643ad32db8704708f7dccf364",
+      "bytes": 4090
+    },
+    "kang_receipt_lifecycle_attempt/tables/populations.csv.gz": {
+      "sha256": "273bd389f364d8858faaa41f029987cdc7b87ea294e0b6f58846ff41b4077554",
+      "bytes": 2353
+    },
+    "kang_receipt_lifecycle_attempt/tables/program_samples.csv.gz": {
+      "sha256": "8b228324d99d05459cb89e9428efee0ea91869b9c8b76c27945bcfea61a0e9e4",
+      "bytes": 1414
+    },
+    "kang_receipt_lifecycle_attempt/tables/program_summary.csv.gz": {
+      "sha256": "5c7e37a49f73d6c8a1cb817d6da8015e2a58463555ea9f9d8b8327f7db8accc0",
+      "bytes": 853
+    },
+    "kang_receipt_lifecycle_attempt/tables/regulatory_prior.csv.gz": {
+      "sha256": "83390ca10f0cbc70e449362c250341601ee5f584c6cfd53085be06ebca3dcb23",
+      "bytes": 2101
+    },
+    "kang_receipt_lifecycle_attempt/tables/representation_class_agreement.csv.gz": {
+      "sha256": "0df3976384921f607d87417dc18fa3872c7bdb9b2f415e89d056ece398ab7a33",
+      "bytes": 198
+    },
+    "kang_receipt_lifecycle_attempt/tables/representation_consensus_state.csv.gz": {
+      "sha256": "ec17670b76669331045efc97ef7fbe3040a2bb3e3d3a75b7c076f91dc008e6d2",
+      "bytes": 539
+    },
+    "kang_receipt_lifecycle_attempt/tables/representation_per_rep_state.csv.gz": {
+      "sha256": "c91cf6ca9d1debd5e6fff7c3e24a0288ad09b64fbc6e016166296d864386ac6e",
+      "bytes": 784
+    },
+    "kang_receipt_lifecycle_attempt/tables/representation_rank_correlation.csv.gz": {
+      "sha256": "1b6d7402398cf0a2786e4985d19ae59946ebc9286a7cac5d6df22c2a6028b94e",
+      "bytes": 129
+    },
+    "kang_receipt_lifecycle_attempt/tables/required_components.csv.gz": {
+      "sha256": "38d29192cabf1f73d5a4217d0483a84c322a2f82d6ef2ec2171496ee7d194a23",
+      "bytes": 10373
+    },
+    "kang_receipt_lifecycle_attempt/tables/sample_centers.csv.gz": {
+      "sha256": "4c3bc31ee7cac6077eae29e0d7b2387cd348ae365322a31ad56e465acb1bfe8a",
+      "bytes": 13406
+    },
+    "kang_receipt_lifecycle_attempt/tables/state_report.csv.gz": {
+      "sha256": "27aaf1067758222594da87721d9e04edae0736c84e32612eb022e0369fcc8710",
+      "bytes": 1038
+    },
+    "kang_receipt_lifecycle_attempt/validation_report.json": {
+      "sha256": "afd8f925c85af23db5ddb7b6311459f68d008251f59aa0d96f75dd4c09920f92",
+      "bytes": 59766
+    }
+  },
+  "prepared_input_preserved": "../reconciliation_v2/mouse_inputs/prepared.h5ad",
+  "prepared_input_sha256": "1ae7e9ee6d07b8775806a53529a4c20999f74388945345d0691ac643cf824227",
+  "certified_completed_runs": [
+    "mouse_run_closeout",
+    "kang_run_closeout"
+  ],
+  "prior_591_files_verified_unchanged": true
+}

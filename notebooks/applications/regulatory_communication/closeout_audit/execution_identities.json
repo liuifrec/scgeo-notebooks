@@ -1,0 +1,18 @@
+{
+  "kang_run_closeout": {
+    "notebook_sha256": "7433b5d9a3bb12de63d20ef78afdb6974c0f2206a0da91102ed02961446d761f",
+    "receipt_sha256": "94c4ce3c11a5de30b2f83cb356672aa090d4f52094397c88cb968fd7e9665cc4",
+    "source_commit": "67d561aaedaff84cc3f6f6d2f1e764f5b836f29e",
+    "source_notebook_sha256": "c54e97bae9b63f673a76f864140f79238784626ffe1e224ee5a38091f05ce80e",
+    "code_cells": 6,
+    "engine": "inprocess"
+  },
+  "mouse_run_closeout": {
+    "notebook_sha256": "7b1973764cfda52d05c9db96a7b48b011ba4ddec83f148b3348112476a9fb4dd",
+    "receipt_sha256": "073064c30eab67980c16e1970d8fc1808c96392c2850119a58193f6756ef98fe",
+    "source_commit": "1860658e9ca91f044b8128d18b7f7158e9fc4a52",
+    "source_notebook_sha256": "76d8ab26c0e541768d1ce112a7318a7f776510c47ea09c0cdfc682114075f065",
+    "code_cells": 6,
+    "engine": "inprocess"
+  }
+}

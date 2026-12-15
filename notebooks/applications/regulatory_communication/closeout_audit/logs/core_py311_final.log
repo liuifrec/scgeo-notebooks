@@ -1,0 +1,67 @@
+........................................................................ [  7%]
+........................................................................ [ 15%]
+........................................................................ [ 23%]
+........................................................................ [ 31%]
+........................................................................ [ 38%]
+........................................................................ [ 46%]
+........................................................................ [ 54%]
+........................................................................ [ 62%]
+........................................................................ [ 69%]
+........................................................................ [ 77%]
+....s................................................................... [ 85%]
+........................................................................ [ 93%]
+..............................................................           [100%]
+=============================== warnings summary ===============================
+tests/pl/test_recovery_compass.py::test_recovery_compass_accepts_existing_ax
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo/tests/pl/test_recovery_compass.py:211: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+    fig, ax = plt.subplots(figsize=(5, 5))
+
+tests/test_bench_simulation.py: 22 warnings
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo/scgeo/bench/_simulation.py:2665: PendingDeprecationWarning: The set_bad function will be deprecated in a future version. Use cmap.with_extremes(bad=...) or Colormap(bad=...) instead.
+    cmap_obj.set_bad(color="#ffffff")
+
+tests/test_bench_simulation.py::test_framework_ablation_supplemental_row_counts_masking_and_pagination
+tests/test_bench_simulation.py::test_framework_ablation_supplemental_row_counts_masking_and_pagination
+tests/test_bench_simulation.py::test_framework_ablation_supplemental_row_counts_masking_and_pagination
+tests/test_bench_simulation.py::test_framework_ablation_supplemental_row_counts_masking_and_pagination
+tests/test_bench_simulation.py::test_framework_ablation_supplemental_row_counts_masking_and_pagination
+tests/test_bench_simulation.py::test_smoke_suite_execution_resume_and_seed_split
+tests/test_bench_simulation.py::test_smoke_suite_execution_resume_and_seed_split
+tests/test_bench_simulation.py::test_smoke_suite_execution_resume_and_seed_split
+tests/test_bench_simulation.py::test_smoke_suite_execution_resume_and_seed_split
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo/scgeo/bench/_simulation.py:2893: PendingDeprecationWarning: The set_bad function will be deprecated in a future version. Use cmap.with_extremes(bad=...) or Colormap(bad=...) instead.
+    cmap_obj.set_bad(color="#ffffff")
+
+tests/test_communication_evidence.py::test_categorical_molecular_roles_with_reverse_and_unresolved_rows
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo/tests/test_communication_evidence.py:123: FutureWarning: Mismatched null-like values nan and None found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.
+    pd.testing.assert_frame_equal(actual.astype(object), expected.astype(object))
+
+tests/test_consensus_subspace.py::test_consensus_subspace_recovers_direction
+tests/test_map_knn.py::test_map_knn_basic
+tests/test_mixscore.py::test_mixscore_knn_mode
+tests/test_shift.py::test_shift_basic
+  /home/liuyuchen/micromamba/envs/scgeo_pre/lib/python3.11/functools.py:909: ImplicitModificationWarning: Transforming to str index.
+    return dispatch(args[0].__class__)(*args, **kw)
+
+tests/test_explain_shift.py::test_cell_duplication_within_sample_does_not_increase_bootstrap_evidence
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/env_kang/lib/python3.11/site-packages/anndata/_core/anndata.py:1882: UserWarning: Observation names are not unique. To make them unique, call `.obs_names_make_unique`.
+    utils.warn_names_duplicates("obs")
+
+tests/test_score_embedding.py::test_score_embedding_basic
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo/scgeo/pl/_score.py:270: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+    plt.show()
+
+tests/tl/test_analyze_shift.py::test_analyze_shift_smoke
+tests/tl/test_analyze_shift.py::test_analyze_shift_smoke
+tests/tl/test_analyze_shift.py::test_analyze_shift_smoke
+tests/tl/test_analyze_shift.py::test_analyze_shift_with_robustness
+tests/tl/test_analyze_shift.py::test_analyze_shift_with_robustness
+tests/tl/test_analyze_shift.py::test_analyze_shift_with_robustness
+tests/tl/test_analyze_shift.py::test_analyze_shift_overwrite_false_raises
+tests/tl/test_analyze_shift.py::test_analyze_shift_overwrite_false_raises
+tests/tl/test_analyze_shift.py::test_analyze_shift_overwrite_false_raises
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo/scgeo/tl/_analyze_shift.py:25: DeprecationWarning: is_categorical_dtype is deprecated and will be removed in a future version. Use isinstance(dtype, pd.CategoricalDtype) instead
+    if pd.api.types.is_categorical_dtype(s):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+925 passed, 1 skipped, 48 warnings in 62.59s (0:01:02)

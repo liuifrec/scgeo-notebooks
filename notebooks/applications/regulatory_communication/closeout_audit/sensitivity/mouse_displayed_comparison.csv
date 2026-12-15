@@ -1,0 +1,11 @@
+source_id,contrast_id,id_cp_interaction,sender,receiver,interacting_pair_historical,interacting_pair_new,_merge
+GSE211713,control_vs_late_17Gy,CPI-SC069FF84F5,myeloid,fibroblast/stromal,SPP1_integrin_a9b1_complex,SPP1_integrin_a9b1_complex,both
+GSE211713,control_vs_late_17Gy,CPI-SS0305C793D,epithelial,fibroblast/stromal,SFTPD_ADGRE5,SFTPD_ADGRE5,both
+GSE211713,control_vs_late_17Gy,CPI-SS052119104,epithelial,fibroblast/stromal,,AREG_EGFR,right_only
+GSE211713,control_vs_late_17Gy,CPI-SS07ACDDCD6,epithelial,fibroblast/stromal,APP_SORL1,,left_only
+GSE211713,control_vs_late_17Gy,CPI-SS080C81D37,endothelial,fibroblast/stromal,APP_CD74,APP_CD74,both
+GSE211713,control_vs_late_17Gy,CPI-SS080C81D37,myeloid,fibroblast/stromal,APP_CD74,APP_CD74,both
+GSE211713,control_vs_late_17Gy,CPI-SS085EE60B1,myeloid,fibroblast/stromal,,TGFB1_TGFBR3,right_only
+GSE211713,control_vs_late_17Gy,CPI-SS0AE964947,epithelial,fibroblast/stromal,GAS6_AXL,,left_only
+GSE211713,control_vs_late_17Gy,CPI-SS0B1650B85,endothelial,fibroblast/stromal,CD93_IFNGR1,CD93_IFNGR1,both
+GSE211713,control_vs_late_17Gy,CPI-SS0D8632EB4,endothelial,fibroblast/stromal,EDN1_EDNRA,EDN1_EDNRA,both

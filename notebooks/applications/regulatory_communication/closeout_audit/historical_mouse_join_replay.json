@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "kind": "replay_of_published_sample_level_evidence_join",
+  "scgeo_file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/env_mouse/lib/python3.12/site-packages/scgeo/__init__.py",
+  "core_join_sha256": "0b3deb298859fdee555bdb1b654d4ef56bf8ff9031971064561e3e6d72cea189",
+  "native_CPDB_reexecuted": false,
+  "native_tables_reconstructed": false,
+  "all_published_evidence_columns_preserved": true,
+  "source_snapshot_sha256": "9666b3630352922396acd8bee34395a86b9d61a948c29096f0a1aa682c1b738d",
+  "primary_geometry_and_communication_results_unchanged": true,
+  "interpretation": "Checks the integrated core join on the published primary inputs; does not resolve fresh QC/annotation reproducibility."
+}

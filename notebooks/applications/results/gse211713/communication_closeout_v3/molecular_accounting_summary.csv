@@ -1,0 +1,2 @@
+state,status,delta_norm,n_cells0,n_cells1,n_samples0,n_samples1,contribution_sum,reconstruction_error,representation_status,n_boot,interval_scope
+fibroblast/stromal,ok,5.3994761645005465,1972,1148,5,4,5.399476162156733,2.2319710190286336e-08,not_assessed,500,conditional_sample_bootstrap

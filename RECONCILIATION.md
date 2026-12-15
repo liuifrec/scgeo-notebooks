@@ -1,3 +1,10 @@
+# Current local follow-up
+
+Use the [bounded closeout report](RECONCILIATION_CLOSEOUT.md) and
+[exact closeout reproduction commands](RECONCILIATION_CLOSEOUT_COMMANDS.md) for
+the corrected candidate. The earlier instructions below describe the preserved
+first reconciliation execution, not the new wheel.
+
 # Local reconciliation: regulatory programs and candidate communication
 
 This branch integrates the existing GSE96583 paired-donor and GSE211713

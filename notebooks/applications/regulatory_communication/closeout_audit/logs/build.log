@@ -1,0 +1,702 @@
+* Getting build dependencies for sdist...
+running egg_info
+creating scgeo.egg-info
+writing scgeo.egg-info/PKG-INFO
+writing dependency_links to scgeo.egg-info/dependency_links.txt
+writing requirements to scgeo.egg-info/requires.txt
+writing top-level names to scgeo.egg-info/top_level.txt
+writing manifest file 'scgeo.egg-info/SOURCES.txt'
+reading manifest file 'scgeo.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching '*.svg' under directory 'docs/assets'
+no previously-included directories found matching '.cache'
+no previously-included directories found matching 'results'
+no previously-included directories found matching '.git'
+no previously-included directories found matching '.github'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+adding license file 'LICENSE'
+writing manifest file 'scgeo.egg-info/SOURCES.txt'
+* Building sdist...
+running sdist
+running egg_info
+writing scgeo.egg-info/PKG-INFO
+writing dependency_links to scgeo.egg-info/dependency_links.txt
+writing requirements to scgeo.egg-info/requires.txt
+writing top-level names to scgeo.egg-info/top_level.txt
+reading manifest file 'scgeo.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching '*.svg' under directory 'docs/assets'
+no previously-included directories found matching '.cache'
+no previously-included directories found matching 'results'
+no previously-included directories found matching '.git'
+no previously-included directories found matching '.github'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+adding license file 'LICENSE'
+writing manifest file 'scgeo.egg-info/SOURCES.txt'
+running check
+creating scgeo-0.2.1
+creating scgeo-0.2.1/conda-recipe
+creating scgeo-0.2.1/configs/benchmark
+creating scgeo-0.2.1/docs
+creating scgeo-0.2.1/docs/api
+creating scgeo-0.2.1/docs/assets
+creating scgeo-0.2.1/docs/assets/condition_sparse_states
+creating scgeo-0.2.1/docs/contracts
+creating scgeo-0.2.1/docs/revision
+creating scgeo-0.2.1/docs/validation
+creating scgeo-0.2.1/examples
+creating scgeo-0.2.1/scgeo
+creating scgeo-0.2.1/scgeo.egg-info
+creating scgeo-0.2.1/scgeo/bench
+creating scgeo-0.2.1/scgeo/data
+creating scgeo-0.2.1/scgeo/get
+creating scgeo-0.2.1/scgeo/pl
+creating scgeo-0.2.1/scgeo/pp
+creating scgeo-0.2.1/scgeo/tl
+creating scgeo-0.2.1/scripts
+creating scgeo-0.2.1/scripts/tests
+creating scgeo-0.2.1/tests
+creating scgeo-0.2.1/tests/data
+creating scgeo-0.2.1/tests/get
+creating scgeo-0.2.1/tests/pl
+creating scgeo-0.2.1/tests/pp
+creating scgeo-0.2.1/tests/tl
+copying files to scgeo-0.2.1...
+copying CHANGELOG.md -> scgeo-0.2.1
+copying CITATION.bib -> scgeo-0.2.1
+copying CITATION.cff -> scgeo-0.2.1
+copying CITATION.ris -> scgeo-0.2.1
+copying LICENSE -> scgeo-0.2.1
+copying MANIFEST.in -> scgeo-0.2.1
+copying README.md -> scgeo-0.2.1
+copying api_manifest.json -> scgeo-0.2.1
+copying environment-user.yml -> scgeo-0.2.1
+copying environment.yml -> scgeo-0.2.1
+copying pyproject.toml -> scgeo-0.2.1
+copying pytest.ini -> scgeo-0.2.1
+copying scgeo_io_manifest.json -> scgeo-0.2.1
+copying scgeo_io_raw.json -> scgeo-0.2.1
+copying conda-recipe/meta.yaml -> scgeo-0.2.1/conda-recipe
+copying configs/benchmark/manuscript_protocol_v1.json -> scgeo-0.2.1/configs/benchmark
+copying docs/ANALYSIS_LAYERS.md -> scgeo-0.2.1/docs
+copying docs/BIOCONDA.md -> scgeo-0.2.1/docs
+copying docs/CITING.md -> scgeo-0.2.1/docs
+copying docs/COMMUNICATION.md -> scgeo-0.2.1/docs
+copying docs/COMPANION_NOTEBOOKS.md -> scgeo-0.2.1/docs
+copying docs/COMPASS_EVIDENCE.md -> scgeo-0.2.1/docs
+copying docs/CONDITION_SPARSE_STATES.md -> scgeo-0.2.1/docs
+copying docs/EMBEDDING_FACETS.md -> scgeo-0.2.1/docs
+copying docs/EXPLAIN_SHIFT.md -> scgeo-0.2.1/docs
+copying docs/GEOMETRY_DYNAMICS_ATLAS.md -> scgeo-0.2.1/docs
+copying docs/GEOMETRY_VELOCITY_INTERPRETATION.md -> scgeo-0.2.1/docs
+copying docs/INSTALLATION.md -> scgeo-0.2.1/docs
+copying docs/JUPYTERHUB_PREFLIGHT.md -> scgeo-0.2.1/docs
+copying docs/OVERVIEW.md -> scgeo-0.2.1/docs
+copying docs/PAGA_SHIFT_MAP.md -> scgeo-0.2.1/docs
+copying docs/PLOTTING.md -> scgeo-0.2.1/docs
+copying docs/PLOTTING_API_STATUS.md -> scgeo-0.2.1/docs
+copying docs/PLOTTING_GALLERY.md -> scgeo-0.2.1/docs
+copying docs/PYPI_PUBLICATION.md -> scgeo-0.2.1/docs
+copying docs/QUICKSTART.md -> scgeo-0.2.1/docs
+copying docs/REAL_DATA_PLOTTING.md -> scgeo-0.2.1/docs
+copying docs/RELEASING.md -> scgeo-0.2.1/docs
+copying docs/REPRODUCIBILITY.md -> scgeo-0.2.1/docs
+copying docs/RESULT_INTERPRETATION.md -> scgeo-0.2.1/docs
+copying docs/STATE_FLOW_AND_DENSITY.md -> scgeo-0.2.1/docs
+copying docs/VELOCITY_FIELDS.md -> scgeo-0.2.1/docs
+copying docs/api_reference.md -> scgeo-0.2.1/docs
+copying docs/api/README.md -> scgeo-0.2.1/docs/api
+copying docs/api/bench.md -> scgeo-0.2.1/docs/api
+copying docs/api/data.md -> scgeo-0.2.1/docs/api
+copying docs/api/get.md -> scgeo-0.2.1/docs/api
+copying docs/api/pl.md -> scgeo-0.2.1/docs/api
+copying docs/api/pp.md -> scgeo-0.2.1/docs/api
+copying docs/api/tl.md -> scgeo-0.2.1/docs/api
+copying docs/assets/ScGeo_logo.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/compass_stored_evidence.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/compass_threshold_selection.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/deployment_sample_effects.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/embedding_facets_synthetic_stream.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/explain_shift_embedding_synthetic.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/explain_shift_gene_curves_synthetic.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/geometry_dynamics_atlas_synthetic.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/paga_shift_map_alignment.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/paga_shift_map_composition.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/paga_shift_map_overview.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_biological_replicates.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_composed_atlas_facets.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_composed_score_panels.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_composition_missing_evidence.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_contrast_comparison.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_geometry_dynamics.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_legacy_consensus_structure.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_legacy_mapping_qc.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_legacy_ood_landscape.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_legacy_recovery_compass.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_representation_alignment.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_robustness_coverage.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/plotting_state_evidence.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/quickstart_displacement.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/real_pancreas_velocity.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/real_pbmc_alluvial.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/real_pbmc_chord.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/real_pbmc_density.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/real_pbmc_vote_fraction.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/velocity_condition_comparison.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/velocity_field_grid.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/velocity_paga_stream.png -> scgeo-0.2.1/docs/assets
+copying docs/assets/condition_sparse_states/paga_condition_sample_abundance.png -> scgeo-0.2.1/docs/assets/condition_sparse_states
+copying docs/assets/condition_sparse_states/sparse_state_expression.png -> scgeo-0.2.1/docs/assets/condition_sparse_states
+copying docs/contracts/README.md -> scgeo-0.2.1/docs/contracts
+copying docs/contracts/api_notes.json -> scgeo-0.2.1/docs/contracts
+copying docs/contracts/io_manifest.md -> scgeo-0.2.1/docs/contracts
+copying docs/revision/BENCHMARK_PROTOCOL.md -> scgeo-0.2.1/docs/revision
+copying docs/validation/compass_evidence_20261125.json -> scgeo-0.2.1/docs/validation
+copying docs/validation/condition_sparse_states_20261125.json -> scgeo-0.2.1/docs/validation
+copying docs/validation/deployment_readiness_20261119.json -> scgeo-0.2.1/docs/validation
+copying docs/validation/embedding_facets_pr21_20261118.json -> scgeo-0.2.1/docs/validation
+copying docs/validation/explain_shift_20261124.json -> scgeo-0.2.1/docs/validation
+copying docs/validation/plotting_api_continuation_20261118.json -> scgeo-0.2.1/docs/validation
+copying docs/validation/real_data_plotting_20261117.json -> scgeo-0.2.1/docs/validation
+copying examples/compass_evidence_gallery.py -> scgeo-0.2.1/examples
+copying examples/condition_sparse_states_gallery.py -> scgeo-0.2.1/examples
+copying examples/deployment_smoke.py -> scgeo-0.2.1/examples
+copying examples/embedding_facets_gallery.py -> scgeo-0.2.1/examples
+copying examples/explain_shift_gallery.py -> scgeo-0.2.1/examples
+copying examples/geometry_dynamics_atlas_gallery.py -> scgeo-0.2.1/examples
+copying examples/legacy_plotting_gallery.py -> scgeo-0.2.1/examples
+copying examples/mouse_geometry_velocity_review.py -> scgeo-0.2.1/examples
+copying examples/paga_shift_map_gallery.py -> scgeo-0.2.1/examples
+copying examples/plotting_composition_gallery.py -> scgeo-0.2.1/examples
+copying examples/plotting_gallery.py -> scgeo-0.2.1/examples
+copying examples/quickstart.py -> scgeo-0.2.1/examples
+copying examples/real_data_plotting_gallery.py -> scgeo-0.2.1/examples
+copying examples/velocity_field_gallery.py -> scgeo-0.2.1/examples
+copying scgeo/__init__.py -> scgeo-0.2.1/scgeo
+copying scgeo/_utils.py -> scgeo-0.2.1/scgeo
+copying scgeo.egg-info/PKG-INFO -> scgeo-0.2.1/scgeo.egg-info
+copying scgeo.egg-info/SOURCES.txt -> scgeo-0.2.1/scgeo.egg-info
+copying scgeo.egg-info/dependency_links.txt -> scgeo-0.2.1/scgeo.egg-info
+copying scgeo.egg-info/requires.txt -> scgeo-0.2.1/scgeo.egg-info
+copying scgeo.egg-info/top_level.txt -> scgeo-0.2.1/scgeo.egg-info
+copying scgeo/bench/__init__.py -> scgeo-0.2.1/scgeo/bench
+copying scgeo/bench/_simulation.py -> scgeo-0.2.1/scgeo/bench
+copying scgeo/data/__init__.py -> scgeo-0.2.1/scgeo/data
+copying scgeo/data/_census.py -> scgeo-0.2.1/scgeo/data
+copying scgeo/get/__init__.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_cellphonedb.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_cellphonedb_compat.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_cellphonedb_coverage.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_communication_evidence.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_figure_tables.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_input_contract.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_sample_centers.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_state_report.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/get/_table.py -> scgeo-0.2.1/scgeo/get
+copying scgeo/pl/__init__.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_alignment_panel.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_ambiguity_panel.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_compass_data.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_composition_drift.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_consensus_panel.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_consensus_structure.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_delta_rank.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_density.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_density_overlap.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_distribution_test.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_embedding_facets.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_evidence_comparison.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_gallery.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_geometry_dynamics_atlas.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_geometry_velocity_concordance.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_highlight.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_legend.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_mapping_qc.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_ood_landscape.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_overlap.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_paga_composition.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_paga_layout.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_paga_pies.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_paga_scgeo.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_paga_shift_map.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_perturbation_report.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_recovery_compass.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_replicate_effect.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_report.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_result.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_robustness_matrix.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_score.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_shift_explanation.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_state_flow.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_state_flow_alluvial.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_state_flow_chord.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_state_flow_sankey.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_stored_evidence.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_style.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_table_plot_utils.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_utils.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_velocity_condition_compare.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_velocity_field.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_velocity_grid.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_velocity_shift_alignment.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pl/_volcano.py -> scgeo-0.2.1/scgeo/pl
+copying scgeo/pp/__init__.py -> scgeo-0.2.1/scgeo/pp
+copying scgeo/pp/_census_knn.py -> scgeo-0.2.1/scgeo/pp
+copying scgeo/pp/_knn_graph.py -> scgeo-0.2.1/scgeo/pp
+copying scgeo/pp/_reference_pool.py -> scgeo-0.2.1/scgeo/pp
+copying scgeo/tl/__init__.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_align_vectors.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_alignment_driver_genes.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_analyze_shift.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_consensus_subspace.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_density_overlap.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_distribution_test.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_explain_shift.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_local_geometry_stability.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_map_knn.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_map_query_to_ref.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_map_query_to_ref_pool.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_map_query_to_ref_pool_census.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_mixscore.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_paga_composition_stats.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_projection_disagreement.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_representation_stability.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_robust_shift.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_shift.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_velocity_delta_alignment.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_velocity_shift_alignment.py -> scgeo-0.2.1/scgeo/tl
+copying scgeo/tl/_wasserstein.py -> scgeo-0.2.1/scgeo/tl
+copying scripts/check_documentation.py -> scgeo-0.2.1/scripts
+copying scripts/check_release.py -> scgeo-0.2.1/scripts
+copying scripts/deployment_preflight.py -> scgeo-0.2.1/scripts
+copying scripts/gen_api_docs.py -> scgeo-0.2.1/scripts
+copying scripts/rebuild_manifests.py -> scgeo-0.2.1/scripts
+copying scripts/smoke_installation.py -> scgeo-0.2.1/scripts
+copying scripts/validate_manifests.py -> scgeo-0.2.1/scripts
+copying scripts/verify_testpypi.py -> scgeo-0.2.1/scripts
+copying scripts/tests/test_manifest_validation.py -> scgeo-0.2.1/scripts/tests
+copying tests/__init__.py -> scgeo-0.2.1/tests
+copying tests/test_align_vectors.py -> scgeo-0.2.1/tests
+copying tests/test_align_vectors_by_shift.py -> scgeo-0.2.1/tests
+copying tests/test_alignment_panel.py -> scgeo-0.2.1/tests
+copying tests/test_ambiguity_panel.py -> scgeo-0.2.1/tests
+copying tests/test_bench_simulation.py -> scgeo-0.2.1/tests
+copying tests/test_cellphonedb.py -> scgeo-0.2.1/tests
+copying tests/test_cellphonedb_reconciliation.py -> scgeo-0.2.1/tests
+copying tests/test_census_knn_edges.py -> scgeo-0.2.1/tests
+copying tests/test_communication_evidence.py -> scgeo-0.2.1/tests
+copying tests/test_comparison_replicate_plots.py -> scgeo-0.2.1/tests
+copying tests/test_compass_upgrade.py -> scgeo-0.2.1/tests
+copying tests/test_composition_evidence_exports.py -> scgeo-0.2.1/tests
+copying tests/test_consensus_panel.py -> scgeo-0.2.1/tests
+copying tests/test_consensus_subspace.py -> scgeo-0.2.1/tests
+copying tests/test_density_overlap.py -> scgeo-0.2.1/tests
+copying tests/test_density_overlap_plot.py -> scgeo-0.2.1/tests
+copying tests/test_density_visual_upgrades.py -> scgeo-0.2.1/tests
+copying tests/test_deployment_readiness.py -> scgeo-0.2.1/tests
+copying tests/test_distribution_report.py -> scgeo-0.2.1/tests
+copying tests/test_distribution_test.py -> scgeo-0.2.1/tests
+copying tests/test_distribution_test_volcano.py -> scgeo-0.2.1/tests
+copying tests/test_embedding_density.py -> scgeo-0.2.1/tests
+copying tests/test_embedding_facets.py -> scgeo-0.2.1/tests
+copying tests/test_explain_shift.py -> scgeo-0.2.1/tests
+copying tests/test_geometry_dynamics_atlas.py -> scgeo-0.2.1/tests
+copying tests/test_geometry_velocity_interpretation.py -> scgeo-0.2.1/tests
+copying tests/test_highlight_topk_cells.py -> scgeo-0.2.1/tests
+copying tests/test_install_import.py -> scgeo-0.2.1/tests
+copying tests/test_local_geometry_stability.py -> scgeo-0.2.1/tests
+copying tests/test_map_knn.py -> scgeo-0.2.1/tests
+copying tests/test_map_query_to_ref.py -> scgeo-0.2.1/tests
+copying tests/test_map_query_to_ref_pool.py -> scgeo-0.2.1/tests
+copying tests/test_mapping_ood_exports.py -> scgeo-0.2.1/tests
+copying tests/test_mixscore.py -> scgeo-0.2.1/tests
+copying tests/test_paga_composition_plots.py -> scgeo-0.2.1/tests
+copying tests/test_paga_composition_stats.py -> scgeo-0.2.1/tests
+copying tests/test_paga_pie_abundance.py -> scgeo-0.2.1/tests
+copying tests/test_paga_visual_upgrades.py -> scgeo-0.2.1/tests
+copying tests/test_pl_density_overlap.py -> scgeo-0.2.1/tests
+copying tests/test_pl_distribution_test.py -> scgeo-0.2.1/tests
+copying tests/test_plot_api_contract.py -> scgeo-0.2.1/tests
+copying tests/test_plot_composition_upgrades.py -> scgeo-0.2.1/tests
+copying tests/test_plot_evidence_upgrades.py -> scgeo-0.2.1/tests
+copying tests/test_plot_exports.py -> scgeo-0.2.1/tests
+copying tests/test_plot_readability_upgrade.py -> scgeo-0.2.1/tests
+copying tests/test_pp_census_knn.py -> scgeo-0.2.1/tests
+copying tests/test_projection_disagreement.py -> scgeo-0.2.1/tests
+copying tests/test_reference_pool.py -> scgeo-0.2.1/tests
+copying tests/test_reference_pool_joinids.py -> scgeo-0.2.1/tests
+copying tests/test_representation_stability.py -> scgeo-0.2.1/tests
+copying tests/test_robust_shift.py -> scgeo-0.2.1/tests
+copying tests/test_scanpy_pbmc3k_integration.py -> scgeo-0.2.1/tests
+copying tests/test_score_embedding.py -> scgeo-0.2.1/tests
+copying tests/test_score_panel_upgrades.py -> scgeo-0.2.1/tests
+copying tests/test_shift.py -> scgeo-0.2.1/tests
+copying tests/test_shift_explanation_plots.py -> scgeo-0.2.1/tests
+copying tests/test_state_flow_upgrades.py -> scgeo-0.2.1/tests
+copying tests/test_state_reporting.py -> scgeo-0.2.1/tests
+copying tests/test_stored_evidence.py -> scgeo-0.2.1/tests
+copying tests/test_structure_compass_exports.py -> scgeo-0.2.1/tests
+copying tests/test_summary_plot_exports.py -> scgeo-0.2.1/tests
+copying tests/test_tl_map_query_to_ref_pool_census.py -> scgeo-0.2.1/tests
+copying tests/test_velocity_delta_alignment.py -> scgeo-0.2.1/tests
+copying tests/test_velocity_field.py -> scgeo-0.2.1/tests
+copying tests/test_wasserstein.py -> scgeo-0.2.1/tests
+copying tests/data/test_census_api_exports.py -> scgeo-0.2.1/tests/data
+copying tests/get/test_cellphonedb_compat.py -> scgeo-0.2.1/tests/get
+copying tests/get/test_figure_tables.py -> scgeo-0.2.1/tests/get
+copying tests/pl/test_composition_drift.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_gallery.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_ood_landscape.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_paga_scgeo_plot.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_paga_shift_map.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_recovery_compass.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_robustness_matrix.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_state_flow_alluvial.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_state_flow_sankey.py -> scgeo-0.2.1/tests/pl
+copying tests/pl/test_velocity_shift_alignment.py -> scgeo-0.2.1/tests/pl
+copying tests/pp/test_reference_pool_from_census.py -> scgeo-0.2.1/tests/pp
+copying tests/tl/test_analyze_shift.py -> scgeo-0.2.1/tests/tl
+copying tests/tl/test_map_query_to_ref_pool_census.py -> scgeo-0.2.1/tests/tl
+copying tests/tl/test_tl_alignment_driver_genes.py -> scgeo-0.2.1/tests/tl
+copying tests/tl/test_tl_velocity_shift_alignment.py -> scgeo-0.2.1/tests/tl
+copying scgeo.egg-info/SOURCES.txt -> scgeo-0.2.1/scgeo.egg-info
+Writing scgeo-0.2.1/setup.cfg
+Creating tar archive
+removing 'scgeo-0.2.1' (and everything under it)
+* Building wheel from sdist
+* Getting build dependencies for wheel...
+running egg_info
+writing scgeo.egg-info/PKG-INFO
+writing dependency_links to scgeo.egg-info/dependency_links.txt
+writing requirements to scgeo.egg-info/requires.txt
+writing top-level names to scgeo.egg-info/top_level.txt
+reading manifest file 'scgeo.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching '*.svg' under directory 'docs/assets'
+no previously-included directories found matching '.cache'
+no previously-included directories found matching 'results'
+no previously-included directories found matching '.git'
+no previously-included directories found matching '.github'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+adding license file 'LICENSE'
+writing manifest file 'scgeo.egg-info/SOURCES.txt'
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib/scgeo
+copying scgeo/__init__.py -> build/lib/scgeo
+copying scgeo/_utils.py -> build/lib/scgeo
+creating build/lib/scgeo/pp
+copying scgeo/pp/_census_knn.py -> build/lib/scgeo/pp
+copying scgeo/pp/_reference_pool.py -> build/lib/scgeo/pp
+copying scgeo/pp/__init__.py -> build/lib/scgeo/pp
+copying scgeo/pp/_knn_graph.py -> build/lib/scgeo/pp
+creating build/lib/scgeo/bench
+copying scgeo/bench/__init__.py -> build/lib/scgeo/bench
+copying scgeo/bench/_simulation.py -> build/lib/scgeo/bench
+creating build/lib/scgeo/data
+copying scgeo/data/_census.py -> build/lib/scgeo/data
+copying scgeo/data/__init__.py -> build/lib/scgeo/data
+creating build/lib/scgeo/pl
+copying scgeo/pl/_velocity_shift_alignment.py -> build/lib/scgeo/pl
+copying scgeo/pl/_delta_rank.py -> build/lib/scgeo/pl
+copying scgeo/pl/_consensus_panel.py -> build/lib/scgeo/pl
+copying scgeo/pl/_paga_composition.py -> build/lib/scgeo/pl
+copying scgeo/pl/_density_overlap.py -> build/lib/scgeo/pl
+copying scgeo/pl/_ood_landscape.py -> build/lib/scgeo/pl
+copying scgeo/pl/_state_flow.py -> build/lib/scgeo/pl
+copying scgeo/pl/_state_flow_chord.py -> build/lib/scgeo/pl
+copying scgeo/pl/_perturbation_report.py -> build/lib/scgeo/pl
+copying scgeo/pl/_density.py -> build/lib/scgeo/pl
+copying scgeo/pl/_volcano.py -> build/lib/scgeo/pl
+copying scgeo/pl/__init__.py -> build/lib/scgeo/pl
+copying scgeo/pl/_utils.py -> build/lib/scgeo/pl
+copying scgeo/pl/_state_flow_alluvial.py -> build/lib/scgeo/pl
+copying scgeo/pl/_robustness_matrix.py -> build/lib/scgeo/pl
+copying scgeo/pl/_velocity_condition_compare.py -> build/lib/scgeo/pl
+copying scgeo/pl/_state_flow_sankey.py -> build/lib/scgeo/pl
+copying scgeo/pl/_highlight.py -> build/lib/scgeo/pl
+copying scgeo/pl/_paga_shift_map.py -> build/lib/scgeo/pl
+copying scgeo/pl/_score.py -> build/lib/scgeo/pl
+copying scgeo/pl/_geometry_dynamics_atlas.py -> build/lib/scgeo/pl
+copying scgeo/pl/_legend.py -> build/lib/scgeo/pl
+copying scgeo/pl/_replicate_effect.py -> build/lib/scgeo/pl
+copying scgeo/pl/_velocity_grid.py -> build/lib/scgeo/pl
+copying scgeo/pl/_compass_data.py -> build/lib/scgeo/pl
+copying scgeo/pl/_mapping_qc.py -> build/lib/scgeo/pl
+copying scgeo/pl/_gallery.py -> build/lib/scgeo/pl
+copying scgeo/pl/_geometry_velocity_concordance.py -> build/lib/scgeo/pl
+copying scgeo/pl/_overlap.py -> build/lib/scgeo/pl
+copying scgeo/pl/_alignment_panel.py -> build/lib/scgeo/pl
+copying scgeo/pl/_embedding_facets.py -> build/lib/scgeo/pl
+copying scgeo/pl/_paga_layout.py -> build/lib/scgeo/pl
+copying scgeo/pl/_stored_evidence.py -> build/lib/scgeo/pl
+copying scgeo/pl/_ambiguity_panel.py -> build/lib/scgeo/pl
+copying scgeo/pl/_report.py -> build/lib/scgeo/pl
+copying scgeo/pl/_evidence_comparison.py -> build/lib/scgeo/pl
+copying scgeo/pl/_table_plot_utils.py -> build/lib/scgeo/pl
+copying scgeo/pl/_consensus_structure.py -> build/lib/scgeo/pl
+copying scgeo/pl/_composition_drift.py -> build/lib/scgeo/pl
+copying scgeo/pl/_result.py -> build/lib/scgeo/pl
+copying scgeo/pl/_velocity_field.py -> build/lib/scgeo/pl
+copying scgeo/pl/_distribution_test.py -> build/lib/scgeo/pl
+copying scgeo/pl/_paga_pies.py -> build/lib/scgeo/pl
+copying scgeo/pl/_style.py -> build/lib/scgeo/pl
+copying scgeo/pl/_paga_scgeo.py -> build/lib/scgeo/pl
+copying scgeo/pl/_shift_explanation.py -> build/lib/scgeo/pl
+copying scgeo/pl/_recovery_compass.py -> build/lib/scgeo/pl
+creating build/lib/scgeo/get
+copying scgeo/get/_sample_centers.py -> build/lib/scgeo/get
+copying scgeo/get/__init__.py -> build/lib/scgeo/get
+copying scgeo/get/_communication_evidence.py -> build/lib/scgeo/get
+copying scgeo/get/_figure_tables.py -> build/lib/scgeo/get
+copying scgeo/get/_cellphonedb_coverage.py -> build/lib/scgeo/get
+copying scgeo/get/_table.py -> build/lib/scgeo/get
+copying scgeo/get/_cellphonedb.py -> build/lib/scgeo/get
+copying scgeo/get/_cellphonedb_compat.py -> build/lib/scgeo/get
+copying scgeo/get/_state_report.py -> build/lib/scgeo/get
+copying scgeo/get/_input_contract.py -> build/lib/scgeo/get
+creating build/lib/scgeo/tl
+copying scgeo/tl/_velocity_shift_alignment.py -> build/lib/scgeo/tl
+copying scgeo/tl/_explain_shift.py -> build/lib/scgeo/tl
+copying scgeo/tl/_density_overlap.py -> build/lib/scgeo/tl
+copying scgeo/tl/_local_geometry_stability.py -> build/lib/scgeo/tl
+copying scgeo/tl/_alignment_driver_genes.py -> build/lib/scgeo/tl
+copying scgeo/tl/_shift.py -> build/lib/scgeo/tl
+copying scgeo/tl/__init__.py -> build/lib/scgeo/tl
+copying scgeo/tl/_map_knn.py -> build/lib/scgeo/tl
+copying scgeo/tl/_wasserstein.py -> build/lib/scgeo/tl
+copying scgeo/tl/_analyze_shift.py -> build/lib/scgeo/tl
+copying scgeo/tl/_consensus_subspace.py -> build/lib/scgeo/tl
+copying scgeo/tl/_mixscore.py -> build/lib/scgeo/tl
+copying scgeo/tl/_robust_shift.py -> build/lib/scgeo/tl
+copying scgeo/tl/_paga_composition_stats.py -> build/lib/scgeo/tl
+copying scgeo/tl/_map_query_to_ref_pool_census.py -> build/lib/scgeo/tl
+copying scgeo/tl/_representation_stability.py -> build/lib/scgeo/tl
+copying scgeo/tl/_align_vectors.py -> build/lib/scgeo/tl
+copying scgeo/tl/_map_query_to_ref_pool.py -> build/lib/scgeo/tl
+copying scgeo/tl/_distribution_test.py -> build/lib/scgeo/tl
+copying scgeo/tl/_velocity_delta_alignment.py -> build/lib/scgeo/tl
+copying scgeo/tl/_map_query_to_ref.py -> build/lib/scgeo/tl
+copying scgeo/tl/_projection_disagreement.py -> build/lib/scgeo/tl
+running egg_info
+writing scgeo.egg-info/PKG-INFO
+writing dependency_links to scgeo.egg-info/dependency_links.txt
+writing requirements to scgeo.egg-info/requires.txt
+writing top-level names to scgeo.egg-info/top_level.txt
+reading manifest file 'scgeo.egg-info/SOURCES.txt'
+reading manifest template 'MANIFEST.in'
+warning: no files found matching '*.svg' under directory 'docs/assets'
+no previously-included directories found matching '.cache'
+no previously-included directories found matching 'results'
+no previously-included directories found matching '.git'
+no previously-included directories found matching '.github'
+warning: no previously-included files matching '__pycache__' found anywhere in distribution
+warning: no previously-included files matching '*.py[cod]' found anywhere in distribution
+adding license file 'LICENSE'
+writing manifest file 'scgeo.egg-info/SOURCES.txt'
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/scgeo
+creating build/bdist.linux-x86_64/wheel/scgeo/pp
+copying build/lib/scgeo/pp/_census_knn.py -> build/bdist.linux-x86_64/wheel/./scgeo/pp
+copying build/lib/scgeo/pp/_reference_pool.py -> build/bdist.linux-x86_64/wheel/./scgeo/pp
+copying build/lib/scgeo/pp/__init__.py -> build/bdist.linux-x86_64/wheel/./scgeo/pp
+copying build/lib/scgeo/pp/_knn_graph.py -> build/bdist.linux-x86_64/wheel/./scgeo/pp
+copying build/lib/scgeo/__init__.py -> build/bdist.linux-x86_64/wheel/./scgeo
+copying build/lib/scgeo/_utils.py -> build/bdist.linux-x86_64/wheel/./scgeo
+creating build/bdist.linux-x86_64/wheel/scgeo/bench
+copying build/lib/scgeo/bench/__init__.py -> build/bdist.linux-x86_64/wheel/./scgeo/bench
+copying build/lib/scgeo/bench/_simulation.py -> build/bdist.linux-x86_64/wheel/./scgeo/bench
+creating build/bdist.linux-x86_64/wheel/scgeo/data
+copying build/lib/scgeo/data/_census.py -> build/bdist.linux-x86_64/wheel/./scgeo/data
+copying build/lib/scgeo/data/__init__.py -> build/bdist.linux-x86_64/wheel/./scgeo/data
+creating build/bdist.linux-x86_64/wheel/scgeo/pl
+copying build/lib/scgeo/pl/_velocity_shift_alignment.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_delta_rank.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_consensus_panel.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_paga_composition.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_density_overlap.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_ood_landscape.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_state_flow.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_state_flow_chord.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_perturbation_report.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_density.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_volcano.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/__init__.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_utils.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_state_flow_alluvial.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_robustness_matrix.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_velocity_condition_compare.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_state_flow_sankey.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_highlight.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_paga_shift_map.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_score.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_geometry_dynamics_atlas.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_legend.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_replicate_effect.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_velocity_grid.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_compass_data.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_mapping_qc.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_gallery.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_geometry_velocity_concordance.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_overlap.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_alignment_panel.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_embedding_facets.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_paga_layout.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_stored_evidence.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_ambiguity_panel.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_report.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_evidence_comparison.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_table_plot_utils.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_consensus_structure.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_composition_drift.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_result.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_velocity_field.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_distribution_test.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_paga_pies.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_style.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_paga_scgeo.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_shift_explanation.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+copying build/lib/scgeo/pl/_recovery_compass.py -> build/bdist.linux-x86_64/wheel/./scgeo/pl
+creating build/bdist.linux-x86_64/wheel/scgeo/get
+copying build/lib/scgeo/get/_sample_centers.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/__init__.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/_communication_evidence.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/_figure_tables.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/_cellphonedb_coverage.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/_table.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/_cellphonedb.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/_cellphonedb_compat.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/_state_report.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+copying build/lib/scgeo/get/_input_contract.py -> build/bdist.linux-x86_64/wheel/./scgeo/get
+creating build/bdist.linux-x86_64/wheel/scgeo/tl
+copying build/lib/scgeo/tl/_velocity_shift_alignment.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_explain_shift.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_density_overlap.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_local_geometry_stability.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_alignment_driver_genes.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_shift.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/__init__.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_map_knn.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_wasserstein.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_analyze_shift.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_consensus_subspace.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_mixscore.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_robust_shift.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_paga_composition_stats.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_map_query_to_ref_pool_census.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_representation_stability.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_align_vectors.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_map_query_to_ref_pool.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_distribution_test.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_velocity_delta_alignment.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_map_query_to_ref.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+copying build/lib/scgeo/tl/_projection_disagreement.py -> build/bdist.linux-x86_64/wheel/./scgeo/tl
+running install_egg_info
+Copying scgeo.egg-info to build/bdist.linux-x86_64/wheel/./scgeo-0.2.1-py3.11.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/scgeo-0.2.1.dist-info/WHEEL
+creating '/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/dist/.tmp-y7fnn3v_/scgeo-0.2.1-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'scgeo/__init__.py'
+adding 'scgeo/_utils.py'
+adding 'scgeo/bench/__init__.py'
+adding 'scgeo/bench/_simulation.py'
+adding 'scgeo/data/__init__.py'
+adding 'scgeo/data/_census.py'
+adding 'scgeo/get/__init__.py'
+adding 'scgeo/get/_cellphonedb.py'
+adding 'scgeo/get/_cellphonedb_compat.py'
+adding 'scgeo/get/_cellphonedb_coverage.py'
+adding 'scgeo/get/_communication_evidence.py'
+adding 'scgeo/get/_figure_tables.py'
+adding 'scgeo/get/_input_contract.py'
+adding 'scgeo/get/_sample_centers.py'
+adding 'scgeo/get/_state_report.py'
+adding 'scgeo/get/_table.py'
+adding 'scgeo/pl/__init__.py'
+adding 'scgeo/pl/_alignment_panel.py'
+adding 'scgeo/pl/_ambiguity_panel.py'
+adding 'scgeo/pl/_compass_data.py'
+adding 'scgeo/pl/_composition_drift.py'
+adding 'scgeo/pl/_consensus_panel.py'
+adding 'scgeo/pl/_consensus_structure.py'
+adding 'scgeo/pl/_delta_rank.py'
+adding 'scgeo/pl/_density.py'
+adding 'scgeo/pl/_density_overlap.py'
+adding 'scgeo/pl/_distribution_test.py'
+adding 'scgeo/pl/_embedding_facets.py'
+adding 'scgeo/pl/_evidence_comparison.py'
+adding 'scgeo/pl/_gallery.py'
+adding 'scgeo/pl/_geometry_dynamics_atlas.py'
+adding 'scgeo/pl/_geometry_velocity_concordance.py'
+adding 'scgeo/pl/_highlight.py'
+adding 'scgeo/pl/_legend.py'
+adding 'scgeo/pl/_mapping_qc.py'
+adding 'scgeo/pl/_ood_landscape.py'
+adding 'scgeo/pl/_overlap.py'
+adding 'scgeo/pl/_paga_composition.py'
+adding 'scgeo/pl/_paga_layout.py'
+adding 'scgeo/pl/_paga_pies.py'
+adding 'scgeo/pl/_paga_scgeo.py'
+adding 'scgeo/pl/_paga_shift_map.py'
+adding 'scgeo/pl/_perturbation_report.py'
+adding 'scgeo/pl/_recovery_compass.py'
+adding 'scgeo/pl/_replicate_effect.py'
+adding 'scgeo/pl/_report.py'
+adding 'scgeo/pl/_result.py'
+adding 'scgeo/pl/_robustness_matrix.py'
+adding 'scgeo/pl/_score.py'
+adding 'scgeo/pl/_shift_explanation.py'
+adding 'scgeo/pl/_state_flow.py'
+adding 'scgeo/pl/_state_flow_alluvial.py'
+adding 'scgeo/pl/_state_flow_chord.py'
+adding 'scgeo/pl/_state_flow_sankey.py'
+adding 'scgeo/pl/_stored_evidence.py'
+adding 'scgeo/pl/_style.py'
+adding 'scgeo/pl/_table_plot_utils.py'
+adding 'scgeo/pl/_utils.py'
+adding 'scgeo/pl/_velocity_condition_compare.py'
+adding 'scgeo/pl/_velocity_field.py'
+adding 'scgeo/pl/_velocity_grid.py'
+adding 'scgeo/pl/_velocity_shift_alignment.py'
+adding 'scgeo/pl/_volcano.py'
+adding 'scgeo/pp/__init__.py'
+adding 'scgeo/pp/_census_knn.py'
+adding 'scgeo/pp/_knn_graph.py'
+adding 'scgeo/pp/_reference_pool.py'
+adding 'scgeo/tl/__init__.py'
+adding 'scgeo/tl/_align_vectors.py'
+adding 'scgeo/tl/_alignment_driver_genes.py'
+adding 'scgeo/tl/_analyze_shift.py'
+adding 'scgeo/tl/_consensus_subspace.py'
+adding 'scgeo/tl/_density_overlap.py'
+adding 'scgeo/tl/_distribution_test.py'
+adding 'scgeo/tl/_explain_shift.py'
+adding 'scgeo/tl/_local_geometry_stability.py'
+adding 'scgeo/tl/_map_knn.py'
+adding 'scgeo/tl/_map_query_to_ref.py'
+adding 'scgeo/tl/_map_query_to_ref_pool.py'
+adding 'scgeo/tl/_map_query_to_ref_pool_census.py'
+adding 'scgeo/tl/_mixscore.py'
+adding 'scgeo/tl/_paga_composition_stats.py'
+adding 'scgeo/tl/_projection_disagreement.py'
+adding 'scgeo/tl/_representation_stability.py'
+adding 'scgeo/tl/_robust_shift.py'
+adding 'scgeo/tl/_shift.py'
+adding 'scgeo/tl/_velocity_delta_alignment.py'
+adding 'scgeo/tl/_velocity_shift_alignment.py'
+adding 'scgeo/tl/_wasserstein.py'
+adding 'scgeo-0.2.1.dist-info/licenses/LICENSE'
+adding 'scgeo-0.2.1.dist-info/METADATA'
+adding 'scgeo-0.2.1.dist-info/WHEEL'
+adding 'scgeo-0.2.1.dist-info/top_level.txt'
+adding 'scgeo-0.2.1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built scgeo-0.2.1.tar.gz and scgeo-0.2.1-py3-none-any.whl

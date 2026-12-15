@@ -1,0 +1,22 @@
+{
+  "interaction_rows": 53100,
+  "contrast_membership_rows": 53100,
+  "output_rows": 106200,
+  "explicit_link_rows": 2950,
+  "samples_without_interactions": [],
+  "identity_keys": [
+    "source_id",
+    "sample_id",
+    "condition",
+    "id_cp_interaction",
+    "cell_type_a",
+    "cell_type_b"
+  ],
+  "expansion": "declared sample contrasts and explicit program links only",
+  "condition_summaries": {
+    "communication_rows": 5900,
+    "program_rows": 10,
+    "output_rows_unchanged": true,
+    "join_validation": "complete_many_to_one_with_explicit_group_definitions"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "execution_engine": "inprocess",
+  "application_source_commit": "67d561aaedaff84cc3f6f6d2f1e764f5b836f29e",
+  "source_notebook_sha256": "c54e97bae9b63f673a76f864140f79238784626ffe1e224ee5a38091f05ce80e",
+  "executor_sha256": "918aca1f7567b1c53e503297318bc2a401531020701cb0268f8f46e364f00eb1",
+  "code_cells": 6,
+  "executed_notebook_sha256": "7433b5d9a3bb12de63d20ef78afdb6974c0f2206a0da91102ed02961446d761f"
+}

@@ -1,0 +1,1687 @@
+{
+  "schema_version": 1,
+  "ok": true,
+  "dataset": "GSE96583",
+  "input_audit": {
+    "dataset": "GSE96583",
+    "cells": 24673,
+    "genes": 15706,
+    "donors": [
+      "GSE96583::patient_101",
+      "GSE96583::patient_1015",
+      "GSE96583::patient_1016",
+      "GSE96583::patient_1039",
+      "GSE96583::patient_107",
+      "GSE96583::patient_1244",
+      "GSE96583::patient_1256",
+      "GSE96583::patient_1488"
+    ],
+    "receivers": [
+      "CD14+ Monocytes",
+      "CD4 T cells"
+    ],
+    "states": [
+      "B cells",
+      "CD14+ Monocytes",
+      "CD4 T cells",
+      "CD8 T cells",
+      "Dendritic cells",
+      "FCGR3A+ Monocytes",
+      "Megakaryocytes",
+      "NK cells"
+    ],
+    "rna_sha256": "e6a5adac64dcdeb36eaba27db49b63e0c64bb0ed4a64c6705971506b41c39830",
+    "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+    "prior_sha256": "05aac6ffc574db35d8502a760538cffaa953d87cc0a36d6a879f069c86fc4938",
+    "raw_counts_verified": true,
+    "normalization": "log1p(CP10k)",
+    "sample_design": "eight donor-paired aliquots treated separately before condition-wise sequencing pools",
+    "independent_biological_donors": 8,
+    "sequencing_pool_confounded_with_condition": true,
+    "source": {
+      "rna": {
+        "url": "https://scverse-exampledata.s3.eu-west-1.amazonaws.com/pertpy/kang_2018.h5ad",
+        "sha256": "e6a5adac64dcdeb36eaba27db49b63e0c64bb0ed4a64c6705971506b41c39830"
+      },
+      "cellphonedb_database": {
+        "url": "https://github.com/ventolab/cellphonedb-data/archive/refs/tags/v5.0.0.zip",
+        "sha256": "e258118f4cc6858040e5216c3c85506961a99939cebf2de0ca1c5ee011adb942"
+      },
+      "dorothea": {
+        "url": "https://raw.githubusercontent.com/saezlab/dorothea/master/data/dorothea_hs.rda",
+        "sha256": "fd7512dd18f0efcf01be210b652472bf750d70da5c91af12dab455919033f9b0",
+        "selected_tsv_sha256": "05aac6ffc574db35d8502a760538cffaa953d87cc0a36d6a879f069c86fc4938",
+        "filter": "human; STAT1,NFKB1; confidence A,B; exclude conflicting signs; deduplicate tf,target",
+        "conflicting_edges_removed": 0,
+        "source_semantics": "signed target prior, not inferred activity"
+      }
+    }
+  },
+  "analysis": {
+    "mapping": {
+      "kind": "verified_affine",
+      "intercept": "[  2.55794031   0.43126214  26.68664758  -9.06566835 -13.58590879\n   7.32619986  -2.99643347  -6.25936279   2.666241    -7.03800934\n  -4.22319442  -2.11397219  -2.24575951  -2.01421183   3.49646817\n   3.64537727  -1.67552075  -1.68571864   0.50998952  -0.53121933\n   1.20306718  -0.25394385   0.13953153  -0.3225275    1.27072821\n   0.05394997  -0.85527454   0.36783728   0.41913981  -0.09607466]",
+      "max_abs_residual": 9.57238632359747e-07,
+      "tolerance": 0.0003110597240984078,
+      "centered_representation_scale": 31.005972409840773,
+      "analysis_coordinate_dtype": "float32 converted to float64, matching robust_shift",
+      "loadings_source": "varm['PCs']"
+    },
+    "max_reconstruction_error": 1.4875158211360558e-08,
+    "n_boot": 2000,
+    "seed": 37,
+    "paired": true,
+    "representation_comparison": "scalar sensitivity only; no cross-coordinate vector comparisons",
+    "geometry_scope": [
+      "CD14+ Monocytes",
+      "CD4 T cells"
+    ],
+    "core_statistical_methods_modified": false,
+    "biological_claim_scope": "paired donor response; shared condition sequencing pools; exploratory"
+  },
+  "integration": {
+    "sample_strata": 16,
+    "donors": 8,
+    "condition_pools": 2,
+    "catalog_interactions": 1475,
+    "unresolved_catalog_directions": 0,
+    "candidate_contrasts": 23600,
+    "coverage_eligible_contrasts": 50,
+    "insufficient_pair_contrasts": 23550,
+    "integrated_evidence_rows": 47200,
+    "eligible_cellsign_prior_rows": 0,
+    "cellsign_bridge_status_counts": {
+      "missing_receptor_prior": 39520,
+      "no_selected_TF_match": 6864,
+      "inadequate_component_or_population_pair_coverage": 816
+    },
+    "ifnb1_contrasts": 16,
+    "ifnb1_eligible_contrasts": 0,
+    "inference": "exploratory donor-paired expression compatibility; sequencing-pool confounding; no causal inference",
+    "public_only": true,
+    "join_checks": "passed; no unmatched geometry or program keys"
+  },
+  "figure_panels": 5,
+  "figure_files": 15,
+  "verified_plotresult_files": 28,
+  "environment": {
+    "schema_version": 1,
+    "ok": true,
+    "errors": [],
+    "warnings": [
+      "ScGeo's version string may still be 0.1.0; source verification, not that version, identifies this build."
+    ],
+    "python": {
+      "version": "3.11.15",
+      "executable": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/notebooks/../env_kang/bin/python",
+      "prefix": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/env_kang",
+      "base_prefix": "/home/liuyuchen/micromamba/envs/scgeo_pre",
+      "virtualenv": true,
+      "conda_environment": false,
+      "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+    },
+    "packages": [
+      {
+        "name": "anndata",
+        "version": "0.12.19"
+      },
+      {
+        "name": "array-api-compat",
+        "version": "1.16.0"
+      },
+      {
+        "name": "asttokens",
+        "version": "3.0.2"
+      },
+      {
+        "name": "attrs",
+        "version": "26.1.0"
+      },
+      {
+        "name": "backports.tarfile",
+        "version": "1.2.0"
+      },
+      {
+        "name": "biopython",
+        "version": "1.88"
+      },
+      {
+        "name": "build",
+        "version": "1.6.1"
+      },
+      {
+        "name": "cellphonedb",
+        "version": "5.0.1"
+      },
+      {
+        "name": "certifi",
+        "version": "2026.11.20"
+      },
+      {
+        "name": "cffi",
+        "version": "2.1.1"
+      },
+      {
+        "name": "charset-normalizer",
+        "version": "3.5.3"
+      },
+      {
+        "name": "cloudpickle",
+        "version": "3.1.3"
+      },
+      {
+        "name": "comm",
+        "version": "0.2.3"
+      },
+      {
+        "name": "contourpy",
+        "version": "1.3.3"
+      },
+      {
+        "name": "cryptography",
+        "version": "51.0.1"
+      },
+      {
+        "name": "cycler",
+        "version": "0.12.1"
+      },
+      {
+        "name": "debugpy",
+        "version": "1.8.22"
+      },
+      {
+        "name": "docutils",
+        "version": "0.23.1"
+      },
+      {
+        "name": "donfig",
+        "version": "0.8.1.post1"
+      },
+      {
+        "name": "executing",
+        "version": "2.3.0"
+      },
+      {
+        "name": "fastjsonschema",
+        "version": "2.22.3"
+      },
+      {
+        "name": "fbpca",
+        "version": "1.0"
+      },
+      {
+        "name": "fonttools",
+        "version": "4.69.1"
+      },
+      {
+        "name": "formulaic",
+        "version": "1.2.2"
+      },
+      {
+        "name": "geosketch",
+        "version": "1.3"
+      },
+      {
+        "name": "google-crc32c",
+        "version": "1.9.1"
+      },
+      {
+        "name": "h5py",
+        "version": "3.16.0"
+      },
+      {
+        "name": "id",
+        "version": "1.6.1"
+      },
+      {
+        "name": "idna",
+        "version": "3.22"
+      },
+      {
+        "name": "importlib_metadata",
+        "version": "10.2.0"
+      },
+      {
+        "name": "iniconfig",
+        "version": "2.3.1"
+      },
+      {
+        "name": "interface_meta",
+        "version": "2.0.1"
+      },
+      {
+        "name": "ipykernel",
+        "version": "7.4.0"
+      },
+      {
+        "name": "ipython",
+        "version": "9.19.1"
+      },
+      {
+        "name": "ipython_pygments_lexers",
+        "version": "1.2.0"
+      },
+      {
+        "name": "jaraco.classes",
+        "version": "3.4.0"
+      },
+      {
+        "name": "jaraco.context",
+        "version": "6.1.2"
+      },
+      {
+        "name": "jaraco.functools",
+        "version": "4.6.0"
+      },
+      {
+        "name": "jedi",
+        "version": "0.20.2"
+      },
+      {
+        "name": "jeepney",
+        "version": "0.9.0"
+      },
+      {
+        "name": "joblib",
+        "version": "1.6.0"
+      },
+      {
+        "name": "jsonschema",
+        "version": "4.26.0"
+      },
+      {
+        "name": "jsonschema-specifications",
+        "version": "2025.9.1"
+      },
+      {
+        "name": "jupyter_client",
+        "version": "8.10.0"
+      },
+      {
+        "name": "jupyter_core",
+        "version": "5.9.1"
+      },
+      {
+        "name": "keyring",
+        "version": "25.7.0"
+      },
+      {
+        "name": "kiwisolver",
+        "version": "1.5.1"
+      },
+      {
+        "name": "ktplotspy",
+        "version": "0.3.5"
+      },
+      {
+        "name": "lazy-importer",
+        "version": "0.1.0"
+      },
+      {
+        "name": "legacy-api-wrap",
+        "version": "1.5"
+      },
+      {
+        "name": "llvmlite",
+        "version": "0.50.0"
+      },
+      {
+        "name": "markdown-it-py",
+        "version": "4.3.0"
+      },
+      {
+        "name": "matplotlib",
+        "version": "3.11.2"
+      },
+      {
+        "name": "matplotlib-inline",
+        "version": "0.2.2"
+      },
+      {
+        "name": "mdurl",
+        "version": "0.1.2"
+      },
+      {
+        "name": "mizani",
+        "version": "0.14.6"
+      },
+      {
+        "name": "more-itertools",
+        "version": "11.2.1"
+      },
+      {
+        "name": "narwhals",
+        "version": "2.31.0"
+      },
+      {
+        "name": "natsort",
+        "version": "8.4.0"
+      },
+      {
+        "name": "nbclient",
+        "version": "0.11.0"
+      },
+      {
+        "name": "nbformat",
+        "version": "5.11.1"
+      },
+      {
+        "name": "nest-asyncio2",
+        "version": "1.7.4"
+      },
+      {
+        "name": "networkx",
+        "version": "3.6.1"
+      },
+      {
+        "name": "nh3",
+        "version": "0.3.8"
+      },
+      {
+        "name": "numba",
+        "version": "0.68.1"
+      },
+      {
+        "name": "numcodecs",
+        "version": "0.16.6"
+      },
+      {
+        "name": "numpy",
+        "version": "2.4.6"
+      },
+      {
+        "name": "numpy-groupies",
+        "version": "0.17.2"
+      },
+      {
+        "name": "packaging",
+        "version": "26.4"
+      },
+      {
+        "name": "pandas",
+        "version": "2.3.3"
+      },
+      {
+        "name": "parso",
+        "version": "0.8.8"
+      },
+      {
+        "name": "patsy",
+        "version": "1.0.3"
+      },
+      {
+        "name": "pexpect",
+        "version": "4.9.0"
+      },
+      {
+        "name": "pillow",
+        "version": "13.0.0"
+      },
+      {
+        "name": "pip",
+        "version": "24.0"
+      },
+      {
+        "name": "platformdirs",
+        "version": "4.15.1"
+      },
+      {
+        "name": "plotly",
+        "version": "7.2.0"
+      },
+      {
+        "name": "plotnine",
+        "version": "0.15.9"
+      },
+      {
+        "name": "pluggy",
+        "version": "1.7.0"
+      },
+      {
+        "name": "prompt_toolkit",
+        "version": "3.0.53"
+      },
+      {
+        "name": "psutil",
+        "version": "7.2.2"
+      },
+      {
+        "name": "ptyprocess",
+        "version": "0.7.0"
+      },
+      {
+        "name": "pure_eval",
+        "version": "0.2.4"
+      },
+      {
+        "name": "pyCirclize",
+        "version": "1.10.1"
+      },
+      {
+        "name": "pycparser",
+        "version": "3.12"
+      },
+      {
+        "name": "Pygments",
+        "version": "2.21.0"
+      },
+      {
+        "name": "pynndescent",
+        "version": "0.8.0"
+      },
+      {
+        "name": "pyparsing",
+        "version": "3.3.3"
+      },
+      {
+        "name": "pyproject_hooks",
+        "version": "1.3.3"
+      },
+      {
+        "name": "pytest",
+        "version": "9.2.0"
+      },
+      {
+        "name": "python-dateutil",
+        "version": "4.0.0"
+      },
+      {
+        "name": "pytz",
+        "version": "2026.6"
+      },
+      {
+        "name": "PyYAML",
+        "version": "6.0.5"
+      },
+      {
+        "name": "pyzmq",
+        "version": "27.3.0"
+      },
+      {
+        "name": "readme_renderer",
+        "version": "46.0"
+      },
+      {
+        "name": "referencing",
+        "version": "0.37.0"
+      },
+      {
+        "name": "requests",
+        "version": "2.34.2"
+      },
+      {
+        "name": "requests-toolbelt",
+        "version": "1.0.0"
+      },
+      {
+        "name": "rfc3986",
+        "version": "2.0.0"
+      },
+      {
+        "name": "rich",
+        "version": "15.0.0"
+      },
+      {
+        "name": "rpds-py",
+        "version": "2026.9.1"
+      },
+      {
+        "name": "ruff",
+        "version": "0.17.7"
+      },
+      {
+        "name": "scanpy",
+        "version": "1.11.5"
+      },
+      {
+        "name": "scgeo",
+        "version": "0.2.1"
+      },
+      {
+        "name": "scikit-learn",
+        "version": "1.9.1"
+      },
+      {
+        "name": "scipy",
+        "version": "1.17.1"
+      },
+      {
+        "name": "scverse-misc",
+        "version": "0.0.3"
+      },
+      {
+        "name": "seaborn",
+        "version": "0.13.2"
+      },
+      {
+        "name": "SecretStorage",
+        "version": "3.5.0"
+      },
+      {
+        "name": "session-info2",
+        "version": "0.4.1"
+      },
+      {
+        "name": "setuptools",
+        "version": "79.0.1"
+      },
+      {
+        "name": "stack-data",
+        "version": "0.6.3"
+      },
+      {
+        "name": "statsmodels",
+        "version": "0.15.0"
+      },
+      {
+        "name": "threadpoolctl",
+        "version": "3.8.0"
+      },
+      {
+        "name": "tornado",
+        "version": "6.6.2"
+      },
+      {
+        "name": "tqdm",
+        "version": "4.70.1"
+      },
+      {
+        "name": "traitlets",
+        "version": "5.16.1"
+      },
+      {
+        "name": "twine",
+        "version": "7.0.0"
+      },
+      {
+        "name": "typing_extensions",
+        "version": "4.16.0"
+      },
+      {
+        "name": "tzdata",
+        "version": "2026.6"
+      },
+      {
+        "name": "umap-learn",
+        "version": "0.6.0"
+      },
+      {
+        "name": "urllib3",
+        "version": "2.8.0"
+      },
+      {
+        "name": "wcwidth",
+        "version": "0.9.6"
+      },
+      {
+        "name": "wrapt",
+        "version": "2.5.2"
+      },
+      {
+        "name": "zarr",
+        "version": "3.1.6"
+      },
+      {
+        "name": "zipp",
+        "version": "4.1.2"
+      }
+    ],
+    "optional": {
+      "scanpy": {
+        "available": true,
+        "version": "1.11.5",
+        "import_checked": false
+      },
+      "scvelo": {
+        "available": false,
+        "version": null,
+        "import_checked": false
+      },
+      "ipykernel": {
+        "available": true,
+        "version": "7.4.0",
+        "import_checked": false
+      },
+      "pynndescent": {
+        "available": true,
+        "version": "0.8.0",
+        "import_checked": false
+      },
+      "statsmodels": {
+        "available": true,
+        "version": "0.15.0",
+        "import_checked": false
+      }
+    },
+    "scgeo": {
+      "file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/env_kang/lib/python3.11/site-packages/scgeo/__init__.py",
+      "version": "0.2.1",
+      "distribution_version": "0.2.1"
+    },
+    "source": {
+      "checkout": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo",
+      "expected_commit": "f2e33b6f399cb724b92c037a794bec272b80e0b6",
+      "verified": true,
+      "commit": "f2e33b6f399cb724b92c037a794bec272b80e0b6",
+      "dirty": false,
+      "installation": "installed_copy",
+      "package_files": 89,
+      "package_sha256": "86b2f3b69e639347467d6e49a8398b4666ff3601075161c62692b34e21d72ca8",
+      "mismatched_files": [],
+      "unexpected_files": []
+    },
+    "features": {
+      "sample_shift": true,
+      "representation_stability": true,
+      "local_geometry_stability": true,
+      "state_report": true,
+      "input_contract": true,
+      "plot_result": true
+    },
+    "anndata": {
+      "version": "0.12.19",
+      "sparse_and_obsm_probe": "passed"
+    },
+    "pip_check": {
+      "returncode": 0,
+      "output": "No broken requirements found.\nWARNING: The directory '/home/liuyuchen/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag."
+    },
+    "application": {
+      "source_commit": "67d561aaedaff84cc3f6f6d2f1e764f5b836f29e",
+      "script_sha256": "569bc35bdb715ddee7b9a192dac0d434ae3376ee5b93425817fb4275c1f18769",
+      "cellphonedb_version": "5.0.1"
+    }
+  },
+  "files": {
+    "analysis_validation.json": {
+      "sha256": "c22c968dc9b51e05351c313b71577d7136348b3b2f03fe1e704a3abd5bc3e739",
+      "bytes": 1161
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/counts.h5ad": {
+      "sha256": "72682c41c226b3fa3ae8b47e07c42224ac14b1ce87693a07faac7e562b4e7363",
+      "bytes": 5722946
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted.tsv": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/means_result.tsv": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/metadata.tsv": {
+      "sha256": "bdee1bc250593308a0971f8534268d21de750159e3d5e1b7d7975dc50d748e79",
+      "bytes": 163767
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/run.json": {
+      "sha256": "fc3e15cd822ed7fe5915f08a88b303bc877ba265d30259208e1ae9c36cf7c644",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253
+    },
+    "cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/counts.h5ad": {
+      "sha256": "02c971807a453ae77a4bf0f6937986815610e7cff44e435d4ef93d86d8084725",
+      "bytes": 5199526
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/deconvoluted.tsv": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/deconvoluted_percents.tsv": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/means_result.tsv": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/metadata.tsv": {
+      "sha256": "8e4f9538fa9c39a7bba497755366668727f5e835d91f91411a385c6a8a90eff9",
+      "bytes": 140773
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/run.json": {
+      "sha256": "48e9c0958ffaf66a907c5c517e43bec52bee3c26896ad6cc184196699b0fe01b",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918
+    },
+    "cellphonedb/GSE96583_patient_1015_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/counts.h5ad": {
+      "sha256": "f8da9a59a8c31272ae1d6a6c6773cd73c5340e0b0f60806f9803e7ae544f13ad",
+      "bytes": 3735482
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted.tsv": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/means_result.tsv": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/metadata.tsv": {
+      "sha256": "306eec83b15c2402b6040ce205c30aaadf6a5e680c9723f2f5c0e620fd589ed3",
+      "bytes": 103071
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/run.json": {
+      "sha256": "a1979b365be60d163ac49bbd8a18ab634f5ebbd912c5a3daa5e7a97f42e71bea",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324
+    },
+    "cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/counts.h5ad": {
+      "sha256": "cb6757f08d4a5129771988337c77d7374f7ca9c9837fa488b9a7935674173b78",
+      "bytes": 3635680
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/deconvoluted.tsv": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/deconvoluted_percents.tsv": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/means_result.tsv": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/metadata.tsv": {
+      "sha256": "a7d935dad598f2471952cbf580c44acd3a18672ee653ca56c0c1215b47515ed2",
+      "bytes": 97728
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/run.json": {
+      "sha256": "a0cd9eab3680aa0aabee3fa12a285007193b3b1e095dac5953cf15212a2ad3a6",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789
+    },
+    "cellphonedb/GSE96583_patient_1016_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/counts.h5ad": {
+      "sha256": "21906e975b44f0e422c3d72d872a0cdd93f3d12f9e1b5f60f51f2fe33f27242f",
+      "bytes": 2540003
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/deconvoluted.tsv": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/means_result.tsv": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/metadata.tsv": {
+      "sha256": "5f726b57f43a13e2c5d4e7cc9cd7d048b4df97a3f21a205d0833805d4e10ee6a",
+      "bytes": 50523
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/run.json": {
+      "sha256": "42b4a8f398079d7b8837bc05ad43ae36e714fea2034ed139207bd02435d6676b",
+      "bytes": 539
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224
+    },
+    "cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060
+    },
+    "cellphonedb/GSE96583_patient_101_stim/counts.h5ad": {
+      "sha256": "e93214547618d016f28383b2b786fcf216755354f02a7921937273ef80dfc0f6",
+      "bytes": 3174288
+    },
+    "cellphonedb/GSE96583_patient_101_stim/deconvoluted.tsv": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009
+    },
+    "cellphonedb/GSE96583_patient_101_stim/deconvoluted_percents.tsv": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911
+    },
+    "cellphonedb/GSE96583_patient_101_stim/means_result.tsv": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389
+    },
+    "cellphonedb/GSE96583_patient_101_stim/metadata.tsv": {
+      "sha256": "fe660b087607d83dd7e9642b828bcc6e0ab33e568b145eb70f94d45c2e519359",
+      "bytes": 68731
+    },
+    "cellphonedb/GSE96583_patient_101_stim/run.json": {
+      "sha256": "b25a29f9182027d0ee787d2a91205392dc0bbf84ebcd2e2fbf17657a6bb34bd2",
+      "bytes": 539
+    },
+    "cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009
+    },
+    "cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911
+    },
+    "cellphonedb/GSE96583_patient_101_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/counts.h5ad": {
+      "sha256": "6639dfca6c8a5ced4b14f2e59f7eb096330d665b4e45a0c517363550596e22cd",
+      "bytes": 1766061
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted.tsv": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/means_result.tsv": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/metadata.tsv": {
+      "sha256": "929944f7b774254e734a123b3f10a9672df741dc348892876e6c6f53d0629d9a",
+      "bytes": 27840
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/run.json": {
+      "sha256": "a99e49e5940593ad03916233d222df230da92058f5e7c85a8f6531674be6dfa7",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903
+    },
+    "cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/counts.h5ad": {
+      "sha256": "63a4e5e1ebd79d6946e867e4181d9f5e0e28150fae9c86ec4b5c2defde0f0e0c",
+      "bytes": 2113932
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/deconvoluted.tsv": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/deconvoluted_percents.tsv": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/means_result.tsv": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/metadata.tsv": {
+      "sha256": "348f88624bcf2963a1e1fdcd32d0e8f602d3f57eba0d083e3acd230ca86c1415",
+      "bytes": 38656
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/run.json": {
+      "sha256": "028f6d5f64d5cd897756a0033866a3ae8396dbb47ac0c1749efab90f26deaa9b",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677
+    },
+    "cellphonedb/GSE96583_patient_1039_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/counts.h5ad": {
+      "sha256": "116267e8d7da9d486cdfffdb980a83a7a92a6ec401350fb49af5ac55f9bbe58c",
+      "bytes": 1919819
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/deconvoluted.tsv": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/means_result.tsv": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/metadata.tsv": {
+      "sha256": "30ba029828adf995b45ae1cd03a96993ffb6ff3d17def3c66ffc6da37092c6d1",
+      "bytes": 30754
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/run.json": {
+      "sha256": "efdb23bceb56ab200d9844cda04ea59b953b84f409cd1a2cece322d0cb22c91d",
+      "bytes": 539
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476
+    },
+    "cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465
+    },
+    "cellphonedb/GSE96583_patient_107_stim/counts.h5ad": {
+      "sha256": "e568652471a829a0825dc05d5c65cada79b3c46a8d4328d401eaca0f99a10280",
+      "bytes": 1952298
+    },
+    "cellphonedb/GSE96583_patient_107_stim/deconvoluted.tsv": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546
+    },
+    "cellphonedb/GSE96583_patient_107_stim/deconvoluted_percents.tsv": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698
+    },
+    "cellphonedb/GSE96583_patient_107_stim/means_result.tsv": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328
+    },
+    "cellphonedb/GSE96583_patient_107_stim/metadata.tsv": {
+      "sha256": "03f85e457c4a0a8ee93e8d83e61a1dea2a957f5275cc0e4bda47a67eea80b593",
+      "bytes": 31008
+    },
+    "cellphonedb/GSE96583_patient_107_stim/run.json": {
+      "sha256": "b5cc56fa2aa47066fbdf24d543628b3ca11dfbad16b974ad3ffb13798d918eca",
+      "bytes": 539
+    },
+    "cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546
+    },
+    "cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698
+    },
+    "cellphonedb/GSE96583_patient_107_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/counts.h5ad": {
+      "sha256": "b25dbe70215757568db457b56c2c58ea1ba30464c4a2a2df73a6fe9ed44894b9",
+      "bytes": 4199190
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted.tsv": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/means_result.tsv": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/metadata.tsv": {
+      "sha256": "aa7b5f0bb6eb2db44d18445d7dabaac575629bc19f39ff513c92a8482eeadd56",
+      "bytes": 112267
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/run.json": {
+      "sha256": "111c48e2dc577573f0c4d3449bedc9d68e42778b6ff1293cb6b5d894f76c0ba3",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478
+    },
+    "cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/counts.h5ad": {
+      "sha256": "3727829d2868948790e1d8a938654c2e9e279e82da8bf6428cd078a1e8c6784e",
+      "bytes": 3559181
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/deconvoluted.tsv": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/deconvoluted_percents.tsv": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/means_result.tsv": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/metadata.tsv": {
+      "sha256": "d94063153ba2731e9a6af527783bbfe02243555ba99dc3875f5a88d174d7f457",
+      "bytes": 87145
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/run.json": {
+      "sha256": "1e20afb123d944f14b1df77c4215254011613a5ec1cc1732f8e6ed798c714423",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974
+    },
+    "cellphonedb/GSE96583_patient_1244_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/counts.h5ad": {
+      "sha256": "58713a72f63177dcccac2d068e985dd7edb80305650ab66bcb0a469f5c0a69a1",
+      "bytes": 4533275
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted.tsv": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/means_result.tsv": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/metadata.tsv": {
+      "sha256": "0ebecd2e1009c78b2a9bf38148bc2f7beb0e3ab38f49350c20135af9c962f12c",
+      "bytes": 124821
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/run.json": {
+      "sha256": "96f5b84ced39e87072af409a43bfc95aab8b597b34bbb6fded4aa75d51da4099",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352
+    },
+    "cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/counts.h5ad": {
+      "sha256": "1351537b38fcb590449be5227e2f2ed0466a51358887e128b1d097f452b5c26f",
+      "bytes": 4472942
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/deconvoluted.tsv": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/deconvoluted_percents.tsv": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/means_result.tsv": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/metadata.tsv": {
+      "sha256": "705e9c1a20238aa6f7257a4437a785621e8c9650b4ba89a8475bc864df6b97f2",
+      "bytes": 120209
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/run.json": {
+      "sha256": "2c2e56afd4a70e22ff21675de106f1878dbf47daf0451974db23e43a9b4b7a3e",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302
+    },
+    "cellphonedb/GSE96583_patient_1256_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/counts.h5ad": {
+      "sha256": "f3cfc4d0b2e3cb25c5dbfa8dbe1d623d9adf40c91315ff296c86d3cb5f18bc10",
+      "bytes": 4192421
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted.tsv": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/means_result.tsv": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/metadata.tsv": {
+      "sha256": "c659fe2682a380efd3062e9a9ffdaec9c5f462bef24d16cb8d97d8f0191b5085",
+      "bytes": 120527
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/run.json": {
+      "sha256": "fda40c2c947851ff8367e555994f40ce25e4ef7244fde83c45345fb9f3cebb3a",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051
+    },
+    "cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/counts.h5ad": {
+      "sha256": "e17b2f1e6f5e38e4cb2c096ec517d6788c8169d2c6446a379dbb48579e6bbe56",
+      "bytes": 5187022
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/deconvoluted.tsv": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/deconvoluted_percents.tsv": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/means_result.tsv": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/metadata.tsv": {
+      "sha256": "e51ce6ff0931282f9374ed3474f85b92d7a7262119854a51e1be3b5761c028f9",
+      "bytes": 151143
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/run.json": {
+      "sha256": "af7288a92706a4587b43c303e1c04f086521d4966c74447bd4f3ef6899700800",
+      "bytes": 540
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937
+    },
+    "cellphonedb/GSE96583_patient_1488_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874
+    },
+    "communication_provenance.json": {
+      "sha256": "14890d817a6d69289256956bc31b0c66a8d960735e893554f3c0c3c919feef72",
+      "bytes": 89743
+    },
+    "environment.json": {
+      "sha256": "6eb1647b34d7e9e1ce3e2acbba5ef46907d944cf17fec0b7d6a7704f2cb6d8b5",
+      "bytes": 11111
+    },
+    "figures/candidate_communication.json": {
+      "sha256": "93050181e77ae2037e53ef119cf99231fb1d7640e6f3a5ce21a1ddc7d27cfa42",
+      "bytes": 4419
+    },
+    "figures/candidate_communication.pdf": {
+      "sha256": "885c9dddea9db2ccd951ff99ffbd902426c0ff120264de3e22a39bec03404caf",
+      "bytes": 25857
+    },
+    "figures/candidate_communication.png": {
+      "sha256": "403768680a2156009feef18cbc5a8ac6a68e314a914a1db5f29cd97171d4f940",
+      "bytes": 321972
+    },
+    "figures/candidate_communication.svg": {
+      "sha256": "e7154eca328bdc0ff25c8626d5f4630e70eb42b0fda256c2ea774f66bf872842",
+      "bytes": 24661
+    },
+    "figures/candidate_communication_data.csv": {
+      "sha256": "1335c8ab1362a0d42994e9bb6d7e04dcf75b034269dd58f578713a7fd0bddaa0",
+      "bytes": 8368
+    },
+    "figures/composition.json": {
+      "sha256": "7237d92d88cdf0eb452136314546691b295ceab75be8f004e67076f914958c48",
+      "bytes": 2100
+    },
+    "figures/composition.pdf": {
+      "sha256": "d4481d231434e1544a7166ccbb0fced5fa1e6642fc87a76949b11d8f4cea2075",
+      "bytes": 20181
+    },
+    "figures/composition.png": {
+      "sha256": "1c58103fa06a0e85960d7cc75b98b95e80fa659bb6eea898a809fb0373c290dd",
+      "bytes": 189566
+    },
+    "figures/composition.svg": {
+      "sha256": "33adc97e13fccf8811adeeefd7d82a661fa3b8deaf666504cb24de9d36698315",
+      "bytes": 44067
+    },
+    "figures/composition_data.csv": {
+      "sha256": "ec4ed317412e2022014e61f3dae86f6375dd6f4be08d0884a4d2fcb7a5590b8a",
+      "bytes": 21058
+    },
+    "figures/native_shift_curves.json": {
+      "sha256": "88148b942def9cca22431fe7c1205c824e87a31ebe01a54ab84657b444398fdf",
+      "bytes": 7843
+    },
+    "figures/native_shift_curves.pdf": {
+      "sha256": "354c33c442f9814524067580add9ab3df5c51963dea2f6062db03a4c2cf4edb8",
+      "bytes": 295383
+    },
+    "figures/native_shift_curves.png": {
+      "sha256": "436ae244df9eef3ce3b3294eae8e403af03846ace99e341e4d8358cd6e6e6297",
+      "bytes": 806952
+    },
+    "figures/native_shift_curves.svg": {
+      "sha256": "7057a7626d219d3d5a92acde926e39b73e338d376d42f714c947c49da2902b5c",
+      "bytes": 573967
+    },
+    "figures/native_shift_curves_cells.csv": {
+      "sha256": "68f2a627d3269144074406ddcdfec8c66f55d06b00648e4a1c67800a65dd38a7",
+      "bytes": 2467592
+    },
+    "figures/native_shift_curves_coverage.csv": {
+      "sha256": "872c32f24dbbd5c14afb69478a31399dbc565b590d2bb1ccb524fd1fe69209c0",
+      "bytes": 1384
+    },
+    "figures/native_shift_curves_curves.csv": {
+      "sha256": "1f96ccde46fe32d2c6dcff90b61332f2c9be581334c1dd831691a0f1734ddd6e",
+      "bytes": 49650
+    },
+    "figures/native_shift_curves_features.csv": {
+      "sha256": "994622b075ee55da347e31386308961726322002ed7586d7c0831852f3524119",
+      "bytes": 243
+    },
+    "figures/native_shift_curves_panel_status.csv": {
+      "sha256": "f7bb47694b8daee0c380618c96a063cec9e29d392961da813ba58b91d962d84f",
+      "bytes": 142
+    },
+    "figures/native_shift_curves_sample_curves.csv": {
+      "sha256": "8f56abdac0bd30a1657e545ef17ead5c1b35181328c522a0063760821c90e87d",
+      "bytes": 355351
+    },
+    "figures/native_shift_curves_sample_expression.csv": {
+      "sha256": "2824c295f1bed697b9064c495414991c83121fe4242712e37b6ae7d4c036524e",
+      "bytes": 4779
+    },
+    "figures/regulatory_programs.json": {
+      "sha256": "9bdc366447a569c4b619420c98f3c15371a2e04c908366a8c1bc988ca501029a",
+      "bytes": 3610
+    },
+    "figures/regulatory_programs.pdf": {
+      "sha256": "cff33ba991a6ebea8f7cab17203951c289756fecab646e2eec1db132d8e0b557",
+      "bytes": 28461
+    },
+    "figures/regulatory_programs.png": {
+      "sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137",
+      "bytes": 733357
+    },
+    "figures/regulatory_programs.svg": {
+      "sha256": "80a511b466686a06bc171f90eadcb5d7316ed2fad8d9d06bc0404c1d8d256c6b",
+      "bytes": 48128
+    },
+    "figures/regulatory_programs_samples.csv": {
+      "sha256": "fb827f9a01948df281d279ace5e2270ef4bc49f529034524fe99bfc7ece7cf3e",
+      "bytes": 9983
+    },
+    "figures/regulatory_programs_summaries.csv": {
+      "sha256": "cba6b95ffa2e93c8699003738e1596fcc8035b29f4df6862846b00113f5b89f8",
+      "bytes": 2790
+    },
+    "figures/state_geometry.json": {
+      "sha256": "f713c431f2abeedcfa36e5866b3bb47a7f81246ed7fc58593b6c8a99574d3626",
+      "bytes": 3129
+    },
+    "figures/state_geometry.pdf": {
+      "sha256": "50f4183910f317aa89a26da2ac3f08493af52e8596f6d2a08d849d321fecfaa7",
+      "bytes": 25319
+    },
+    "figures/state_geometry.png": {
+      "sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33",
+      "bytes": 388378
+    },
+    "figures/state_geometry.svg": {
+      "sha256": "ec8f4e931e38125080f8fb09cd1e73fe9d335444f73019b9454ab1175fb66b02",
+      "bytes": 28618
+    },
+    "figures/state_geometry_centers.csv": {
+      "sha256": "46f11b12265c479f65f074204a858227d5537a888bccd59a1ae1b51405ba9cda",
+      "bytes": 2889
+    },
+    "figures/state_geometry_effects_30pc.csv": {
+      "sha256": "792e3508c939b3d144ba7bd78089cdd7c4b7c7dd40e4316a79657188bbb696f3",
+      "bytes": 1444
+    },
+    "input_audit.json": {
+      "sha256": "8be5b81bf147303fafaee6f545df47f987e3e20c6c9a4e70c5fcabdc81979b14",
+      "bytes": 2025
+    },
+    "integration_validation.json": {
+      "sha256": "d1328096d33a9a9341d74765870c4e7924a091efbc06b30d06021521ef58b811",
+      "bytes": 756
+    },
+    "kernels/regcomm/kernel.json": {
+      "sha256": "025307c42fa48dc1f97c1c02f154ac008246c159a221e911bffbe678f0694188",
+      "bytes": 283
+    },
+    "mplconfig/fontlist-v3.11.0.json": {
+      "sha256": "834e41416c85d761dd560e9ec168f2999bc1546e919f9fe26ee90fb8f2661634",
+      "bytes": 184075
+    },
+    "native_reuse_receipt.json": {
+      "sha256": "d5dde7cda4a2a26a7bf6d08f4e388729fc0b9fc6121cd7142c85982bac69c72e",
+      "bytes": 29590
+    },
+    "normalized.h5ad": {
+      "sha256": "b0fd808ccb800328a837979b337ce8268618b00272b805f047ee74b436094ba0",
+      "bytes": 42419960
+    },
+    "representation_mapping.npz": {
+      "sha256": "10615bcf4c9c72c1bfb5d51d5f052694fc64a522fc8b2918d693df292ff909c0",
+      "bytes": 1088846
+    },
+    "representations.h5ad": {
+      "sha256": "f6ae88f2a8ffeb8176e5029703ac1516415dd06c784fff32cdcf4fd8014a70d9",
+      "bytes": 64000790
+    },
+    "tables/cellsign_all_priors.csv.gz": {
+      "sha256": "8180bd500c7fbcdf51baf827daa05cb7766add22e38b67d423a3be00bde2cad2",
+      "bytes": 3301
+    },
+    "tables/cellsign_bridge_audit.csv.gz": {
+      "sha256": "a92be336b233a961bda4eabee770434af95d3b684b86609b8fac131bd84b745f",
+      "bytes": 206655
+    },
+    "tables/cellsign_prior.csv.gz": {
+      "sha256": "c2e16aec22675b4ae102a26910f3613caf0baf3494c311f9fffdb457cc768209",
+      "bytes": 567
+    },
+    "tables/communication_samples.csv.gz": {
+      "sha256": "98c1928da55f7edacabe7f9d1b6a025bdfe56f305a56e18f40b09b862b90f03a",
+      "bytes": 9440600
+    },
+    "tables/communication_summary.csv.gz": {
+      "sha256": "d18e2bd8281ad362c149fcaca2dfaed36fbceb602ec8e56e5621fd2c73a45bf2",
+      "bytes": 951645
+    },
+    "tables/component_expression.csv.gz": {
+      "sha256": "20e9671750032e275c5061b86261086ee19d17b6cfcc9e1d727ff6a822707ab3",
+      "bytes": 569819
+    },
+    "tables/component_support.csv.gz": {
+      "sha256": "99df8babbd67f6938153d508528c39e68c3846c3ff2a183924d2a3ab61bccd54",
+      "bytes": 1321626
+    },
+    "tables/composition.csv.gz": {
+      "sha256": "184de9d956f27a5d75fb9c74438c7bb432297e69fbcdd7c64826cf75a23210cb",
+      "bytes": 888
+    },
+    "tables/displayed_communication.csv.gz": {
+      "sha256": "5aba7f4b754ef6c8d79f7781d41304b3bd9b2a98db4f990c3f2b6bc995b2d2d4",
+      "bytes": 1485
+    },
+    "tables/exogenous_ifnb1_check.csv.gz": {
+      "sha256": "ea3f87165d1422ee1137d7bf8940350db4267f8b849a311d0d0401b641a07f6b",
+      "bytes": 1600
+    },
+    "tables/explanation_cells.csv.gz": {
+      "sha256": "1d5d98b510b02ea5070ae53cb3ef921abf06e1481b0d41a2032691bebf9817b1",
+      "bytes": 356116
+    },
+    "tables/explanation_composition.csv.gz": {
+      "sha256": "caf5f7fc8ea0ce3da77d9511ff81cc67cd04b73b8dd97c04fdecd7d8fb1a7b42",
+      "bytes": 101
+    },
+    "tables/explanation_genes.csv.gz": {
+      "sha256": "5804091565e359f02357b49e08fa626cad11fa72bfe6095032c9dba4d65b96a0",
+      "bytes": 1213600
+    },
+    "tables/explanation_local_genes.csv.gz": {
+      "sha256": "1d7e9af7e8fb0dbd14e000e20791644cffda8693e457881092b3a479c349353e",
+      "bytes": 167
+    },
+    "tables/explanation_local_summary.csv.gz": {
+      "sha256": "8f670b45095674ccd6cc24110a010ba5a98598f00708f0096e20cb7c4e7bfdd6",
+      "bytes": 176
+    },
+    "tables/explanation_module_membership.csv.gz": {
+      "sha256": "d08f5764c2b7f3c6b2a4897169ad9a0a932afc7715ce2795f4295d8543b81bfd",
+      "bytes": 80
+    },
+    "tables/explanation_programs.csv.gz": {
+      "sha256": "0af5cbf2bd59a617faa0c44a0eb99a0fcc54d477f07865455e819074403a7b76",
+      "bytes": 116
+    },
+    "tables/explanation_regulators.csv.gz": {
+      "sha256": "54e2b6ea1717433fed8ace5daaa9765690854aa6ed93293f2a7d8c9239ff179f",
+      "bytes": 372
+    },
+    "tables/explanation_regulon_membership.csv.gz": {
+      "sha256": "3149ba747003180d45d7d2fa5632bc42209363810241f3e239f7363cfe8ce0da",
+      "bytes": 1749
+    },
+    "tables/explanation_samples.csv.gz": {
+      "sha256": "059483a9f81821df55d182041dc245cfa8d759355026f9fcd7a461bd78dd8b10",
+      "bytes": 674
+    },
+    "tables/explanation_summary.csv.gz": {
+      "sha256": "f1e3857aa697d33b8e1453ccc68fa98a70a641f6a9ec634dd4219966310d5024",
+      "bytes": 310
+    },
+    "tables/feature_order.csv.gz": {
+      "sha256": "87fb90242be9cd6a07fc9dd1fa7ab8564d0b51437d8c7d7f81aaf0612e264cac",
+      "bytes": 228987
+    },
+    "tables/geometry.csv.gz": {
+      "sha256": "0e2d8d11bce99d3d87e8c804f8851045d6ff794f82fd1d9c6a181e52bf381a15",
+      "bytes": 576
+    },
+    "tables/ifnb1_component_support.csv.gz": {
+      "sha256": "ce8f495fb58bc31b1dd2bd84669df849477f5b0d5109acfc4ae9fe9ab3dc7b44",
+      "bytes": 7597
+    },
+    "tables/imported_GSE96583_patient_1015_ctrl.csv.gz": {
+      "sha256": "584c4670162342f67f3fc3782f9a789208a109b2d86512e0c75d74a7a4b752ce",
+      "bytes": 1039515
+    },
+    "tables/imported_GSE96583_patient_1015_stim.csv.gz": {
+      "sha256": "6bbc2c4e02f60d6087d40d1e1e3d0d402eb31dffa9bf518283fe1af040aa6ff9",
+      "bytes": 1037461
+    },
+    "tables/imported_GSE96583_patient_1016_ctrl.csv.gz": {
+      "sha256": "5ad26cb0eddd05aa76af0b1a482a413aad5f65ef4f3db331e623cfbf1b5d1778",
+      "bytes": 1011701
+    },
+    "tables/imported_GSE96583_patient_1016_stim.csv.gz": {
+      "sha256": "8311719063e36db761c93570f08ade6edf536edf24639ab7b04498d5c72b4b79",
+      "bytes": 994038
+    },
+    "tables/imported_GSE96583_patient_101_ctrl.csv.gz": {
+      "sha256": "1f9c427f392a5d279651f7eb18e7e0aab0ba9174baef617ce9978431f461bf20",
+      "bytes": 992323
+    },
+    "tables/imported_GSE96583_patient_101_stim.csv.gz": {
+      "sha256": "6901d0bddfedab0361268263fba7ea10300da1b58953f315728a42a1a44b7544",
+      "bytes": 993230
+    },
+    "tables/imported_GSE96583_patient_1039_ctrl.csv.gz": {
+      "sha256": "1c486a523f50eebb8207bf4d96a90f2e1eddc983f501067d66d6058ca875ca38",
+      "bytes": 979170
+    },
+    "tables/imported_GSE96583_patient_1039_stim.csv.gz": {
+      "sha256": "ec50104ffc6983a76e75c1f76509a974fdee21d4f7f00718aae9b24302c2e5f2",
+      "bytes": 983803
+    },
+    "tables/imported_GSE96583_patient_107_ctrl.csv.gz": {
+      "sha256": "eca9460942da4bf4ff57f7b68f131588ec181ceb358a68943ca4072ad8573959",
+      "bytes": 973388
+    },
+    "tables/imported_GSE96583_patient_107_stim.csv.gz": {
+      "sha256": "b1800623d06237e402ffd0726128ee5f6c1e47c74b893ca791eeabf533a03c93",
+      "bytes": 964027
+    },
+    "tables/imported_GSE96583_patient_1244_ctrl.csv.gz": {
+      "sha256": "2b1d6e9dcc4f4f9ebc250fdf06cb4ae853985663895a71bc1a757a87fd4c4f9d",
+      "bytes": 1023988
+    },
+    "tables/imported_GSE96583_patient_1244_stim.csv.gz": {
+      "sha256": "cbe411d0cea3a7384d84561466df9aa97584a19560bcf04991e36ccd1da63a76",
+      "bytes": 1012962
+    },
+    "tables/imported_GSE96583_patient_1256_ctrl.csv.gz": {
+      "sha256": "65c13705416073f0d0b4cd09ad062619cde4d7e08b54cc0bd692c98a3dab8ea7",
+      "bytes": 1031119
+    },
+    "tables/imported_GSE96583_patient_1256_stim.csv.gz": {
+      "sha256": "d30755116daa448079e0fff1897487ebe8994b0eb844aa819862eb26d09d9c09",
+      "bytes": 1024902
+    },
+    "tables/imported_GSE96583_patient_1488_ctrl.csv.gz": {
+      "sha256": "e5a60bc273e47f471ea62c9ec5e44b73f2e222c32cab5994b54445a20dcab6c1",
+      "bytes": 1026502
+    },
+    "tables/imported_GSE96583_patient_1488_stim.csv.gz": {
+      "sha256": "6924aee9254ae9a07f2ee99a729751bfd51d7e891d4ef05afd0ef76eb5cb18b0",
+      "bytes": 1024847
+    },
+    "tables/integrated_evidence.csv.gz": {
+      "sha256": "004fabd7bd311ead3f95fd179f646586f4656cb66174af9fa38fecabfea88946",
+      "bytes": 1822299
+    },
+    "tables/interaction_catalog.csv.gz": {
+      "sha256": "43938524e4c3c1a554d45335dc77a05112f95c143c6e28457d600288a8532a09",
+      "bytes": 33359
+    },
+    "tables/local_geometry_ordered_rank_summary.csv.gz": {
+      "sha256": "65e2ced375e50214b1c01790dc2942e178a79e97e3e1c493d6ec8cc64fb66154",
+      "bytes": 259
+    },
+    "tables/local_geometry_pair_summary.csv.gz": {
+      "sha256": "4e60a95d13e267d37402a691b7d73faf3d0efe0a31d4eacef4e02a34c02277d6",
+      "bytes": 5970
+    },
+    "tables/local_geometry_representation_summary.csv.gz": {
+      "sha256": "ff92a7fdc0fe4e7895d894c340233096edcb637cdff94562518074397ac850da",
+      "bytes": 467
+    },
+    "tables/local_geometry_state_graph_summary.csv.gz": {
+      "sha256": "4c2c5670e11deed3fccd6cf413c7a0ac882848591c32d17f722231137f576fce",
+      "bytes": 324
+    },
+    "tables/local_geometry_state_pair_summary.csv.gz": {
+      "sha256": "ebdbbf57b5c7ee93c3dea8e9e92ddd0767c0ee4643ad32db8704708f7dccf364",
+      "bytes": 4090
+    },
+    "tables/populations.csv.gz": {
+      "sha256": "273bd389f364d8858faaa41f029987cdc7b87ea294e0b6f58846ff41b4077554",
+      "bytes": 2353
+    },
+    "tables/program_samples.csv.gz": {
+      "sha256": "8b228324d99d05459cb89e9428efee0ea91869b9c8b76c27945bcfea61a0e9e4",
+      "bytes": 1414
+    },
+    "tables/program_summary.csv.gz": {
+      "sha256": "5c7e37a49f73d6c8a1cb817d6da8015e2a58463555ea9f9d8b8327f7db8accc0",
+      "bytes": 853
+    },
+    "tables/regulatory_prior.csv.gz": {
+      "sha256": "83390ca10f0cbc70e449362c250341601ee5f584c6cfd53085be06ebca3dcb23",
+      "bytes": 2101
+    },
+    "tables/representation_class_agreement.csv.gz": {
+      "sha256": "0df3976384921f607d87417dc18fa3872c7bdb9b2f415e89d056ece398ab7a33",
+      "bytes": 198
+    },
+    "tables/representation_consensus_state.csv.gz": {
+      "sha256": "ec17670b76669331045efc97ef7fbe3040a2bb3e3d3a75b7c076f91dc008e6d2",
+      "bytes": 539
+    },
+    "tables/representation_per_rep_state.csv.gz": {
+      "sha256": "c91cf6ca9d1debd5e6fff7c3e24a0288ad09b64fbc6e016166296d864386ac6e",
+      "bytes": 784
+    },
+    "tables/representation_rank_correlation.csv.gz": {
+      "sha256": "1b6d7402398cf0a2786e4985d19ae59946ebc9286a7cac5d6df22c2a6028b94e",
+      "bytes": 129
+    },
+    "tables/required_components.csv.gz": {
+      "sha256": "38d29192cabf1f73d5a4217d0483a84c322a2f82d6ef2ec2171496ee7d194a23",
+      "bytes": 10373
+    },
+    "tables/sample_centers.csv.gz": {
+      "sha256": "4c3bc31ee7cac6077eae29e0d7b2387cd348ae365322a31ad56e465acb1bfe8a",
+      "bytes": 13406
+    },
+    "tables/state_report.csv.gz": {
+      "sha256": "27aaf1067758222594da87721d9e04edae0736c84e32612eb022e0369fcc8710",
+      "bytes": 1038
+    }
+  },
+  "limits": [
+    "Sequencing pool is confounded with condition.",
+    "RNA-derived geometry and prior interpretation are dependent evidence.",
+    "CellPhoneDB compatibility and CellSign priors do not establish signaling.",
+    "No private data or frozen manuscript outputs were read or modified."
+  ]
+}

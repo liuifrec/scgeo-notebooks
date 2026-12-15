@@ -1,0 +1,22 @@
+{
+  "sample_strata": 16,
+  "donors": 8,
+  "condition_pools": 2,
+  "catalog_interactions": 1475,
+  "unresolved_catalog_directions": 0,
+  "candidate_contrasts": 23600,
+  "coverage_eligible_contrasts": 50,
+  "insufficient_pair_contrasts": 23550,
+  "integrated_evidence_rows": 47200,
+  "eligible_cellsign_prior_rows": 0,
+  "cellsign_bridge_status_counts": {
+    "missing_receptor_prior": 39520,
+    "no_selected_TF_match": 6864,
+    "inadequate_component_or_population_pair_coverage": 816
+  },
+  "ifnb1_contrasts": 16,
+  "ifnb1_eligible_contrasts": 0,
+  "inference": "exploratory donor-paired expression compatibility; sequencing-pool confounding; no causal inference",
+  "public_only": true,
+  "join_checks": "passed; no unmatched geometry or program keys"
+}

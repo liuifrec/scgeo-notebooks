@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "figures": [
+    {
+      "application": "human",
+      "figure": "candidate_communication.png",
+      "sha256": "403768680a2156009feef18cbc5a8ac6a68e314a914a1db5f29cd97171d4f940",
+      "prior_sha256": "403768680a2156009feef18cbc5a8ac6a68e314a914a1db5f29cd97171d4f940",
+      "unchanged_pixels": true,
+      "visually_inspected": true
+    },
+    {
+      "application": "human",
+      "figure": "composition.png",
+      "sha256": "1c58103fa06a0e85960d7cc75b98b95e80fa659bb6eea898a809fb0373c290dd",
+      "prior_sha256": "1c58103fa06a0e85960d7cc75b98b95e80fa659bb6eea898a809fb0373c290dd",
+      "unchanged_pixels": true,
+      "visually_inspected": true
+    },
+    {
+      "application": "human",
+      "figure": "native_shift_curves.png",
+      "sha256": "436ae244df9eef3ce3b3294eae8e403af03846ace99e341e4d8358cd6e6e6297",
+      "prior_sha256": "697c8a4e9853d82832534cb3ee1a48ed544233706a3dddef1adf7970b4ef7b51",
+      "unchanged_pixels": false,
+      "visually_inspected": true
+    },
+    {
+      "application": "human",
+      "figure": "regulatory_programs.png",
+      "sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137",
+      "prior_sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137",
+      "unchanged_pixels": true,
+      "visually_inspected": true
+    },
+    {
+      "application": "human",
+      "figure": "state_geometry.png",
+      "sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33",
+      "prior_sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33",
+      "unchanged_pixels": true,
+      "visually_inspected": true
+    },
+    {
+      "application": "mouse",
+      "figure": "communication_candidates.png",
+      "sha256": "70c797ecab8aa68997a86f1fe5f44a409f0371f5cd2f02b6b81cdbc84621c2c2",
+      "prior_sha256": "7be0444bd8c6958e633d3d3aa1281802cffb5db00a06369a786f30d56835f0f7",
+      "unchanged_pixels": false,
+      "visually_inspected": true
+    },
+    {
+      "application": "mouse",
+      "figure": "receiver_programs.png",
+      "sha256": "b1faa3b7cb7275704db1fac1749e760eb6d563ba604d2906b7b82f55ddcf1f17",
+      "prior_sha256": "b1faa3b7cb7275704db1fac1749e760eb6d563ba604d2906b7b82f55ddcf1f17",
+      "unchanged_pixels": true,
+      "visually_inspected": true
+    },
+    {
+      "application": "mouse",
+      "figure": "state_geometry.png",
+      "sha256": "a579f3d6d400cfb56c9f60200ed02b5e4ff9535c3e657d5e5395d296bea1059c",
+      "prior_sha256": "a579f3d6d400cfb56c9f60200ed02b5e4ff9535c3e657d5e5395d296bea1059c",
+      "unchanged_pixels": true,
+      "visually_inspected": true
+    }
+  ],
+  "observations": [
+    "All five human and three mouse PNG figures inspected.",
+    "Mouse candidate labels preserve ligand/receptor direction and complex names; stable IDs remain in tables.",
+    "Human response curves use blue control and red stimulation consistently; bands remain between-sample range on a geometric coordinate, not time.",
+    "The two human receiver populations remain separate panels; mouse points represent independent mice without pairing.",
+    "No new scientific graphics or library plotting changes."
+  ]
+}

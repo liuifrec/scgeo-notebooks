@@ -1,0 +1,67 @@
+{
+  "status": "passed_local_closeout",
+  "starting_core": "419757b7504d9cffaeb9530e2a8cbdd90dda9e32",
+  "starting_applications": "d8752fa5aea1ae96c7b1d213e4ddd024163557fc",
+  "tested_core": "f2e33b6f399cb724b92c037a794bec272b80e0b6",
+  "execution_sources": {
+    "mouse": "1860658e9ca91f044b8128d18b7f7158e9fc4a52",
+    "human": "67d561aaedaff84cc3f6f6d2f1e764f5b836f29e"
+  },
+  "findings": {
+    "F1": "resolved and regression/replay verified",
+    "F2": "resolved and regression/replay verified",
+    "F3": "resolved and regression/replay verified",
+    "F4": "resolved and regression/replay verified",
+    "F5": "resolved and regression/replay verified",
+    "F6": "resolved and regression/replay verified"
+  },
+  "additional_resolution": [
+    "legacy metadata aliases/interpretation fields",
+    "reserved generated A/B coverage columns",
+    "mouse readable molecular labels",
+    "human condition palette",
+    "pending execution receipt lifecycle"
+  ],
+  "validation": {
+    "core_py311": {
+      "passed": 925,
+      "skipped": 1
+    },
+    "core_py312": {
+      "passed": 925,
+      "skipped": 1
+    },
+    "installed_wheel_contracts_each_python": 135,
+    "application_regressions_each_python": 50,
+    "public_exports": 107,
+    "generated_api_pages": 8,
+    "historical_retention_files": 591,
+    "new_retained_files": 892,
+    "new_executed_code_cells_each_application": 6
+  },
+  "human": {
+    "contrasts": 23600,
+    "eligible": 50,
+    "integrated_rows": 47200,
+    "eligible_cellsign_bridges": 0,
+    "exact_scientific_tables": 58,
+    "exact_plotted_tables": 13,
+    "paired_intervals_verified": 64,
+    "categorical_join_rows": 256
+  },
+  "mouse": {
+    "supported_sample_rows_before": 1407,
+    "supported_sample_rows_after": 1406,
+    "eligible_contrasts": 117,
+    "complete_contrasts": 82,
+    "displayed_candidates": 8,
+    "all_raw_scores_preserved": true,
+    "historical_preprocessing_cause": "unresolved"
+  },
+  "core_readiness": "locally accepted for publication/review; historical matrix recovery is not a core gate",
+  "application_readiness": "locally accepted with explicit independent-reproduction sensitivity; no exact historical preprocessing claim",
+  "merge_readiness": "pending CI on exact revisions eventually published",
+  "push_merge_release_performed": false,
+  "remote_ci_passed": false,
+  "final_review_heads": "see external delivery_manifest.json; not substituted for execution sources"
+}

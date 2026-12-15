@@ -1,5 +1,10 @@
 # Regulatory/communication reconciliation review
 
+Historical review of the d8752fa/419757b candidate. The subsequent
+[bounded closeout](RECONCILIATION_CLOSEOUT.md) records corrections, new receipts
+and separate core/application readiness; the historical findings below remain
+unchanged.
+
 The two applications now use one ScGeo parser, `get.cellphonedb_results`, with a
 thin `get.cellphonedb` compatibility adapter and the retained sample-level
 `get.communication_evidence` join. No statistical or plotting implementation in

@@ -1,0 +1,6 @@
+../delivery/scgeo-closeout.bundle is okay
+The bundle contains these 3 refs:
+f2e33b6f399cb724b92c037a794bec272b80e0b6 refs/heads/closeout/regulatory-communication-20261215
+419757b7504d9cffaeb9530e2a8cbdd90dda9e32 refs/heads/reconcile/regulatory-communication-20261215
+6a1a84a2802c64118b9761619874d0227555096e refs/heads/feat/regulatory-communication-20261215
+The bundle records a complete history.

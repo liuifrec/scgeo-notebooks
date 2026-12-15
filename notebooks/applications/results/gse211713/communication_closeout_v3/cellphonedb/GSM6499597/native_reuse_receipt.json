@@ -1,0 +1,42 @@
+{
+  "archived_raw_score_values_equal": true,
+  "downstream_support_recomputed": true,
+  "identities": {
+    "condition": "control",
+    "donor_id": "GSM6499597",
+    "sample_id": "GSM6499597",
+    "source_id": "GSE211713"
+  },
+  "matrix_and_cell_feature_order_equal": true,
+  "native_score_replay_dtype": "float32",
+  "prepared_sha256": "1ae7e9ee6d07b8775806a53529a4c20999f74388945345d0691ac643cf824227",
+  "source_checksums_sha256": "ece7add329028be140100b90aecf1b767a65cbdd1da0e4b58e843acdbfa7bd85",
+  "source_run": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/mouse_run_final",
+  "status": "verified_native_reuse",
+  "upstream_reexecuted": false,
+  "verified_files": {
+    "analysis_summary.json": "727a663f409b09357783d6542ff87e511b79baaa3007b8e24b79204220a9b1bf",
+    "cellphonedb/GSM6499597/import_provenance.json": "41a3c591abfd6e18adfa5597f7b89d95659dc6ec163f93ad5123ce071bdd4262",
+    "cellphonedb/GSM6499597/imported_interactions.csv.gz": "fe27d8bd6240acae1b51f8ffcb7771f8b8d8e7bb063640bdae055e02d0709773",
+    "cellphonedb/GSM6499597/input_cell_identity_map.tsv.gz": "6fb12cfd8a76f097c54fb06ddfeaef1b8d5b1c5beb51154dc6e0041bacca4b8f",
+    "cellphonedb/GSM6499597/native_input.h5ad": "440057c0aed0e532aeaad09b7a7a093bcd6b81bfa06634350eb09fbeeea038a9",
+    "cellphonedb/GSM6499597/native_means.tsv": "f48b81e9f393a65899788f05b2f2f8b17eec86329bf79d9b23bed98287a980ca",
+    "cellphonedb/GSM6499597/native_metadata.tsv": "e586d5ffd529bb9ab023a8ac8b9899d26d45f885d6092929090afb2167cb28ea",
+    "cellphonedb/GSM6499597/raw/simple_analysis_deconvoluted_per_mouse.txt": "0257a9d40f9fdba78500e0d7cd2dcbeafba72e3ae9721894f5e17dc537441e9c",
+    "cellphonedb/GSM6499597/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": "20080b375ae3fa668cc43143134d9f1f844b634020156d6679cb464c834a11db",
+    "cellphonedb/GSM6499597/raw/simple_analysis_means_result_per_mouse.txt": "f48b81e9f393a65899788f05b2f2f8b17eec86329bf79d9b23bed98287a980ca"
+  },
+  "verified_native_parameters": {
+    "counts_data": "ensembl",
+    "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+    "database_version": "5.0.0",
+    "expression_threshold": 0.1,
+    "method": "analysis",
+    "method_version": "5.0.1",
+    "normalization": "log1p(10000 * raw counts / full deposited gene-library total)",
+    "orthology_sha256": "91ad5722b2a566578d9b520cde9025779cf3cb7e1209eb6571a7ff07de367823",
+    "permutations_performed": false,
+    "result_precision": 6,
+    "score_interactions": false
+  }
+}

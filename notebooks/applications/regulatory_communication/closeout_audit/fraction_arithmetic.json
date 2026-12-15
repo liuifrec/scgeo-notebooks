@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "method": "strict integer counts plus exact decimal threshold; displayed fraction=count/denominator",
+  "fraction_changes": {
+    "ligand": {
+      "rows_with_last_bit_fraction_changes": 12327,
+      "max_abs_fraction_change": 8.171241461241152e-14
+    },
+    "receptor": {
+      "rows_with_last_bit_fraction_changes": 17040,
+      "max_abs_fraction_change": 4.218847493575595e-15
+    }
+  },
+  "eligibility_changes": 1
+}

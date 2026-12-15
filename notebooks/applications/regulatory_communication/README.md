@@ -1,5 +1,10 @@
 # Shared regulatory/communication applications
 
+The [bounded closeout](../../../RECONCILIATION_CLOSEOUT.md) is the current local
+review candidate. It fixes the independently reproduced contracts and strict
+mouse detection boundary, with new executions, preserved historical snapshots
+and a quantified mouse sensitivity comparison. Remote CI is still pending.
+
 See the [local reconciliation guide](../../../RECONCILIATION.md) for both applications, shared contracts, exact local-wheel installation and limitations.
 
 - [GSE96583 paired biological donors](gse96583/application.ipynb)
