@@ -1,0 +1,829 @@
+{
+  "analysis_type": "posthoc_specificity_sensitivity",
+  "status": "completed",
+  "source_id": "GSE211713",
+  "contrast_id": "control_vs_late_17Gy",
+  "receiver": "fibroblast/stromal",
+  "primary_selection_changed": false,
+  "representation_refitted": false,
+  "normalization_recomputed": false,
+  "ambient_confounding_resolved": false,
+  "selection": "original receiver state and original annotation_confidence == high",
+  "marker_config": "configs/gse211713_annotation_markers_v1.json",
+  "marker_config_sha256": "6e03f618083ce87df476322ea58797d8c09ae26f930ab9dcbd01c953c49f9f4d",
+  "observed_cross_lineage_genes": [
+    "Scgb1a1",
+    "Sftpc",
+    "Igkc",
+    "Lyz2",
+    "Cd74"
+  ],
+  "diagnostic_gene_selection": "posthoc: conspicuous non-stromal-associated transcripts in primary receiver contribution table",
+  "annotation_confidence_definition": {
+    "cluster_major_margin_minimum": 0.8,
+    "fraction_original_stromal_markers_detected_minimum": 0.2,
+    "negative_lineage_exclusion_applied": false,
+    "definition_scope": "original cluster-level margin plus cell-level marker detection; not a cell-purity probability"
+  },
+  "planned_sample_counts": {
+    "control": 5,
+    "late_17Gy": 4
+  },
+  "high_confidence_eligible_sample_counts": {
+    "control": 5,
+    "late_17Gy": 4
+  },
+  "original_receiver_cells": 3120,
+  "high_confidence_cells": 2712,
+  "low_confidence_cells": 408,
+  "cluster_confidence_counts": [
+    {
+      "annotation_cluster": "8",
+      "annotation_confidence": "high",
+      "n_cells": 2185
+    },
+    {
+      "annotation_cluster": "8",
+      "annotation_confidence": "low",
+      "n_cells": 319
+    },
+    {
+      "annotation_cluster": "21",
+      "annotation_confidence": "high",
+      "n_cells": 527
+    },
+    {
+      "annotation_cluster": "21",
+      "annotation_confidence": "low",
+      "n_cells": 89
+    }
+  ],
+  "high_confidence_geometry": {
+    "analysis_type": "posthoc_specificity_sensitivity",
+    "source_id": "GSE211713",
+    "contrast_id": "control_vs_late_17Gy",
+    "state": "fibroblast/stromal",
+    "primary_labels_changed": false,
+    "confidence_subset": "high",
+    "representation": "X_pca30",
+    "center": "mean",
+    "representation_refitted": false,
+    "group0": "control",
+    "group1": "late_17Gy",
+    "n_control": 5,
+    "n_late": 4,
+    "n_planned_control": 5,
+    "n_planned_late": 4,
+    "bootstrap_draws": 500,
+    "bootstrap_seed": 1729,
+    "bootstrap_unit": "independent_mouse",
+    "interval_scope": "mouse_bootstrap_conditional_on_original_fitted_representation_and_selected_cells",
+    "status": "descriptive",
+    "ambient_confounding_resolved": false,
+    "delta_norm": 5.312763400182035,
+    "normalized_delta_norm": 1.889384185447942,
+    "ci_low": 4.504148454135627,
+    "ci_high": 7.192403872668235,
+    "n_cells_control": 1758,
+    "n_cells_late": 954
+  },
+  "high_confidence_program_contrasts": [
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "source_id": "GSE211713",
+      "contrast_id": "control_vs_late_17Gy",
+      "state": "fibroblast/stromal",
+      "primary_labels_changed": false,
+      "confidence_subset": "high",
+      "program": "myofibroblast_markers",
+      "group0": "control",
+      "group1": "late_17Gy",
+      "n_control": 5,
+      "n_late": 4,
+      "difference": 0.018902428194922383,
+      "ci_low": -0.1496241972217375,
+      "ci_high": 0.1908680389366053,
+      "loo_same_sign_fraction": 0.7777777777777778,
+      "status": "descriptive",
+      "unit": "independent_mouse",
+      "interval_scope": "conditional_unpaired_mouse_bootstrap",
+      "bootstrap_draws": 2000,
+      "bootstrap_seed": 1729,
+      "control_mean": 0.7869610650779151,
+      "late_mean": 0.8058634932728375,
+      "evidence_status": "supplied_program_measured_RNA_shared_annotation"
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "source_id": "GSE211713",
+      "contrast_id": "control_vs_late_17Gy",
+      "state": "fibroblast/stromal",
+      "primary_labels_changed": false,
+      "confidence_subset": "high",
+      "program": "stromal_matrix_markers",
+      "group0": "control",
+      "group1": "late_17Gy",
+      "n_control": 5,
+      "n_late": 4,
+      "difference": 0.1440596388229496,
+      "ci_low": 0.0027080471344198276,
+      "ci_high": 0.2837776394039738,
+      "loo_same_sign_fraction": 1.0,
+      "status": "descriptive",
+      "unit": "independent_mouse",
+      "interval_scope": "conditional_unpaired_mouse_bootstrap",
+      "bootstrap_draws": 2000,
+      "bootstrap_seed": 1729,
+      "control_mean": 1.5237033769617736,
+      "late_mean": 1.6677630157847232,
+      "evidence_status": "supplied_program_measured_RNA_shared_annotation"
+    }
+  ],
+  "cross_lineage_equal_mouse_summaries": [
+    {
+      "confidence_subset": "all",
+      "condition": "control",
+      "gene_symbol": "Cd74",
+      "mean_log1p_cp10k": 0.40219699079584215,
+      "fraction_detected_raw": 0.26809787239198457,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "control",
+      "gene_symbol": "Igkc",
+      "mean_log1p_cp10k": 0.20707403540875963,
+      "fraction_detected_raw": 0.15867746989856618,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "control",
+      "gene_symbol": "Lyz2",
+      "mean_log1p_cp10k": 0.8097486422174386,
+      "fraction_detected_raw": 0.5481167133501785,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "control",
+      "gene_symbol": "Scgb1a1",
+      "mean_log1p_cp10k": 3.3541803677629622,
+      "fraction_detected_raw": 0.9949603325066357,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "control",
+      "gene_symbol": "Sftpc",
+      "mean_log1p_cp10k": 1.8489849239644252,
+      "fraction_detected_raw": 0.8830327167950871,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "late_17Gy",
+      "gene_symbol": "Cd74",
+      "mean_log1p_cp10k": 0.9783005034233168,
+      "fraction_detected_raw": 0.5598316222170844,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "late_17Gy",
+      "gene_symbol": "Igkc",
+      "mean_log1p_cp10k": 1.2322689471463681,
+      "fraction_detected_raw": 0.6532422921849801,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "late_17Gy",
+      "gene_symbol": "Lyz2",
+      "mean_log1p_cp10k": 1.538357329131202,
+      "fraction_detected_raw": 0.8021865618797552,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "late_17Gy",
+      "gene_symbol": "Scgb1a1",
+      "mean_log1p_cp10k": 2.1572285024764466,
+      "fraction_detected_raw": 0.9149282904210267,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "all",
+      "condition": "late_17Gy",
+      "gene_symbol": "Sftpc",
+      "mean_log1p_cp10k": 0.7709677455484883,
+      "fraction_detected_raw": 0.47659679663615045,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "control",
+      "gene_symbol": "Cd74",
+      "mean_log1p_cp10k": 0.40455154479229105,
+      "fraction_detected_raw": 0.27811204694178565,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "control",
+      "gene_symbol": "Igkc",
+      "mean_log1p_cp10k": 0.20803505486166354,
+      "fraction_detected_raw": 0.16917040439487824,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "control",
+      "gene_symbol": "Lyz2",
+      "mean_log1p_cp10k": 0.7630989404947116,
+      "fraction_detected_raw": 0.5592335666187234,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "control",
+      "gene_symbol": "Scgb1a1",
+      "mean_log1p_cp10k": 3.2342826313388024,
+      "fraction_detected_raw": 0.9953696794434398,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "control",
+      "gene_symbol": "Sftpc",
+      "mean_log1p_cp10k": 1.7702451606156253,
+      "fraction_detected_raw": 0.8912803748888978,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "late_17Gy",
+      "gene_symbol": "Cd74",
+      "mean_log1p_cp10k": 0.9754819748458101,
+      "fraction_detected_raw": 0.5919878772309979,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "late_17Gy",
+      "gene_symbol": "Igkc",
+      "mean_log1p_cp10k": 1.1765707596991306,
+      "fraction_detected_raw": 0.6708900741967182,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "late_17Gy",
+      "gene_symbol": "Lyz2",
+      "mean_log1p_cp10k": 1.4477460121523105,
+      "fraction_detected_raw": 0.8217531955734804,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "late_17Gy",
+      "gene_symbol": "Scgb1a1",
+      "mean_log1p_cp10k": 1.9999919644595447,
+      "fraction_detected_raw": 0.916601724915066,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "high",
+      "condition": "late_17Gy",
+      "gene_symbol": "Sftpc",
+      "mean_log1p_cp10k": 0.7064756350224418,
+      "fraction_detected_raw": 0.48962278798603814,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "control",
+      "gene_symbol": "Cd74",
+      "mean_log1p_cp10k": 0.36124568942071755,
+      "fraction_detected_raw": 0.17996771031767989,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "control",
+      "gene_symbol": "Igkc",
+      "mean_log1p_cp10k": 0.20508147738337446,
+      "fraction_detected_raw": 0.08622961639699314,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "control",
+      "gene_symbol": "Lyz2",
+      "mean_log1p_cp10k": 1.1676796569185157,
+      "fraction_detected_raw": 0.4572696708850087,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "control",
+      "gene_symbol": "Scgb1a1",
+      "mean_log1p_cp10k": 4.328910203441565,
+      "fraction_detected_raw": 0.9926549865229111,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "control",
+      "gene_symbol": "Sftpc",
+      "mean_log1p_cp10k": 2.475370919053849,
+      "fraction_detected_raw": 0.8165809560696962,
+      "n_mice": 5
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "late_17Gy",
+      "gene_symbol": "Cd74",
+      "mean_log1p_cp10k": 0.9410251702897753,
+      "fraction_detected_raw": 0.34579021926582904,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "late_17Gy",
+      "gene_symbol": "Igkc",
+      "mean_log1p_cp10k": 1.48258623300789,
+      "fraction_detected_raw": 0.5386563808819906,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "late_17Gy",
+      "gene_symbol": "Lyz2",
+      "mean_log1p_cp10k": 2.1428403453466816,
+      "fraction_detected_raw": 0.6987250554323725,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "late_17Gy",
+      "gene_symbol": "Scgb1a1",
+      "mean_log1p_cp10k": 2.987124634271086,
+      "fraction_detected_raw": 0.8834611357477211,
+      "n_mice": 4
+    },
+    {
+      "confidence_subset": "low",
+      "condition": "late_17Gy",
+      "gene_symbol": "Sftpc",
+      "mean_log1p_cp10k": 1.1520566210601788,
+      "fraction_detected_raw": 0.3760008622813501,
+      "n_mice": 4
+    }
+  ],
+  "diagnostic_features": [
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Acta2",
+      "feature_id": "ENSMUSG00000035783",
+      "feature_status": "measured_unique",
+      "marker_sources": "supplied_program:myofibroblast_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Adgre1",
+      "feature_id": "ENSMUSG00000004730",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:myeloid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Ager",
+      "feature_id": "ENSMUSG00000015452",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Car4",
+      "feature_id": "ENSMUSG00000000805",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:endothelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Cd3d",
+      "feature_id": "ENSMUSG00000032094",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:lymphoid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Cd3e",
+      "feature_id": "ENSMUSG00000032093",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:lymphoid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Cd74",
+      "feature_id": "ENSMUSG00000024610",
+      "feature_status": "measured_unique",
+      "marker_sources": "posthoc_primary_geometry_contribution_diagnostic",
+      "selected_after_primary_result": true
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Cd79a",
+      "feature_id": "ENSMUSG00000003379",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:lymphoid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Cdh11",
+      "feature_id": "ENSMUSG00000031673",
+      "feature_status": "measured_unique",
+      "marker_sources": "supplied_program:myofibroblast_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Cdh5",
+      "feature_id": "ENSMUSG00000031871",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:endothelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Cenpf",
+      "feature_id": "ENSMUSG00000026605",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:proliferating",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Col1a1",
+      "feature_id": "ENSMUSG00000001506",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:fibroblast/stromal;supplied_program:stromal_matrix_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Col1a2",
+      "feature_id": "ENSMUSG00000029661",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:fibroblast/stromal;supplied_program:stromal_matrix_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Col3a1",
+      "feature_id": "ENSMUSG00000026043",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:fibroblast/stromal;supplied_program:stromal_matrix_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Cpa3",
+      "feature_id": "ENSMUSG00000001865",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:mast",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Csf1r",
+      "feature_id": "ENSMUSG00000024621",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:myeloid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Ctss",
+      "feature_id": "ENSMUSG00000038642",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:myeloid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Dcn",
+      "feature_id": "ENSMUSG00000019929",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:fibroblast/stromal;supplied_program:stromal_matrix_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Emcn",
+      "feature_id": "ENSMUSG00000054690",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:endothelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Epcam",
+      "feature_id": "ENSMUSG00000045394",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Fcer1a",
+      "feature_id": "ENSMUSG00000005339",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:mast",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Foxj1",
+      "feature_id": "ENSMUSG00000034227",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Hhip",
+      "feature_id": "ENSMUSG00000064325",
+      "feature_status": "measured_unique",
+      "marker_sources": "supplied_program:myofibroblast_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Igkc",
+      "feature_id": "ENSMUSG00000076609",
+      "feature_status": "measured_unique",
+      "marker_sources": "posthoc_primary_geometry_contribution_diagnostic",
+      "selected_after_primary_result": true
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Kdr",
+      "feature_id": "ENSMUSG00000062960",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:endothelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Kit",
+      "feature_id": "ENSMUSG00000005672",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:mast",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Klrd1",
+      "feature_id": "ENSMUSG00000030165",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:lymphoid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Krt18",
+      "feature_id": "ENSMUSG00000023043",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Krt19",
+      "feature_id": "ENSMUSG00000020911",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Krt8",
+      "feature_id": "ENSMUSG00000049382",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Lum",
+      "feature_id": "ENSMUSG00000036446",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:fibroblast/stromal;supplied_program:stromal_matrix_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Lyz2",
+      "feature_id": "ENSMUSG00000069516",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:myeloid;posthoc_primary_geometry_contribution_diagnostic",
+      "selected_after_primary_result": true
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Mcpt4",
+      "feature_id": "ENSMUSG00000061068",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:mast",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Mki67",
+      "feature_id": "ENSMUSG00000031004",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:proliferating",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Ms4a1",
+      "feature_id": "ENSMUSG00000024673",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:lymphoid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Nkg7",
+      "feature_id": "ENSMUSG00000004612",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:lymphoid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Pdgfra",
+      "feature_id": "ENSMUSG00000029231",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:fibroblast/stromal;supplied_program:stromal_matrix_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Pdgfrb",
+      "feature_id": "ENSMUSG00000024620",
+      "feature_status": "measured_unique",
+      "marker_sources": "supplied_program:myofibroblast_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Pdpn",
+      "feature_id": "ENSMUSG00000028583",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Pecam1",
+      "feature_id": "ENSMUSG00000020717",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:endothelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Ptprc",
+      "feature_id": "ENSMUSG00000026395",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:myeloid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Scgb1a1",
+      "feature_id": "ENSMUSG00000024653",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial;posthoc_primary_geometry_contribution_diagnostic",
+      "selected_after_primary_result": true
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Sftpa1",
+      "feature_id": "ENSMUSG00000021789",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Sftpc",
+      "feature_id": "ENSMUSG00000022097",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:epithelial;posthoc_primary_geometry_contribution_diagnostic",
+      "selected_after_primary_result": true
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Stmn1",
+      "feature_id": "ENSMUSG00000028832",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:proliferating",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Tagln",
+      "feature_id": "ENSMUSG00000032085",
+      "feature_status": "measured_unique",
+      "marker_sources": "supplied_program:myofibroblast_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Tcf21",
+      "feature_id": "ENSMUSG00000045680",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:fibroblast/stromal;supplied_program:stromal_matrix_markers",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Top2a",
+      "feature_id": "ENSMUSG00000020914",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:proliferating",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Tpsb2",
+      "feature_id": "ENSMUSG00000033825",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:mast",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Trbc1",
+      "feature_id": "ENSMUSG00000076490",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:lymphoid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Tubb5",
+      "feature_id": "ENSMUSG00000001525",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:proliferating",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Tyrobp",
+      "feature_id": "ENSMUSG00000030579",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:myeloid",
+      "selected_after_primary_result": false
+    },
+    {
+      "analysis_type": "posthoc_specificity_sensitivity",
+      "gene_symbol": "Vwf",
+      "feature_id": "ENSMUSG00000001930",
+      "feature_status": "measured_unique",
+      "marker_sources": "annotation_major:endothelial",
+      "selected_after_primary_result": false
+    }
+  ],
+  "output_tables": [
+    "receiver_specificity_coverage.csv",
+    "receiver_specificity_markers.csv",
+    "receiver_specificity_lineages.csv",
+    "receiver_specificity_refined_composition.csv",
+    "receiver_specificity_high_confidence_geometry.csv",
+    "receiver_specificity_high_confidence_sample_programs.csv",
+    "receiver_specificity_high_confidence_program_contrasts.csv",
+    "receiver_specificity_high_confidence_sample_centers.csv"
+  ],
+  "limitations": [
+    "posthoc sensitivity motivated by the primary result, not an independently registered confirmation",
+    "confidence uses the same measured RNA and cluster annotation as the primary selection",
+    "high confidence does not exclude ambient RNA, residual doublets, coarse labels, or within-state composition",
+    "cross-lineage transcript detection is not proof of contamination; Cd74 can be expressed by nonimmune cells",
+    "filtered expression matrices alone do not recover empty-droplet information or resolve ambient contamination",
+    "unchanged PCA was fitted to all retained cells and can retain cross-lineage contributions after subset selection",
+    "program bootstrap intervals are descriptive and conditional; no causal signaling or TF activity is established"
+  ]
+}

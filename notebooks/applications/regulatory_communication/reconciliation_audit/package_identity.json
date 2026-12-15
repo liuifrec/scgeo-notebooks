@@ -1,0 +1,65 @@
+{
+  "core_execution_commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+  "core_review_head": "419757b7504d9cffaeb9530e2a8cbdd90dda9e32",
+  "post_execution_core_changes": "documentation only; package source tree identical",
+  "core_is_published": false,
+  "remote_ci_passed": false,
+  "applications_execution_source": "f0aab763ee772e4d66b5db9b8a8bf8d1f52dc719",
+  "wheel": {
+    "file": "dist/scgeo-0.2.1-py3-none-any.whl",
+    "local_file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/dist_final/scgeo-0.2.1-py3-none-any.whl",
+    "sha256": "2ba330672ec67de6b02a4a80824ad2b0b35f53a013cf5e26386789dba0587497"
+  },
+  "sdist": {
+    "file": "dist/scgeo-0.2.1.tar.gz",
+    "sha256": "33580cefbac677314586ed420b5595fc46b1126ea6b4fe15eebee0f77cfce8bf"
+  },
+  "environments": {
+    "kang": {
+      "preflight_ok": true,
+      "scgeo": {
+        "file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/env_kang/lib/python3.11/site-packages/scgeo/__init__.py",
+        "version": "0.2.1",
+        "distribution_version": "0.2.1"
+      },
+      "source": {
+        "checkout": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo",
+        "expected_commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+        "verified": true,
+        "commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+        "dirty": false,
+        "installation": "installed_copy",
+        "package_files": 89,
+        "package_sha256": "fe49831d207d0ce2e47828f96ed9830d846e145b1edf534c9353a84fc9fe27a3",
+        "mismatched_files": [],
+        "unexpected_files": []
+      },
+      "preflight_sha256": "b446522f4bd6598ff7ffe7eb36222d6e625092f69496d7b358edc84410cc991c",
+      "full_environment_capture_sha256": "226cb376817db0a7a0dfc473afd55648d17d9e60bf63a6572a8b5723f8edf49b",
+      "dependency_lock_sha256": "ceb3a94b7febd2d489f311f7ff02a539f8214c322c07d6d6a74dba30d421dce0"
+    },
+    "mouse": {
+      "preflight_ok": true,
+      "scgeo": {
+        "file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/env_mouse/lib/python3.12/site-packages/scgeo/__init__.py",
+        "version": "0.2.1",
+        "distribution_version": "0.2.1"
+      },
+      "source": {
+        "checkout": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo",
+        "expected_commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+        "verified": true,
+        "commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+        "dirty": false,
+        "installation": "installed_copy",
+        "package_files": 89,
+        "package_sha256": "fe49831d207d0ce2e47828f96ed9830d846e145b1edf534c9353a84fc9fe27a3",
+        "mismatched_files": [],
+        "unexpected_files": []
+      },
+      "preflight_sha256": "532a71867839e00fb9958b921369d58a0c53f11b972bb35bc0ffdd2a7d2e1c40",
+      "full_environment_capture_sha256": "ad7325b2a0e98a7756004e4a6f288671e387ac93399079bf299d8837fcd1ad82",
+      "dependency_lock_sha256": "228a33691458e9e5adc4f745824f4f5842c52b9dfc1d6129a58ffe3f4b543b1e"
+    }
+  }
+}

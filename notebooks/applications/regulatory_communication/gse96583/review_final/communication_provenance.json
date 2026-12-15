@@ -1,0 +1,1762 @@
+[
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1015::ctrl",
+      "condition": "ctrl",
+      "biological_unit": "GSE96583::patient_1015",
+      "donor_id": "GSE96583::patient_1015",
+      "pool_id": "GSE96583::condition_pool::ctrl"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "a1b91c289edd799dcbf7af520711ab28645f84131489ca4d85a809159d5b80fd",
+      "population_coverage": "fbcc802adcae1dc2d887f46ae3fd9064a5421a0ef5b9d78fadbd60c6f88b1525",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "426d4afd289c0f162f022ef4a1b8ab3891b92cb65406e1c04deaeb4cf197a4f0",
+      "populations": "28516ec18e44640492793b6ef9902b0bf55e7be33741d72a8f617cd3ace3a162"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1015::ctrl",
+      "condition": "ctrl",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1015",
+      "pool_id": "GSE96583::condition_pool::ctrl",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "a1b91c289edd799dcbf7af520711ab28645f84131489ca4d85a809159d5b80fd",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 297,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "fbcc802adcae1dc2d887f46ae3fd9064a5421a0ef5b9d78fadbd60c6f88b1525",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "426d4afd289c0f162f022ef4a1b8ab3891b92cb65406e1c04deaeb4cf197a4f0",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "28516ec18e44640492793b6ef9902b0bf55e7be33741d72a8f617cd3ace3a162",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1015::stim",
+      "condition": "stim",
+      "biological_unit": "GSE96583::patient_1015",
+      "donor_id": "GSE96583::patient_1015",
+      "pool_id": "GSE96583::condition_pool::stim"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "4a1b0c8a425a735ec61a1bbfa079b182e10f66bd2737d6f7af8460fd3b42c336",
+      "population_coverage": "48b5b3c99452d3dcdc1cac6bd5b00d93fe2154bdecfb2819e50512b4b7e089cf",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "ff75f3ec66e34a55ff69318ac130a0e5c86c03a5a016e47450cddae19dc509ab",
+      "populations": "1da408a01a11083c46768fca7accc05ae88754da650b5e32d4546c4f9947d06a"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1015::stim",
+      "condition": "stim",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1015",
+      "pool_id": "GSE96583::condition_pool::stim",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "4a1b0c8a425a735ec61a1bbfa079b182e10f66bd2737d6f7af8460fd3b42c336",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 256,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "48b5b3c99452d3dcdc1cac6bd5b00d93fe2154bdecfb2819e50512b4b7e089cf",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "ff75f3ec66e34a55ff69318ac130a0e5c86c03a5a016e47450cddae19dc509ab",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "1da408a01a11083c46768fca7accc05ae88754da650b5e32d4546c4f9947d06a",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1016::ctrl",
+      "condition": "ctrl",
+      "biological_unit": "GSE96583::patient_1016",
+      "donor_id": "GSE96583::patient_1016",
+      "pool_id": "GSE96583::condition_pool::ctrl"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "dff4c9dbe4660b7d1cad1df9ec1d6826f8cca2c9d004933af13de0838a0be8b2",
+      "population_coverage": "24649b646ff8dc406a12aa5d11a21c565019e75f85629af25bef3fc048ae0c27",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "5842974eae958982faafab62de2511563af3bb4269bf535abf64728ef933284a",
+      "populations": "e97528a48cb3492889fc1d8346c11812ad1b7a8cb37be0578e4ca95d26074d7b"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1016::ctrl",
+      "condition": "ctrl",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1016",
+      "pool_id": "GSE96583::condition_pool::ctrl",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "dff4c9dbe4660b7d1cad1df9ec1d6826f8cca2c9d004933af13de0838a0be8b2",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 232,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "24649b646ff8dc406a12aa5d11a21c565019e75f85629af25bef3fc048ae0c27",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "5842974eae958982faafab62de2511563af3bb4269bf535abf64728ef933284a",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "e97528a48cb3492889fc1d8346c11812ad1b7a8cb37be0578e4ca95d26074d7b",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1016::stim",
+      "condition": "stim",
+      "biological_unit": "GSE96583::patient_1016",
+      "donor_id": "GSE96583::patient_1016",
+      "pool_id": "GSE96583::condition_pool::stim"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "41bfc801397de12b343f1471871ab70a4c676d09259ef65507fdaf896a3f14b2",
+      "population_coverage": "21d3b3ad1cce6bea1a331dd21e64639408bfd5b9eaab72b6eaa7c3c576f790a6",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "7991f9e6dbbadd0b1e8eef173b8d356046f53eba4578b1b83d11c0c6a20b55c1",
+      "populations": "2c187e6bdabe14c133f6b52050a8c9c86d9863e0c28aa068b76a74b1499794eb"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1016::stim",
+      "condition": "stim",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1016",
+      "pool_id": "GSE96583::condition_pool::stim",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "41bfc801397de12b343f1471871ab70a4c676d09259ef65507fdaf896a3f14b2",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 220,
+          "n_columns": 62
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "21d3b3ad1cce6bea1a331dd21e64639408bfd5b9eaab72b6eaa7c3c576f790a6",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "7991f9e6dbbadd0b1e8eef173b8d356046f53eba4578b1b83d11c0c6a20b55c1",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 3850,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "2c187e6bdabe14c133f6b52050a8c9c86d9863e0c28aa068b76a74b1499794eb",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_101::ctrl",
+      "condition": "ctrl",
+      "biological_unit": "GSE96583::patient_101",
+      "donor_id": "GSE96583::patient_101",
+      "pool_id": "GSE96583::condition_pool::ctrl"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "b2e801b5634102f9bc621a3051309b3b20d3ba7090bfe3d83be9e740097a6446",
+      "population_coverage": "77f807a77f046cf66eb7b70e3ffa8337eed4594daf1a75138aaeb28222b6138a",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "4a86b698ff6c041f2a6d2fb8ccf38cfcd741c81ec6ab9437b35136355c42993b",
+      "populations": "c61100668def32625530fda211d25e952019b6108c3d6cead7040c51fcfb0ed5"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_101::ctrl",
+      "condition": "ctrl",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_101",
+      "pool_id": "GSE96583::condition_pool::ctrl",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "b2e801b5634102f9bc621a3051309b3b20d3ba7090bfe3d83be9e740097a6446",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 197,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "77f807a77f046cf66eb7b70e3ffa8337eed4594daf1a75138aaeb28222b6138a",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "4a86b698ff6c041f2a6d2fb8ccf38cfcd741c81ec6ab9437b35136355c42993b",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "c61100668def32625530fda211d25e952019b6108c3d6cead7040c51fcfb0ed5",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_101::stim",
+      "condition": "stim",
+      "biological_unit": "GSE96583::patient_101",
+      "donor_id": "GSE96583::patient_101",
+      "pool_id": "GSE96583::condition_pool::stim"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "bb9f455f4a8088c75f8b0fa4181e7c98aa112d4cc056a326e884dcdfa1a4a216",
+      "population_coverage": "410f597e2b692e79396faf81bb99b4a55bd9e1cdca18103b1b9a746080061779",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "b492e8fa9347ea51f52dc38a351332fab31214f375156b3a7ac5e2dd6288d3ba",
+      "populations": "53dde801cb07a4bf2041ba22d528f41ebad4d9f56a96b611ca345eebe1ad999c"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_101::stim",
+      "condition": "stim",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_101",
+      "pool_id": "GSE96583::condition_pool::stim",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "bb9f455f4a8088c75f8b0fa4181e7c98aa112d4cc056a326e884dcdfa1a4a216",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 200,
+          "n_columns": 62
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "410f597e2b692e79396faf81bb99b4a55bd9e1cdca18103b1b9a746080061779",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "b492e8fa9347ea51f52dc38a351332fab31214f375156b3a7ac5e2dd6288d3ba",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 3850,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "53dde801cb07a4bf2041ba22d528f41ebad4d9f56a96b611ca345eebe1ad999c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1039::ctrl",
+      "condition": "ctrl",
+      "biological_unit": "GSE96583::patient_1039",
+      "donor_id": "GSE96583::patient_1039",
+      "pool_id": "GSE96583::condition_pool::ctrl"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "d44f5e5c0bed5197a8142bd751d05c7c794fc2e9e4e391bdfdb7d270d998fcbd",
+      "population_coverage": "13f42436c103f81fef8a9746a9b7263e4351b4140c7f7874e0d6c57256e39d8a",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "bd39b21241f043f545f218b2e0e10792dcaa3c4bea90e5dd6752898541b015a1",
+      "populations": "ce8fbc95416dfda65989ba58c3da001a984e33143daff35c6abe7a7be43e6354"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1039::ctrl",
+      "condition": "ctrl",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1039",
+      "pool_id": "GSE96583::condition_pool::ctrl",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "d44f5e5c0bed5197a8142bd751d05c7c794fc2e9e4e391bdfdb7d270d998fcbd",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 172,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "13f42436c103f81fef8a9746a9b7263e4351b4140c7f7874e0d6c57256e39d8a",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "bd39b21241f043f545f218b2e0e10792dcaa3c4bea90e5dd6752898541b015a1",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "ce8fbc95416dfda65989ba58c3da001a984e33143daff35c6abe7a7be43e6354",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1039::stim",
+      "condition": "stim",
+      "biological_unit": "GSE96583::patient_1039",
+      "donor_id": "GSE96583::patient_1039",
+      "pool_id": "GSE96583::condition_pool::stim"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "1c0648afe87beff42ec85c4181d00396c26f356fcfb6f0b7d99670a18e0a33f1",
+      "population_coverage": "bbc503ea91041c5d26fa7b98e658a988dabb48da2ecf8c18a7cd891ff0498a6b",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "79246690c291ed5b26b908aa4107d4d13f7ff81cf843986903af587649806132",
+      "populations": "6af17349d7036efe2a81260703bb01644f39962018c2af61c0a48e8e48be73ea"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1039::stim",
+      "condition": "stim",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1039",
+      "pool_id": "GSE96583::condition_pool::stim",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "1c0648afe87beff42ec85c4181d00396c26f356fcfb6f0b7d99670a18e0a33f1",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 171,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "bbc503ea91041c5d26fa7b98e658a988dabb48da2ecf8c18a7cd891ff0498a6b",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "79246690c291ed5b26b908aa4107d4d13f7ff81cf843986903af587649806132",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "6af17349d7036efe2a81260703bb01644f39962018c2af61c0a48e8e48be73ea",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_107::ctrl",
+      "condition": "ctrl",
+      "biological_unit": "GSE96583::patient_107",
+      "donor_id": "GSE96583::patient_107",
+      "pool_id": "GSE96583::condition_pool::ctrl"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "eb709d8c7bcdfaa424dbca563c68dc8be0dd233f202217874d347252c2ea2a8c",
+      "population_coverage": "370689e9afffe176adec10e7e13e46f5d37d0229cac3c3f6a407eeeb1bad1f98",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "d8de3f7c8f5c4e387d9857910cac8d9d7f5636e1e40cbfc9f45fd0210171336d",
+      "populations": "ae9d91807e71bec4bc8d27800a4f73657d71e434472fdbd40442d5240d6d298c"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_107::ctrl",
+      "condition": "ctrl",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_107",
+      "pool_id": "GSE96583::condition_pool::ctrl",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "eb709d8c7bcdfaa424dbca563c68dc8be0dd233f202217874d347252c2ea2a8c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 160,
+          "n_columns": 62
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "370689e9afffe176adec10e7e13e46f5d37d0229cac3c3f6a407eeeb1bad1f98",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "d8de3f7c8f5c4e387d9857910cac8d9d7f5636e1e40cbfc9f45fd0210171336d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 3850,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "ae9d91807e71bec4bc8d27800a4f73657d71e434472fdbd40442d5240d6d298c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_107::stim",
+      "condition": "stim",
+      "biological_unit": "GSE96583::patient_107",
+      "donor_id": "GSE96583::patient_107",
+      "pool_id": "GSE96583::condition_pool::stim"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "a09fe1d09fa002386fdfc4de45d47953d8e9e6f66a88b78e206a54d6665650b7",
+      "population_coverage": "fa624c9a70f2a6372224bdb2ac0a6c2bdbeb2a96c36dd4dd3b866be7298ec3dd",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "af548039bc5fe1e3dea916ce5c1ff2a35094ee538a0cf9441b9853244a89e0a2",
+      "populations": "6d7b0561e5426fbf5e8e1392f18239909e5e3177d630867ec23e34a150c36d7f"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_107::stim",
+      "condition": "stim",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_107",
+      "pool_id": "GSE96583::condition_pool::stim",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "a09fe1d09fa002386fdfc4de45d47953d8e9e6f66a88b78e206a54d6665650b7",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 173,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "fa624c9a70f2a6372224bdb2ac0a6c2bdbeb2a96c36dd4dd3b866be7298ec3dd",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "af548039bc5fe1e3dea916ce5c1ff2a35094ee538a0cf9441b9853244a89e0a2",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "6d7b0561e5426fbf5e8e1392f18239909e5e3177d630867ec23e34a150c36d7f",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1244::ctrl",
+      "condition": "ctrl",
+      "biological_unit": "GSE96583::patient_1244",
+      "donor_id": "GSE96583::patient_1244",
+      "pool_id": "GSE96583::condition_pool::ctrl"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "07fffca04bcbd25dba1a983e1b4c316aaa8caa30384ec30596dfc7dcdc63debf",
+      "population_coverage": "44116818b1f8d95bec2c88c89e9c6481cb3ab50ec9ba621eaff85193ee7ff599",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "dc8782e947086dc2974cb50a8126d27ae7ae7f6dd2dad0f5b581e10a39d7cde8",
+      "populations": "99f48241aa399f37c8f1731e6dccb637cb17d3203e2224a1c0a452ee3be18997"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1244::ctrl",
+      "condition": "ctrl",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1244",
+      "pool_id": "GSE96583::condition_pool::ctrl",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "07fffca04bcbd25dba1a983e1b4c316aaa8caa30384ec30596dfc7dcdc63debf",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 276,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "44116818b1f8d95bec2c88c89e9c6481cb3ab50ec9ba621eaff85193ee7ff599",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "dc8782e947086dc2974cb50a8126d27ae7ae7f6dd2dad0f5b581e10a39d7cde8",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "99f48241aa399f37c8f1731e6dccb637cb17d3203e2224a1c0a452ee3be18997",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1244::stim",
+      "condition": "stim",
+      "biological_unit": "GSE96583::patient_1244",
+      "donor_id": "GSE96583::patient_1244",
+      "pool_id": "GSE96583::condition_pool::stim"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "d6bc291daa332f4b988d4caefecb4422b85ca0d9182a953b20b80134b2e7b612",
+      "population_coverage": "de61b1a93bc79d03f7c6e8bdd5ec371596601499f13180c7ab256f4b24e38f9a",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "6c804be23974d9236a6b66fa7da06e493c61572d40ef47964e57e40907190fc7",
+      "populations": "de3e420609c59c0eecc93a996d94b216e23f586b5b5948e669117a79ab1cf7f6"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1244::stim",
+      "condition": "stim",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1244",
+      "pool_id": "GSE96583::condition_pool::stim",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "d6bc291daa332f4b988d4caefecb4422b85ca0d9182a953b20b80134b2e7b612",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 239,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "de61b1a93bc79d03f7c6e8bdd5ec371596601499f13180c7ab256f4b24e38f9a",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "6c804be23974d9236a6b66fa7da06e493c61572d40ef47964e57e40907190fc7",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "de3e420609c59c0eecc93a996d94b216e23f586b5b5948e669117a79ab1cf7f6",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1256::ctrl",
+      "condition": "ctrl",
+      "biological_unit": "GSE96583::patient_1256",
+      "donor_id": "GSE96583::patient_1256",
+      "pool_id": "GSE96583::condition_pool::ctrl"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "ea6d970dd0b93abec5c23fd631e5e083813ccee49b3463de7615261c2f4c084a",
+      "population_coverage": "fd66eece731f4060d3313a94bcd8c1a1473694575f7f8299ba47b316e7ad4cd5",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "1f71c5d3f097ff14c6ad6834017aadf31a86c576add378d23d152cb018fbd575",
+      "populations": "6b508cb8fcd3fb4a0ff3afd07646815056a221c8d73372b2abb608ff6cf3872b"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1256::ctrl",
+      "condition": "ctrl",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1256",
+      "pool_id": "GSE96583::condition_pool::ctrl",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "ea6d970dd0b93abec5c23fd631e5e083813ccee49b3463de7615261c2f4c084a",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 260,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "fd66eece731f4060d3313a94bcd8c1a1473694575f7f8299ba47b316e7ad4cd5",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "1f71c5d3f097ff14c6ad6834017aadf31a86c576add378d23d152cb018fbd575",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "6b508cb8fcd3fb4a0ff3afd07646815056a221c8d73372b2abb608ff6cf3872b",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1256::stim",
+      "condition": "stim",
+      "biological_unit": "GSE96583::patient_1256",
+      "donor_id": "GSE96583::patient_1256",
+      "pool_id": "GSE96583::condition_pool::stim"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "d4796b660e386a9dfeb40a3ffd3b341a8857e8b90ee487c04c8fef993a751db0",
+      "population_coverage": "a2a75a85b523497e138dbf664d9c709d578f74c82bfecb46a157cf45e1c02b3a",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "db27c5fc710f81e460d6dec13d0ccfe28d490789693adf9d9599f9beb73c81dd",
+      "populations": "9f37d9e36af4cdeab1f1d05789706dc351abdd59c705bb67fdfc8fbaf5ad1e50"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1256::stim",
+      "condition": "stim",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1256",
+      "pool_id": "GSE96583::condition_pool::stim",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "d4796b660e386a9dfeb40a3ffd3b341a8857e8b90ee487c04c8fef993a751db0",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 234,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "a2a75a85b523497e138dbf664d9c709d578f74c82bfecb46a157cf45e1c02b3a",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "db27c5fc710f81e460d6dec13d0ccfe28d490789693adf9d9599f9beb73c81dd",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "9f37d9e36af4cdeab1f1d05789706dc351abdd59c705bb67fdfc8fbaf5ad1e50",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1488::ctrl",
+      "condition": "ctrl",
+      "biological_unit": "GSE96583::patient_1488",
+      "donor_id": "GSE96583::patient_1488",
+      "pool_id": "GSE96583::condition_pool::ctrl"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "e2fa0519939258967caace5ff6ec56c09aabd90b0aa536b3877078ddaae91d9f",
+      "population_coverage": "c7d3c5f45bdd46315775a7a885400e7331d2ac7fb2ac31a109614ef9102ddb4f",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "0b72089b21659241ff373599633ab140cf48bfbde8266c81c7610337f3194bd0",
+      "populations": "d9a8a8ffbe8221760dabbaf044bb964d636e04cb83f91015831a763626e03429"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1488::ctrl",
+      "condition": "ctrl",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1488",
+      "pool_id": "GSE96583::condition_pool::ctrl",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "e2fa0519939258967caace5ff6ec56c09aabd90b0aa536b3877078ddaae91d9f",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 270,
+          "n_columns": 77
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "c7d3c5f45bdd46315775a7a885400e7331d2ac7fb2ac31a109614ef9102ddb4f",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "0b72089b21659241ff373599633ab140cf48bfbde8266c81c7610337f3194bd0",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 4400,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "d9a8a8ffbe8221760dabbaf044bb964d636e04cb83f91015831a763626e03429",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  },
+  {
+    "schema_version": 1,
+    "context": {
+      "dataset_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1488::stim",
+      "condition": "stim",
+      "biological_unit": "GSE96583::patient_1488",
+      "donor_id": "GSE96583::patient_1488",
+      "pool_id": "GSE96583::condition_pool::stim"
+    },
+    "provenance": {
+      "method": "method1",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    },
+    "source_sha256": {
+      "means": "6d067cadb560a9ddcddc6e0806b5b10d1945628d21705603c3a0bd75d0e172ee",
+      "population_coverage": "b1620c9e56407f38525d482231d2fdfc3ad8c4be058f32e2df6edcb030b7724c",
+      "interaction_catalog": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+      "population_pairs": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+      "components": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+      "expression": "2cc19ed782f8533d92361f8fe79172ad1e3d739220de3e2ab24f3dd60a81491c",
+      "populations": "d25fa8ff8487540aa01f0be4ef0a0daac6563fc781012e3355ae582ac33eee2d"
+    },
+    "min_cells": 20,
+    "expression_threshold": 0.1,
+    "separator": "|",
+    "pvalue_meaning": "not_supplied",
+    "canonical_provenance": {
+      "source_id": "GSE96583",
+      "sample_id": "GSE96583::patient_1488::stim",
+      "condition": "stim",
+      "method": "analysis",
+      "method_version": "5.0.1",
+      "database_version": "5.0.0",
+      "normalization": "log1p(CP10k)",
+      "separator": "|",
+      "donor_id": "GSE96583::patient_1488",
+      "pool_id": "GSE96583::condition_pool::stim",
+      "expression_threshold": 0.1,
+      "input_files": {
+        "means": {
+          "kind": "dataframe",
+          "sha256": "6d067cadb560a9ddcddc6e0806b5b10d1945628d21705603c3a0bd75d0e172ee",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 255,
+          "n_columns": 62
+        },
+        "population_coverage": {
+          "kind": "dataframe",
+          "sha256": "b1620c9e56407f38525d482231d2fdfc3ad8c4be058f32e2df6edcb030b7724c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 11
+        },
+        "interaction_catalog": {
+          "kind": "dataframe",
+          "sha256": "7286ea3f08bc7b9966f035639ec8b999c7ae9fbc73fcc28427cf7320716b137e",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1475,
+          "n_columns": 18
+        },
+        "population_pairs": {
+          "kind": "dataframe",
+          "sha256": "117a9f382d96e40063b50433990691e2441f78e000bcca6cb4e0a6e694d6876c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 28,
+          "n_columns": 2
+        },
+        "components": {
+          "kind": "dataframe",
+          "sha256": "8173d862fe3a241c86696ec019aa1de989a50b28a47b9d2aba32f8f25caa885d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 1227,
+          "n_columns": 3
+        },
+        "expression": {
+          "kind": "dataframe",
+          "sha256": "2cc19ed782f8533d92361f8fe79172ad1e3d739220de3e2ab24f3dd60a81491c",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 3850,
+          "n_columns": 5
+        },
+        "populations": {
+          "kind": "dataframe",
+          "sha256": "d25fa8ff8487540aa01f0be4ef0a0daac6563fc781012e3355ae582ac33eee2d",
+          "hash_encoding": "pandas CSV UTF-8, index=False",
+          "n_rows": 8,
+          "n_columns": 10
+        }
+      },
+      "biological_sample_resolved": true,
+      "condition_test_performed": false,
+      "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+      "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+      "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+      "subunit_coverage": "explicit complete membership and per-population expression; all required subunits fraction > threshold",
+      "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+      "min_cells": 20,
+      "measurement_type": "measured_rna",
+      "score_definition": "CellPhoneDB mean of partner expression means; complex uses minimum subunit mean; zero when either partner mean is zero",
+      "raw_means_sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f"
+    }
+  }
+]

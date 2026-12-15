@@ -1,0 +1,66 @@
+{
+  "search_roots": [
+    "/home/liuyuchen/data/gse211713",
+    "/home/liuyuchen/Github/scgeo-notebooks/results/public_validation/gse211713_dataset_c"
+  ],
+  "all_h5ad_paths_found": 26,
+  "individual_sample_inputs_excluded_from_prepared_match": 20,
+  "combined_h5ad_inspection": [
+    {
+      "path": "/home/liuyuchen/data/gse211713/gse211713_revision_representations.h5ad",
+      "bytes": 147066861,
+      "shape": [
+        131157,
+        0
+      ],
+      "matches_expected_nine_mouse_shape": false
+    },
+    {
+      "path": "/home/liuyuchen/data/gse211713/gse211713_all20_raw_sparse.h5ad",
+      "bytes": 659148488,
+      "shape": [
+        139270,
+        31053
+      ],
+      "matches_expected_nine_mouse_shape": false
+    },
+    {
+      "path": "/home/liuyuchen/data/gse211713/gse211713_revision_representations_v2.h5ad",
+      "bytes": 147430255,
+      "shape": [
+        131157,
+        0
+      ],
+      "matches_expected_nine_mouse_shape": false
+    },
+    {
+      "path": "/home/liuyuchen/data/gse211713/gse211713_revision_qc_hvg.h5ad",
+      "bytes": 649141055,
+      "shape": [
+        131157,
+        23933
+      ],
+      "matches_expected_nine_mouse_shape": false
+    },
+    {
+      "path": "/home/liuyuchen/data/gse211713/gse211713_revision_annotated.h5ad",
+      "bytes": 672123945,
+      "shape": [
+        131157,
+        23933
+      ],
+      "matches_expected_nine_mouse_shape": false
+    },
+    {
+      "path": "/home/liuyuchen/Github/scgeo-notebooks/results/public_validation/gse211713_dataset_c/invalidated_runs/c6_c7_model_switch_run/external_artifacts/gse211713_revision_representations.h5ad",
+      "bytes": 147066861,
+      "shape": [
+        131157,
+        0
+      ],
+      "matches_expected_nine_mouse_shape": false
+    }
+  ],
+  "matching_prepared_shape_found": false,
+  "read_only": true
+}

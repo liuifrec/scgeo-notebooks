@@ -1,0 +1,3 @@
+feature,name,kind,n_members,n_attributed_members,expression_summary,contribution_summary
+gene:ISG15,ISG15,gene,1,1,selected-layer expression,signed axis contribution
+gene:IFIT1,IFIT1,gene,1,1,selected-layer expression,signed axis contribution

@@ -1,0 +1,5 @@
+run,receiver,candidates,coverage_eligible,complete_eight_pairs
+original,GSE96583::CD14+ Monocytes,7528,29,10
+original,GSE96583::CD4 T cells,7528,8,4
+reconciled,GSE96583::CD14+ Monocytes,11800,38,12
+reconciled,GSE96583::CD4 T cells,11800,12,6

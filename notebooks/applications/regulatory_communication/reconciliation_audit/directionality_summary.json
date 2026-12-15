@@ -1,0 +1,20 @@
+{
+  "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+  "published_parser_sha256": "d3692bc7d88e129764ebf2f5de9d5569751d15d10ae4ff2776bca27e317ef170",
+  "published_core_commit": "69fbbd47e53b8171cba6255a9c67f2c123edd11a",
+  "interactions": 1475,
+  "receptor_flags": {
+    "(False, False)": 477,
+    "(False, True)": 919,
+    "(True, False)": 22,
+    "(True, True)": 57
+  },
+  "old_unresolved": 534,
+  "old_reversed": 22,
+  "new_unresolved": 0,
+  "published_policy_matches": true,
+  "published_application_ids_and_partner_flags_match": true,
+  "old_planned_contrasts": 15056,
+  "new_planned_contrasts": 23600,
+  "meaning": "database-directed compatibility, not measured signaling"
+}

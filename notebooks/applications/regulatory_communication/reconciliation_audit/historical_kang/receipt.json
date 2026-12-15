@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "execution_source_commit": "97877979cf67c14e72f7ef38b144b4b3796d846e",
+  "later_artifact_head": "ef813205ce677941faaee698c82517396867b0d8",
+  "historical_run_files_verified": 243,
+  "notebook_in_original_243_file_manifest": false,
+  "code_cells_match": true,
+  "executed_cells": 6,
+  "script_sha256": "d507dc21d9973600fd2a843c72d28c8e4981133b0e00a434dccadadeaca0a96d",
+  "files": {
+    "application.executed.ipynb": {
+      "sha256": "dd69e7430b86ded331564c72097efa091e2cccdc870077c8267c00e1834ab5bc",
+      "bytes": 3300596
+    },
+    "source.ipynb": {
+      "sha256": "2f5daec6f2f9219b41749a8fc183deac2ecff07080757ffe3c055f77aba6e234",
+      "bytes": 6318
+    },
+    "application.py": {
+      "sha256": "d507dc21d9973600fd2a843c72d28c8e4981133b0e00a434dccadadeaca0a96d",
+      "bytes": 40825
+    }
+  }
+}

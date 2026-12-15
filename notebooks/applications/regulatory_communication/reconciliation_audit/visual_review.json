@@ -1,0 +1,62 @@
+{
+  "kind": "manual inspection plus PNG hash comparison",
+  "figures": [
+    {
+      "application": "GSE96583",
+      "path": "kang_run_final/figures/candidate_communication.png",
+      "sha256": "403768680a2156009feef18cbc5a8ac6a68e314a914a1db5f29cd97171d4f940",
+      "identical_to_previous_reconciliation_render": true,
+      "inspection": "roles, population labels, axes, readable source-linked estimates; no biological validation claimed"
+    },
+    {
+      "application": "GSE96583",
+      "path": "kang_run_final/figures/composition.png",
+      "sha256": "1c58103fa06a0e85960d7cc75b98b95e80fa659bb6eea898a809fb0373c290dd",
+      "identical_to_previous_reconciliation_render": true,
+      "inspection": "roles, population labels, axes, readable source-linked estimates; no biological validation claimed"
+    },
+    {
+      "application": "GSE96583",
+      "path": "kang_run_final/figures/native_shift_curves.png",
+      "sha256": "697c8a4e9853d82832534cb3ee1a48ed544233706a3dddef1adf7970b4ef7b51",
+      "identical_to_previous_reconciliation_render": true,
+      "inspection": "roles, population labels, axes, readable source-linked estimates; no biological validation claimed"
+    },
+    {
+      "application": "GSE96583",
+      "path": "kang_run_final/figures/regulatory_programs.png",
+      "sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137",
+      "identical_to_previous_reconciliation_render": true,
+      "inspection": "roles, population labels, axes, readable source-linked estimates; no biological validation claimed"
+    },
+    {
+      "application": "GSE96583",
+      "path": "kang_run_final/figures/state_geometry.png",
+      "sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33",
+      "identical_to_previous_reconciliation_render": true,
+      "inspection": "roles, population labels, axes, readable source-linked estimates; no biological validation claimed"
+    },
+    {
+      "application": "GSE211713",
+      "path": "mouse_run_final/figures/communication_candidates.png",
+      "sha256": "7be0444bd8c6958e633d3d3aa1281802cffb5db00a06369a786f30d56835f0f7",
+      "identical_to_previous_reconciliation_render": true,
+      "inspection": "roles, population labels, axes, readable source-linked estimates; no biological validation claimed"
+    },
+    {
+      "application": "GSE211713",
+      "path": "mouse_run_final/figures/receiver_programs.png",
+      "sha256": "b1faa3b7cb7275704db1fac1749e760eb6d563ba604d2906b7b82f55ddcf1f17",
+      "identical_to_previous_reconciliation_render": true,
+      "inspection": "roles, population labels, axes, readable source-linked estimates; no biological validation claimed"
+    },
+    {
+      "application": "GSE211713",
+      "path": "mouse_run_final/figures/state_geometry.png",
+      "sha256": "a579f3d6d400cfb56c9f60200ed02b5e4ff9535c3e657d5e5395d296bea1059c",
+      "identical_to_previous_reconciliation_render": true,
+      "inspection": "roles, population labels, axes, readable source-linked estimates; no biological validation claimed"
+    }
+  ],
+  "scientific_point_estimates_from_source_tables": true
+}
