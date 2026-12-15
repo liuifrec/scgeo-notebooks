@@ -1,0 +1,57 @@
+{
+  "annotation_status": "marker_inferred_not_publication_barcode_mapped",
+  "config_sha256": "cd67e459aeee01b67cbda459b176e6bca32ca3a896d33e1457c97a5e681c26da",
+  "deposited_cells": 61230,
+  "full_deposited_gene_universe_retained": true,
+  "helper_sha256": {
+    "build_gse211713_sparse_h5ad.py": "9174e715798937a5684a308f1c302f0dee8ac56c0e320d00b66c20d2e877290b",
+    "gse211713_annotation_common.py": "7c4addbde6065def2aff5407dfeda0b62b79092824c0d157d07fab835d7df3a6",
+    "gse211713_qc_common.py": "786d3b658423b1d00c4c3ababe4a4e3212d0f3eebe2a84fc6e6cac5739b18082"
+  },
+  "interpretation_limits": [
+    "Cross-sectional independent mice; no pairing or longitudinal inference",
+    "Late condition includes months 4 and 5",
+    "Control individual month/age correspondence unavailable",
+    "Sample-specific technical batch and chemistry unavailable",
+    "Dissociation/capture bias limits abundance interpretation",
+    "Filtered deposit lacks empty droplets for original SoupX reproduction",
+    "Marker-inferred labels and marker programs are not independent biological validation",
+    "Orthology-translated human interaction priors support candidate interactions from measured mouse RNA",
+    "CellPhoneDB label-permutation specificity does not test mouse-level condition effects"
+  ],
+  "marker_config_sha256": "6e03f618083ce87df476322ea58797d8c09ae26f930ab9dcbd01c953c49f9f4d",
+  "n_hvgs": 3500,
+  "normalization": "log1p(10000 * raw counts / full deposited gene-library total)",
+  "pca_affine_max_abs_residual": 0.0,
+  "prepared_sha256": "335ef14dc775e4961edd65de66a1fb00f71cc83fedfc69d49f55457e1a996843",
+  "retained_cells": 57618,
+  "runtime_seconds": 285.3536692509997,
+  "sample_count": 9,
+  "shape": [
+    57618,
+    31053
+  ],
+  "source_file_manifest_paths": [
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499593_download_manifest.json",
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499594_download_manifest.json",
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499595_download_manifest.json",
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499596_download_manifest.json",
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499597_download_manifest.json",
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499609_download_manifest.json",
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499610_download_manifest.json",
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499611_download_manifest.json",
+    "/workspace/scratch/bf29ca17b6cc/analysis/gse211713_communication/manifests/samples/GSM6499612_download_manifest.json"
+  ],
+  "stage": "prepared",
+  "status": "passed",
+  "versions": {
+    "anndata": "0.13.5",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0",
+    "numpy": "2.3.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.18.1",
+    "scrublet": "0.2.3"
+  }
+}

@@ -1,0 +1,14 @@
+rule,value,source
+minimum_total_counts,500.0,prespecified Dataset C revision rule; publication numeric threshold unavailable
+minimum_detected_genes,250.0,prespecified Dataset C revision rule; publication numeric threshold unavailable
+maximum_mito_fraction,0.25,prespecified Dataset C revision rule; publication numeric threshold unavailable
+minimum_gene_count_ratio,0.05,prespecified Dataset C revision rule; publication numeric threshold unavailable
+extreme_mad_multiplier,5.0,prespecified Dataset C revision rule; publication numeric threshold unavailable
+haemoglobin_flag_fraction,0.2,prespecified Dataset C revision rule; publication numeric threshold unavailable
+ribosomal_flag_fraction,0.6,prespecified Dataset C revision rule; publication numeric threshold unavailable
+scrublet_expected_doublet_rate,0.06,prespecified Dataset C revision rule; publication numeric threshold unavailable
+scrublet_score_threshold,0.25,prespecified Dataset C revision rule; publication numeric threshold unavailable
+scrublet_very_high_score,0.5,prespecified Dataset C revision rule; publication numeric threshold unavailable
+hvg_count,3500.0,prespecified Dataset C revision rule; publication numeric threshold unavailable
+minimum_cells_per_retained_gene,3.0,prespecified Dataset C revision rule; publication numeric threshold unavailable
+minimum_cells_per_hvg_candidate,20.0,prespecified Dataset C revision rule; publication numeric threshold unavailable

@@ -1,0 +1,50 @@
+name: Regulatory and communication application
+
+"on":
+  pull_request:
+    paths:
+      - "scripts/*gse211713_communication*.py"
+      - "tests/test_*gse211713_communication*.py"
+      - "configs/gse211713_regulatory_communication_v1.json"
+      - "environment/gse211713_communication_requirements.txt"
+      - "notebooks/applications/regulatory_communication/**"
+      - "notebooks/applications/results/gse211713/communication/**"
+      - ".github/workflows/regulatory-communication.yml"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/*gse211713_communication*.py"
+      - "tests/test_*gse211713_communication*.py"
+      - "configs/gse211713_regulatory_communication_v1.json"
+      - "environment/gse211713_communication_requirements.txt"
+      - "notebooks/applications/regulatory_communication/**"
+      - "notebooks/applications/results/gse211713/communication/**"
+      - ".github/workflows/regulatory-communication.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  contracts-and-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - name: Install reviewed API source and optional application dependencies
+        run: |
+          python -m pip install "scgeo @ git+https://github.com/liuifrec/scgeo.git@69fbbd47e53b8171cba6255a9c67f2c123edd11a" -r environment/gse211713_communication_requirements.txt pytest
+      - name: Check sample identity, molecular support, summaries and execution
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+          MPLBACKEND: Agg
+        run: python -m pytest -q tests/test_*gse211713_communication*.py
+      - name: Verify completed public evidence and source hashes
+        run: |
+          python scripts/snapshot_gse211713_communication.py --validate-only --destination notebooks/applications/results/gse211713/communication

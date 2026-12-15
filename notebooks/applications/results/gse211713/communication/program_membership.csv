@@ -1,0 +1,13 @@
+program,requested_symbol,feature_id,status,evidence_source
+stromal_matrix_markers,Col1a1,ENSMUSG00000001506,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+stromal_matrix_markers,Col1a2,ENSMUSG00000029661,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+stromal_matrix_markers,Col3a1,ENSMUSG00000026043,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+stromal_matrix_markers,Dcn,ENSMUSG00000019929,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+stromal_matrix_markers,Lum,ENSMUSG00000036446,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+stromal_matrix_markers,Pdgfra,ENSMUSG00000029231,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+stromal_matrix_markers,Tcf21,ENSMUSG00000045680,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+myofibroblast_markers,Hhip,ENSMUSG00000064325,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+myofibroblast_markers,Cdh11,ENSMUSG00000031673,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+myofibroblast_markers,Pdgfrb,ENSMUSG00000024620,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+myofibroblast_markers,Acta2,ENSMUSG00000035783,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation
+myofibroblast_markers,Tagln,ENSMUSG00000032085,measured_unique,configs/gse211713_annotation_markers_v1.json; supplied marker programs also used for annotation

@@ -1,0 +1,10 @@
+source_id,sample_id,condition,contrast_id,group0,group1,donor_id
+GSE211713,GSM6499593,control,control_vs_late_17Gy,control,late_17Gy,GSM6499593
+GSE211713,GSM6499594,control,control_vs_late_17Gy,control,late_17Gy,GSM6499594
+GSE211713,GSM6499595,control,control_vs_late_17Gy,control,late_17Gy,GSM6499595
+GSE211713,GSM6499596,control,control_vs_late_17Gy,control,late_17Gy,GSM6499596
+GSE211713,GSM6499597,control,control_vs_late_17Gy,control,late_17Gy,GSM6499597
+GSE211713,GSM6499609,late_17Gy,control_vs_late_17Gy,control,late_17Gy,GSM6499609
+GSE211713,GSM6499610,late_17Gy,control_vs_late_17Gy,control,late_17Gy,GSM6499610
+GSE211713,GSM6499611,late_17Gy,control_vs_late_17Gy,control,late_17Gy,GSM6499611
+GSE211713,GSM6499612,late_17Gy,control_vs_late_17Gy,control,late_17Gy,GSM6499612

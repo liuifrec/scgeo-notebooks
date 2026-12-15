@@ -165,3 +165,7 @@ For a workflow question or reproducibility issue, open an
 [issue](https://github.com/liuifrec/scgeo-notebooks/issues) with the notebook,
 repository commits, environment, and relevant error or output. Package API
 questions belong in the [ScGeo package issue tracker](https://github.com/liuifrec/scgeo/issues).
+
+## Regulatory programs and candidate communication
+
+The [nine-mouse GSE211713 application](notebooks/applications/regulatory_communication/README.md) connects sample-aware state geometry, supplied receiver marker programs and optional CellPhoneDB results. It includes explicit sample/contrast identities, orthology and required-subunit audits, missingness, source tables and an executable notebook. This is a new analysis; the historical manuscript outputs remain separately identified.
