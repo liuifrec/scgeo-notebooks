@@ -4,23 +4,38 @@ name: Regulatory and communication application
   pull_request:
     paths:
       - "scripts/*gse211713_communication*.py"
+      - "scripts/regulatory_communication/**"
+      - "scripts/validate_regcomm_reconciliation.py"
+      - "tests/test_regulatory_communication.py"
+      - "RECONCILIATION.md"
       - "tests/test_*gse211713_communication*.py"
       - "configs/gse211713_regulatory_communication_v1.json"
       - "environment/gse211713_communication_requirements.txt"
       - "notebooks/applications/regulatory_communication/**"
       - "notebooks/applications/results/gse211713/communication/**"
+      - "notebooks/applications/results/gse211713/communication_reconciliation_v2/**"
       - ".github/workflows/regulatory-communication.yml"
   push:
     branches: [main]
     paths:
       - "scripts/*gse211713_communication*.py"
+      - "scripts/regulatory_communication/**"
+      - "scripts/validate_regcomm_reconciliation.py"
+      - "tests/test_regulatory_communication.py"
+      - "RECONCILIATION.md"
       - "tests/test_*gse211713_communication*.py"
       - "configs/gse211713_regulatory_communication_v1.json"
       - "environment/gse211713_communication_requirements.txt"
       - "notebooks/applications/regulatory_communication/**"
       - "notebooks/applications/results/gse211713/communication/**"
+      - "notebooks/applications/results/gse211713/communication_reconciliation_v2/**"
       - ".github/workflows/regulatory-communication.yml"
   workflow_dispatch:
+    inputs:
+      core_ref:
+        description: "Published reviewed integrated scgeo commit (full SHA); never an unpublished local pin"
+        required: true
+        type: string
 
 permissions:
   contents: read
@@ -33,18 +48,26 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
+          fetch-depth: 0
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: "3.12"
-      - name: Install reviewed API source and optional application dependencies
+      - name: Require an explicitly published reviewed core revision
+        env:
+          CORE_REF: ${{ inputs.core_ref || vars.SCGEO_RECONCILIATION_CORE_REF }}
         run: |
-          python -m pip install "scgeo @ git+https://github.com/liuifrec/scgeo.git@69fbbd47e53b8171cba6255a9c67f2c123edd11a" -r environment/gse211713_communication_requirements.txt pytest
+          if [[ ! "$CORE_REF" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "Publish the locally reviewed core only after approval, then supply its full SHA. No old-PR fallback is allowed."
+            exit 1
+          fi
+          python -m pip install "scgeo @ git+https://github.com/liuifrec/scgeo.git@$CORE_REF" -r environment/gse211713_communication_requirements.txt pytest
+          python -c "import scgeo as sg; assert callable(sg.get.cellphonedb); assert callable(sg.get.cellphonedb_results); assert callable(sg.get.communication_evidence)"
       - name: Check sample identity, molecular support, summaries and execution
         env:
           OPENBLAS_NUM_THREADS: "1"
           OMP_NUM_THREADS: "1"
           MPLBACKEND: Agg
-        run: python -m pytest -q tests/test_*gse211713_communication*.py
+        run: python -m pytest -q tests/test_*gse211713_communication*.py tests/test_regulatory_communication.py
       - name: Verify completed public evidence and source hashes
         run: |
-          python scripts/snapshot_gse211713_communication.py --validate-only --destination notebooks/applications/results/gse211713/communication
+          python scripts/validate_regcomm_reconciliation.py

@@ -9,6 +9,8 @@ from __future__ import annotations
 import hashlib
 import importlib.metadata
 import json
+import os
+import runpy
 import subprocess
 from copy import deepcopy
 from pathlib import Path
@@ -383,10 +385,10 @@ def plot_results(output, effects, programs, candidates, contrasts):
             f = candidates[(candidates.id_cp_interaction == r.id_cp_interaction)
                            & (candidates.sender == r.sender)].set_index('sample_id')
             matrix.append(f.mean_for_condition_summary.reindex(sample_order).to_numpy(float))
-            labels.append(f'{r.sender} → stromal | {r.interacting_pair}')
+            labels.append(f'Sender: {r.sender} → receiver: stromal\nLigand: {r.ligand_partner} → receptor: {r.receptor_partner}')
             rows.append(f.reset_index())
         save_table(pd.concat(rows, ignore_index=True), output, 'displayed_candidate_samples.csv')
-        fig, ax = plt.subplots(figsize=(11.8, max(3.8, .48 * len(labels) + 1.6)), layout='constrained')
+        fig, ax = plt.subplots(figsize=(15, max(4.5, .72 * len(labels) + 1.8)), layout='constrained')
         im = ax.imshow(np.asarray(matrix), cmap='viridis', aspect='auto')
         ax.set(yticks=range(len(labels)), yticklabels=labels, xticks=range(len(sample_order)),
                xticklabels=[s[-3:] for s in sample_order],
@@ -408,6 +410,12 @@ def run_application(data_dir, output_dir):
         raise FileNotFoundError(f'Run gse211713_communication_data.py first: {path}')
     input_receipt = validate_prepared_input(data_dir)
     library_source = library_source_provenance()
+    if os.environ.get("SCGEO_SOURCE_ROOT"):
+        verifier = runpy.run_path(str(Path(os.environ["SCGEO_SOURCE_ROOT"]) / "scripts/deployment_preflight.py"))["environment_report"]
+        verification = verifier(expected_commit=os.environ["SCGEO_EXPECTED_COMMIT"], source_root=os.environ["SCGEO_SOURCE_ROOT"])
+        json_write(output / "environment_verification.json", verification)
+        if not verification["ok"]:
+            raise ValueError("Exact installed core identity verification failed")
     a = ad.read_h5ad(path)
     preparation = a.uns.get('regulatory_communication_preparation', {})
     if (preparation.get('config_sha256') != input_receipt['config_sha256']

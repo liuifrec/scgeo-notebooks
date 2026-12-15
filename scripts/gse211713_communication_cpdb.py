@@ -203,6 +203,8 @@ def _database_model(database, orthology, features):
             "partner_a": f"{'complex' if a.is_complex else 'simple'}:{a['name']}",
             "partner_b": f"{'complex' if b.is_complex else 'simple'}:{b['name']}",
             "gene_a": a_gene, "gene_b": b_gene, "secreted": bool(a.secreted or b.secreted),
+            "secreted_a": bool(a.secreted), "secreted_b": bool(b.secreted),
+            "transmembrane_a": a.get("transmembrane", None), "transmembrane_b": b.get("transmembrane", None),
             "receptor_a": bool(a.receptor), "receptor_b": bool(b.receptor),
             "annotation_strategy": str(interaction.annotation_strategy),
             "is_integrin": bool(a.integrin or b.integrin), "directionality": "Ligand-Receptor",
@@ -367,6 +369,15 @@ def _sample_candidates(model, raw, sample, coverage, expression, method_version,
     result["direction_status"], result["direction_basis"] = "a_to_b", "cpdb_directionality"
     result["sender"], result["receiver"] = result["cell_type_a"], result["cell_type_b"]
     result["sender_partner"], result["receiver_partner"] = result["partner_a"], result["partner_b"]
+    result["ligand_partner"], result["receptor_partner"] = result["partner_a"], result["partner_b"]
+    result["donor_id"] = getattr(sample, "donor_id", sample.sample_id)
+    result["pool_id"] = getattr(sample, "pool_id", None)
+    result["population_pair_type"] = np.where(result.sender.eq(result.receiver), "same-population", "between-populations")
+    result["directionality_source"] = "interaction_catalog"
+    for side, role in (("a", "ligand"), ("b", "receptor")):
+        for field in ("secreted", "transmembrane"):
+            if f"{field}_{side}" in result:
+                result[f"{role}_{field}"] = result[f"{field}_{side}"]
     result["pvalue"], result["significant_mean"], result["interaction_score"] = np.nan, np.nan, np.nan
     if raw.empty:
         result["cpdb_raw_mean"] = np.nan
@@ -380,6 +391,9 @@ def _sample_candidates(model, raw, sample, coverage, expression, method_version,
         for column in set(_META) - {"id_cp_interaction"}:
             if not all(_same(a, b) for a, b in zip(result.loc[returned, column], matched.loc[returned, column])):
                 raise ValueError(f"Native CellPhoneDB changed candidate molecular identity in {column}")
+        for field in ("sender", "receiver", "sender_partner", "receiver_partner", "direction_status"):
+            if field in matched and not result.loc[returned, field].eq(matched.loc[returned, field]).all():
+                raise ValueError("Canonical import molecular/cellular roles differ from planned roles: " + field)
         result["cpdb_raw_mean"] = matched["mean"].to_numpy()
     result["cpdb_result_status"] = np.where(returned, "returned", "not_returned")
     result["native_run_status"] = native_status
@@ -404,14 +418,19 @@ def _sample_candidates(model, raw, sample, coverage, expression, method_version,
     result["mean_for_condition_summary"] = result["cpdb_raw_mean"].where(supported & returned)
     # The numerical quantity used as evidence has passed the predeclared RNA
     # coverage screen. The unfiltered native quantity remains separate above.
-    result["mean"] = result["mean_for_condition_summary"]
-    result["mean_status"] = np.where(result["mean"].notna(), "supported_reported", "unavailable")
+    result["mean"] = result["cpdb_raw_mean"]  # canonical upstream quantity, never overwritten by coverage
+    result["estimate"] = result["mean_for_condition_summary"]
+    result["interaction_eligible"] = result["estimate"].notna()
+    result["mean_status"] = np.where(result["mean"].notna(), "reported", "unavailable")
     result["communication_evidence_status"] = "mouse_RNA_orthology_translated_human_interaction_prior"
     result["mean_support_rule"] = "both populations >=30 cells; every required mapped subunit fraction >0.10; native mean returned"
     for side, states in (("a", result["cell_type_a"]), ("b", result["cell_type_b"])):
         result[f"n_cells_{side}"] = states.map(coverage["n_cells"]).astype(int)
         result[f"population_status_{side}"] = states.map(coverage["measurement_status"])
         result[f"population_analysis_status_{side}"] = states.map(coverage["analysis_status"])
+    for side, role in (("a", "sender"), ("b", "receiver")):
+        result[f"{role}_n_cells"] = result[f"n_cells_{side}"]
+        result[f"{role}_population_status"] = result[f"population_status_{side}"]
     absent = result["n_cells_a"].eq(0) | result["n_cells_b"].eq(0)
     insufficient = result["n_cells_a"].lt(MIN_CELLS) | result["n_cells_b"].lt(MIN_CELLS)
     result["coverage_status"] = np.select([absent, insufficient], ["population_absent", "insufficient_cells"], default="observed")
@@ -462,6 +481,9 @@ def _condition_contrasts(candidates, roster):
             "bootstrap_seed": BOOTSTRAP_SEED, "bootstrap_unit": "independent_mouse",
             "summary_quantity": "coverage_screened_native_partner_expression_mean",
             "condition_pvalue_computed": False,
+            "eligible_control_samples": ";".join(block.loc[block.condition.eq(groups[0]) & block.mean_for_condition_summary.notna(), "sample_id"].sort_values()),
+            "eligible_late_samples": ";".join(block.loc[block.condition.eq(groups[1]) & block.mean_for_condition_summary.notna(), "sample_id"].sort_values()),
+            **{k: block[k].iloc[0] for k in ("ligand_partner", "receptor_partner", "direction_status", "direction_basis", "population_pair_type") if k in block},
             "interpretation": "descriptive candidate expression difference conditional on subunit support; no causal signaling inference"}
         if n0 >= 3 and n1 >= 3:
             # Identical fixed draws for candidates with identical retained sample
@@ -551,7 +573,10 @@ def run_cellphonedb(adata, roster, coverage, data_dir: Path, output: Path):
                 native_status = "completed"
             wide.to_csv(sample_out / "native_means.tsv", sep="\t", index=False)
             imported = sg.get.cellphonedb_results(
-                wide, source_id=sample.source_id, sample_id=sample.sample_id, condition=sample.condition,
+                wide[wide.id_cp_interaction.isin(model["universe"].id_cp_interaction)],
+                interaction_catalog=model["universe"],
+                source_id=sample.source_id, sample_id=sample.sample_id, condition=sample.condition,
+                donor_id=getattr(sample, "donor_id", sample.sample_id),
                 method="analysis", method_version=method_version, database_version=DATABASE_VERSION,
                 normalization=NORMALIZATION, expression_threshold=EXPRESSION_THRESHOLD,
                 population_coverage=cov.reset_index().rename(columns={"state": "cell_type"})[

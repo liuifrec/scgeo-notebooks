@@ -1,0 +1,332 @@
+{
+  "schema_version": "scgeo.plot_export.v1",
+  "software": {
+    "scgeo": "0.2.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "plot": {
+    "plot": "shift_curves",
+    "state": "GSE96583::CD14+ Monocytes",
+    "state_status": "ok",
+    "shift_direction_available": true,
+    "explanation_key": "explain_shift",
+    "analysis_rep": "X_pca30",
+    "display_basis": null,
+    "layer": null,
+    "panels": [
+      "curve"
+    ],
+    "sample_key": "donor_id",
+    "bandwidth_fraction": 0.18,
+    "bandwidth": 6.417389769765822,
+    "grid_size": 80,
+    "min_cells_per_sample": 5,
+    "sample_weighting": "equal among locally supported samples",
+    "uncertainty": "sample_range",
+    "interval_is_confidence_interval": false,
+    "coordinate_interpretation": "frozen geometric projection; not time or a trajectory",
+    "coordinate_key": null,
+    "coordinate_source": "stored_shift_score",
+    "curve_coordinate_available": true,
+    "sample_roster_source": "full supplied AnnData observations in the declared contrast",
+    "distribution_summary": "one observed median and within-sample cell IQR per sample; no confidence interval",
+    "max_points": 3000,
+    "n_drawn_cells": 3000,
+    "show_samples": true,
+    "condition_colors": {
+      "ctrl": "#b85670",
+      "stim": "#414dae"
+    },
+    "point_color": "label",
+    "smoothing": "compact tricube kernel mean without extrapolation",
+    "dataset": "GSE96583",
+    "contrast": "IFN-beta minus control",
+    "sample_design": "eight paired donor strata; shared condition pools",
+    "inference": "descriptive conditional donor bootstrap; no treatment significance claim"
+  },
+  "warnings": [
+    "Geometric shift coordinates are expression-derived; association and attribution are descriptive, not causal."
+  ],
+  "export": {
+    "formats": [
+      "png",
+      "svg",
+      "pdf"
+    ],
+    "dpi": 300.0,
+    "transparent": false,
+    "bbox_inches": null,
+    "panel_labels": {},
+    "canvas_mm": [
+      203.2,
+      190.5
+    ]
+  },
+  "style": {
+    "font.family": [
+      "sans-serif"
+    ],
+    "font.size": 10.0,
+    "axes.titlesize": "large",
+    "axes.labelsize": "medium",
+    "xtick.labelsize": "medium",
+    "ytick.labelsize": "medium",
+    "legend.fontsize": "medium",
+    "pdf.fonttype": 42,
+    "svg.fonttype": "none"
+  },
+  "figures": {
+    "png": {
+      "file": "native_shift_curves.png",
+      "sha256": "697c8a4e9853d82832534cb3ee1a48ed544233706a3dddef1adf7970b4ef7b51"
+    },
+    "svg": {
+      "file": "native_shift_curves.svg",
+      "sha256": "15dd41f2deb658e60b9a17aafd1408d52e3c8cd4898b9bddb51b28ebee13f359"
+    },
+    "pdf": {
+      "file": "native_shift_curves.pdf",
+      "sha256": "5884b408ce0caf3d73f34df3fc174dda157e397fa3e77fbb9c6902b8510c77f9"
+    }
+  },
+  "tables": {
+    "cells": {
+      "file": "native_shift_curves_cells.csv",
+      "rows": 11394,
+      "columns": [
+        "obs_position",
+        "obs_name",
+        "state",
+        "condition",
+        "sample",
+        "shift_score",
+        "eligible",
+        "curve_coordinate",
+        "coordinate_source",
+        "displayed",
+        "feature",
+        "expression",
+        "contribution"
+      ],
+      "dtypes": [
+        "int64",
+        "object",
+        "object",
+        "object",
+        "object",
+        "float64",
+        "bool",
+        "float64",
+        "object",
+        "bool",
+        "object",
+        "float64",
+        "float64"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "68f2a627d3269144074406ddcdfec8c66f55d06b00648e4a1c67800a65dd38a7"
+    },
+    "curves": {
+      "file": "native_shift_curves_curves.csv",
+      "rows": 320,
+      "columns": [
+        "state",
+        "feature",
+        "condition",
+        "shift_score",
+        "expression",
+        "lower",
+        "upper",
+        "n_samples",
+        "n_smoothing_units",
+        "n_cells",
+        "support",
+        "curve_coordinate",
+        "coordinate_source"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "float64",
+        "float64",
+        "float64",
+        "float64",
+        "int64",
+        "int64",
+        "int64",
+        "object",
+        "float64",
+        "object"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "1f96ccde46fe32d2c6dcff90b61332f2c9be581334c1dd831691a0f1734ddd6e"
+    },
+    "sample_curves": {
+      "file": "native_shift_curves_sample_curves.csv",
+      "rows": 2560,
+      "columns": [
+        "state",
+        "feature",
+        "condition",
+        "sample",
+        "shift_score",
+        "expression",
+        "n_cells",
+        "supported",
+        "curve_coordinate",
+        "coordinate_source"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "object",
+        "float64",
+        "float64",
+        "int64",
+        "bool",
+        "float64",
+        "object"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "8f56abdac0bd30a1657e545ef17ead5c1b35181328c522a0063760821c90e87d"
+    },
+    "features": {
+      "file": "native_shift_curves_features.csv",
+      "rows": 2,
+      "columns": [
+        "feature",
+        "name",
+        "kind",
+        "n_members",
+        "n_attributed_members",
+        "expression_summary",
+        "contribution_summary"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "int64",
+        "int64",
+        "object",
+        "object"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "994622b075ee55da347e31386308961726322002ed7586d7c0831852f3524119"
+    },
+    "coverage": {
+      "file": "native_shift_curves_coverage.csv",
+      "rows": 16,
+      "columns": [
+        "state",
+        "condition",
+        "sample",
+        "n_cells",
+        "n_coordinate_cells",
+        "sample_in_roster",
+        "biological_sample",
+        "status"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "int64",
+        "int64",
+        "bool",
+        "bool",
+        "object"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "872c32f24dbbd5c14afb69478a31399dbc565b590d2bb1ccb524fd1fe69209c0"
+    },
+    "sample_expression": {
+      "file": "native_shift_curves_sample_expression.csv",
+      "rows": 32,
+      "columns": [
+        "state",
+        "feature",
+        "condition",
+        "sample",
+        "n_cells",
+        "n_coordinate_cells",
+        "sample_in_roster",
+        "biological_sample",
+        "status",
+        "mean",
+        "median",
+        "q25",
+        "q75"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "object",
+        "int64",
+        "int64",
+        "bool",
+        "bool",
+        "object",
+        "float64",
+        "float64",
+        "float64",
+        "float64"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "2824c295f1bed697b9064c495414991c83121fe4242712e37b6ae7d4c036524e"
+    },
+    "panel_status": {
+      "file": "native_shift_curves_panel_status.csv",
+      "rows": 2,
+      "columns": [
+        "state",
+        "feature",
+        "panel",
+        "status",
+        "reason"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "object",
+        "object"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "f7bb47694b8daee0c380618c96a063cec9e29d392961da813ba58b91d962d84f"
+    }
+  }
+}

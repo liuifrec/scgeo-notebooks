@@ -1,0 +1,155 @@
+{
+  "schema_version": "scgeo.plot_export.v1",
+  "software": {
+    "scgeo": "0.2.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "plot": {
+    "dataset": "GSE96583",
+    "ranking": "complete-pair count, stimulated mean, stable IDs",
+    "method": "CellPhoneDB 5.0.1 method1; database5.0.0; log1p(CP10k)",
+    "uncertainty_table": "communication_summary.csv.gz; paired descriptive bootstrap",
+    "limits": "Shared condition pools; RNA compatibility does not establish signaling."
+  },
+  "warnings": [],
+  "export": {
+    "formats": [
+      "png",
+      "svg",
+      "pdf"
+    ],
+    "dpi": 300.0,
+    "transparent": false,
+    "bbox_inches": null,
+    "panel_labels": {},
+    "canvas_mm": [
+      330.2,
+      116.83999999999999
+    ]
+  },
+  "style": {
+    "font.family": [
+      "sans-serif"
+    ],
+    "font.size": 10.0,
+    "axes.titlesize": "large",
+    "axes.labelsize": "medium",
+    "xtick.labelsize": "medium",
+    "ytick.labelsize": "medium",
+    "legend.fontsize": "medium",
+    "pdf.fonttype": 42,
+    "svg.fonttype": "none"
+  },
+  "figures": {
+    "png": {
+      "file": "candidate_communication.png",
+      "sha256": "cb5f54666326099940d767de4ace99297cfcc4c4ee8fc3918a20bcda1b40b8a2"
+    },
+    "svg": {
+      "file": "candidate_communication.svg",
+      "sha256": "1e7a0cffd2f6e8800c9724d444bf81a3a259dd8c699fee4650b94c116b34c013"
+    },
+    "pdf": {
+      "file": "candidate_communication.pdf",
+      "sha256": "5119d9f17b7481f05569d0ce1ca11931ac5fde8eb96290d889bd0631fbbbf918"
+    }
+  },
+  "tables": {
+    "data": {
+      "file": "candidate_communication_data.csv",
+      "rows": 8,
+      "columns": [
+        "id_cp_interaction",
+        "sender_state_id",
+        "receiver_state_id",
+        "n_pairs",
+        "n_roster_donors",
+        "excluded_donors",
+        "status",
+        "mean_ctrl",
+        "mean_stim",
+        "paired_delta",
+        "ci_low",
+        "ci_high",
+        "positive_pairs",
+        "negative_pairs",
+        "zero_pairs",
+        "dataset_id",
+        "contrast",
+        "ligand",
+        "receptor",
+        "ligand_subunits",
+        "receptor_subunits",
+        "database_source",
+        "database_classification",
+        "sender_partner_secreted",
+        "sender_partner_transmembrane",
+        "direction_basis",
+        "interaction_label",
+        "required_receiver_subunits",
+        "minimum_measured_receiver_subunits",
+        "minimum_supported_receiver_subunits",
+        "minimum_sender_cells",
+        "minimum_receiver_cells",
+        "sample_support_statuses",
+        "communication_evidence",
+        "condition_inference",
+        "method",
+        "database",
+        "pvalue_meaning",
+        "normalization",
+        "display_rank"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "int64",
+        "int64",
+        "object",
+        "object",
+        "float64",
+        "float64",
+        "float64",
+        "float64",
+        "float64",
+        "int64",
+        "int64",
+        "int64",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "bool",
+        "bool",
+        "object",
+        "object",
+        "int64",
+        "int64",
+        "int64",
+        "int64",
+        "int64",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "float64"
+      ],
+      "index_included": true,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "292f3eae988bc56fce98abf03f35fbca100efdf02a40730d3107f26d6439c764"
+    }
+  }
+}

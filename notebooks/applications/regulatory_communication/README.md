@@ -1,3 +1,12 @@
+# Shared regulatory/communication applications
+
+See the [local reconciliation guide](../../../RECONCILIATION.md) for both applications, shared contracts, exact local-wheel installation and limitations.
+
+- [GSE96583 paired biological donors](gse96583/application.ipynb)
+- [GSE211713 independent mice](01_gse211713_regulatory_communication.ipynb)
+
+The original mouse application guide follows as historical context. Its published core pin identifies the original run, not the local reconciled candidate.
+
 # Regulatory programs and candidate communication
 
 This application links observed cell-state geometry, supplied receiver programs,

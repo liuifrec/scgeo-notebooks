@@ -1,0 +1,124 @@
+{
+  "schema_version": "scgeo.plot_export.v1",
+  "software": {
+    "scgeo": "0.2.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "plot": {
+    "dataset": "GSE96583",
+    "contrast": "IFN-beta minus control",
+    "sample_design": "eight paired donor strata; shared condition pools",
+    "inference": "descriptive conditional donor bootstrap; no treatment significance claim"
+  },
+  "warnings": [],
+  "export": {
+    "formats": [
+      "png",
+      "svg",
+      "pdf"
+    ],
+    "dpi": 300.0,
+    "transparent": false,
+    "bbox_inches": null,
+    "panel_labels": {},
+    "canvas_mm": [
+      266.7,
+      106.67999999999999
+    ]
+  },
+  "style": {
+    "font.family": [
+      "sans-serif"
+    ],
+    "font.size": 10.0,
+    "axes.titlesize": "large",
+    "axes.labelsize": "medium",
+    "xtick.labelsize": "medium",
+    "ytick.labelsize": "medium",
+    "legend.fontsize": "medium",
+    "pdf.fonttype": 42,
+    "svg.fonttype": "none"
+  },
+  "figures": {
+    "png": {
+      "file": "state_geometry.png",
+      "sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33"
+    },
+    "svg": {
+      "file": "state_geometry.svg",
+      "sha256": "ec8f4e931e38125080f8fb09cd1e73fe9d335444f73019b9454ab1175fb66b02"
+    },
+    "pdf": {
+      "file": "state_geometry.pdf",
+      "sha256": "50f4183910f317aa89a26da2ac3f08493af52e8596f6d2a08d849d321fecfaa7"
+    }
+  },
+  "tables": {
+    "centers": {
+      "file": "state_geometry_centers.csv",
+      "rows": 32,
+      "columns": [
+        "state",
+        "sample",
+        "condition",
+        "PC1",
+        "PC2"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "float64",
+        "float64"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "46f11b12265c479f65f074204a858227d5537a888bccd59a1ae1b51405ba9cda"
+    },
+    "effects_30pc": {
+      "file": "state_geometry_effects_30pc.csv",
+      "rows": 2,
+      "columns": [
+        "dataset_id",
+        "state_id",
+        "contrast",
+        "geometric_effect",
+        "geometry_ci_low",
+        "geometry_ci_high",
+        "n_pairs",
+        "normalized_effect",
+        "n_cells_ctrl",
+        "n_cells_stim",
+        "minimum_sample_cells",
+        "representation",
+        "interval_scope"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "float64",
+        "float64",
+        "float64",
+        "int64",
+        "float64",
+        "int64",
+        "int64",
+        "int64",
+        "object",
+        "object"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "a56c6e32903963aceb0d900a7189befc28b393387557d3253a5ec6692cd2a5bf"
+    }
+  }
+}
