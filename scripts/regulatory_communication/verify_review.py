@@ -84,6 +84,8 @@ def verify(out, review=None):
         shutil.copy2(out / "application.executed.ipynb", review / "application.executed.ipynb")
         shutil.copy2(ROOT / "notebooks/applications/regulatory_communication/gse96583/application.ipynb", review / "source.ipynb")
         shutil.copy2(out / "native_reuse_receipt.json", review / "native_reuse_receipt.json") if (out / "native_reuse_receipt.json").exists() else None
+        if (out / "execution_receipt.json").exists():
+            shutil.copy2(out / "execution_receipt.json", review / "execution_receipt.json")
         inventory = {str(p.relative_to(review)): {"sha256": digest(p), "bytes": p.stat().st_size}
                      for p in sorted(review.rglob("*")) if p.is_file() and p.name != "review_manifest.json"}
         json_write(review / "review_manifest.json", {"kind": "compact subset of executed public application",

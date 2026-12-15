@@ -63,7 +63,8 @@ def compare(historical, previous, corrected, output):
         np.sign(contrasts.difference_historical) != np.sign(contrasts.difference_new))
     contrasts.to_csv(output / 'mouse_contrast_comparison.csv.gz', index=False)
     displayed_old, displayed_new = [read(p, 'displayed_candidates.csv') for p in (historical, corrected)]
-    display = displayed_old[PAIR + ['interacting_pair']].merge(displayed_new[PAIR], on=PAIR, how='outer', indicator=True)
+    display = displayed_old[PAIR + ['interacting_pair']].merge(displayed_new[PAIR + ['interacting_pair']],
+        on=PAIR, how='outer', indicator=True, suffixes=('_historical', '_new'))
     display.to_csv(output / 'mouse_displayed_comparison.csv', index=False)
 
     before, after = [read(p, 'communication_candidate_samples.csv.gz') for p in (previous, corrected)]
@@ -104,6 +105,10 @@ def compare(historical, previous, corrected, output):
                                                ['n_cells_historical', 'n_cells_new']].sum().to_dict(),
         'eligible_contrasts': [int(old.status.eq('descriptive').sum()), int(new.status.eq('descriptive').sum())],
         'complete_contrasts': [int(complete_old.sum()), int(complete_new.sum())],
+        'historically_complete_still_complete': int((contrasts.n_control_historical.eq(5) & contrasts.n_late_historical.eq(4)
+                                                   & contrasts.n_control_new.eq(5) & contrasts.n_late_new.eq(4)).sum()),
+        'high_confidence_stromal_cells': [json.loads((p / 'receiver_specificity_audit.json').read_text())['high_confidence_cells']
+                                          for p in (historical, corrected)],
         'same_contrast_keys': len(contrasts), 'jointly_eligible': int(shared.sum()),
         'lost_eligibility': int((contrasts.eligible_historical & ~contrasts.eligible_new).sum()),
         'gained_eligibility': int((~contrasts.eligible_historical & contrasts.eligible_new).sum()),
