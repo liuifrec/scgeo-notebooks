@@ -13,7 +13,7 @@ Start with [the pre-analysis specification](SPECIFICATION.md), including the
 documented correction to treatment/pooling order from the original Methods.
 The [source notebook](application.ipynb) executes the workflow; its outputs and
 execution counts are intentionally empty. The implementation is
-[application.py](../../../scripts/regulatory_communication/application.py).
+[application.py](../../../../scripts/regulatory_communication/application.py).
 The [input manifest](inputs/inputs.json) pins every downloaded input by SHA256.
 
 ## Selection and reuse

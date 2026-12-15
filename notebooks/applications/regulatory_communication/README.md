@@ -26,7 +26,7 @@ not claim a new discovery merely by reanalyzing these interactions.
 - [Preparation implementation](../../../scripts/gse211713_communication_data.py)
 - [Geometry and integration implementation](../../../scripts/gse211713_communication_analysis.py)
 - [Optional upstream CellPhoneDB implementation](../../../scripts/gse211713_communication_cpdb.py)
-- [scGeo evidence API guide](https://github.com/liuifrec/scgeo/blob/feature/regulatory-communication-20261215/docs/COMMUNICATION.md)
+- [scGeo evidence API guide](https://github.com/liuifrec/scgeo/blob/69fbbd47e53b8171cba6255a9c67f2c123edd11a/docs/COMMUNICATION.md)
 - [Executed result and selected source tables](../results/gse211713/communication/README.md)
 
 ## Design and evidence definitions

@@ -3,9 +3,13 @@
 This branch integrates the existing GSE96583 paired-donor and GSE211713
 independent-mouse applications. It introduces no dataset, regulatory inference
 method, communication execution wrapper in scGeo, or statistical estimand.
-The core is frozen locally at `e545b47d5e509be1886acac6e17b292111f09027`.
+The core is frozen locally at `ec71b9a613e821528757338c77da1b4d76b4bb83`.
 It is **unpublished**: use the supplied local wheel/bundle, not a GitHub install pin.
 Neither reconciliation branch has remote CI or publication approval.
+The [reconciliation report](RECONCILIATION_REPORT.md) records decisions, numerical
+changes, validation and the unresolved mouse reproduction difference. The final
+core documentation-only head is `419757b7504d9cffaeb9530e2a8cbdd90dda9e32`;
+package sources are identical to the frozen execution core above.
 
 ## Entry points and preserved historical results
 
@@ -14,12 +18,12 @@ Neither reconciliation branch has remote CI or publication approval.
   Eight paired biological donors, sixteen donor-condition aliquots. Sender means
   ligand-expressing population; receiver means receptor-expressing population.
   Historical results and review files remain in the `gse96583` subdirectory;
-  corrected downstream execution is versioned separately under `review_v2`.
+  corrected downstream execution is versioned separately under `review_final`.
 - [GSE211713 source notebook](notebooks/applications/regulatory_communication/01_gse211713_regulatory_communication.ipynb),
   [specification](configs/gse211713_regulatory_communication_v1.json).
   Nine independent mice (five control, four late), strict one-to-one orthology.
   Published primary and post-hoc results in `results/gse211713/communication`
-  remain unchanged. Reproduction outputs are separate under `communication_reconciliation_v2`.
+  remain unchanged. Reproduction outputs are separate under `communication_reconciliation_final`.
 
 ## Core contract and keys
 
@@ -69,28 +73,65 @@ limitations, and post-hoc sensitivity labels remain in force.
 
 ## Reproduction and a separate JupyterHub kernel
 
-Use the review bundle to obtain both local branches and verify the wheel SHA-256
-against `package_identity.json`. In the commands below, `CORE` is the local core
-checkout, `APPS` this checkout, and `REVIEW` the unpacked review directory. These
-commands create new environments only; they do not replace an existing kernel.
+Transfer the review ZIP and the two adjacent local Git bundles to the server
+only when deployment is authorized. The bundles preserve the local commits; they
+are separate from the compact ZIP. No unpublished commit is installed from GitHub.
+In the commands below, `REVIEW` is the unpacked review directory and `BUNDLES`
+contains `scgeo-reconciliation.bundle` and `notebooks-reconciliation.bundle`.
+Use new checkout paths; Git clones fail if a destination is already populated.
 
 ```bash
+set -euo pipefail
+REVIEW=/absolute/path/to/unpacked/scgeo-regcomm-review
+BUNDLES=/absolute/path/to/transferred/local-bundles
+CORE=/absolute/path/to/new/scgeo-regcomm-core
+APPS=/absolute/path/to/new/scgeo-regcomm-notebooks
+git clone https://github.com/liuifrec/scgeo.git "$CORE"
+git -C "$CORE" fetch "$BUNDLES/scgeo-reconciliation.bundle" refs/heads/reconcile/regulatory-communication-20261215
+git -C "$CORE" switch --detach ec71b9a613e821528757338c77da1b4d76b4bb83
+git clone https://github.com/liuifrec/scgeo-notebooks.git "$APPS"
+git -C "$APPS" fetch "$BUNDLES/notebooks-reconciliation.bundle" refs/heads/reconcile/regulatory-communication-20261215
+git -C "$APPS" switch --detach FETCH_HEAD
+cd "$REVIEW"
+sha256sum -c dist/SHA256SUMS
+```
+
+The bundles are incremental over reviewed public heads `69fbbd47...` (core) and
+`48a05f4e...` (notebooks), available in the cloned repositories. Their complete
+hashes and bundle checksums are in `delivery_receipt.json`. The source commit
+reported by a new application execution will be the checked-out review commit;
+scientific source files are unchanged from the recorded `f0aab763...` execution.
+For this workstation, the already isolated exact core is
+`reconciliation_v2/core_execution_source`, and applications are in
+`reconciliation_v2/notebooks`; cloning is unnecessary to use those copies.
+
+The following commands create separate environments and explicitly reject an
+existing environment path or kernelspec name. Dependency locks describe the
+tested Linux environments; a different platform still needs its own validation.
+
+```bash
+set -euo pipefail
+test ! -e "$HOME/venvs/scgeo-regcomm-kang-v2"
 python3.11 -m venv "$HOME/venvs/scgeo-regcomm-kang-v2"
 PY="$HOME/venvs/scgeo-regcomm-kang-v2/bin/python"
-"$PY" -m pip install -r "$APPS/notebooks/applications/regulatory_communication/gse96583/requirements-lock.txt"
+"$PY" -m pip install -r "$APPS/environment/regcomm_reconciled_py311.txt"
 "$PY" -m pip install --no-deps "$REVIEW/dist/scgeo-0.2.1-py3-none-any.whl"
-"$PY" "$CORE/scripts/deployment_preflight.py" --source-root "$CORE" --expected-commit e545b47d5e509be1886acac6e17b292111f09027 --output preflight-kang.json
+"$PY" "$CORE/scripts/deployment_preflight.py" --source-root "$CORE" --expected-commit ec71b9a613e821528757338c77da1b4d76b4bb83 --output preflight-kang.json
+"$PY" -c 'from jupyter_client.kernelspec import KernelSpecManager; assert "scgeo-regcomm-kang-v2" not in KernelSpecManager().find_kernel_specs(), "Choose a new kernel name"'
 "$PY" -m ipykernel install --user --name scgeo-regcomm-kang-v2 --display-name 'ScGeo reconciliation: paired RNA'
-"$PY" "$APPS/scripts/regulatory_communication/execute.py" --data-dir /path/to/public/kang-inputs --output-dir /path/to/new/kang-v2 --scgeo-source "$CORE" --expected-commit e545b47d5e509be1886acac6e17b292111f09027 --reuse-cpdb-from /path/to/verified/historical/kang-run
+"$PY" "$APPS/scripts/regulatory_communication/execute.py" --data-dir /path/to/public/kang-inputs --output-dir /path/to/new/kang-v2 --scgeo-source "$CORE" --expected-commit ec71b9a613e821528757338c77da1b4d76b4bb83 --reuse-cpdb-from /path/to/verified/historical/kang-run
 "$PY" "$APPS/scripts/regulatory_communication/verify_review.py" --output-dir /path/to/new/kang-v2 --review-dir /path/to/new/kang-review-v2
 
+test ! -e "$HOME/venvs/scgeo-regcomm-mouse-v2"
 python3.12 -m venv "$HOME/venvs/scgeo-regcomm-mouse-v2"
 PY="$HOME/venvs/scgeo-regcomm-mouse-v2/bin/python"
-"$PY" -m pip install -r "$APPS/environment/gse211713_communication_requirements.txt"
-"$PY" -m pip install "$REVIEW/dist/scgeo-0.2.1-py3-none-any.whl"
+"$PY" -m pip install -r "$APPS/environment/regcomm_reconciled_py312.txt"
+"$PY" -m pip install --no-deps "$REVIEW/dist/scgeo-0.2.1-py3-none-any.whl"
+"$PY" "$CORE/scripts/deployment_preflight.py" --source-root "$CORE" --expected-commit ec71b9a613e821528757338c77da1b4d76b4bb83 --output preflight-mouse.json
+"$PY" -c 'from jupyter_client.kernelspec import KernelSpecManager; assert "scgeo-regcomm-mouse-v2" not in KernelSpecManager().find_kernel_specs(), "Choose a new kernel name"'
 "$PY" -m ipykernel install --user --name scgeo-regcomm-mouse-v2 --display-name 'ScGeo reconciliation: independent mice'
 export SCGEO_SOURCE_ROOT="$CORE"
-export SCGEO_EXPECTED_COMMIT=e545b47d5e509be1886acac6e17b292111f09027
+export SCGEO_EXPECTED_COMMIT=ec71b9a613e821528757338c77da1b4d76b4bb83
 "$PY" "$APPS/scripts/gse211713_communication_data.py" --stage all --data-dir /path/to/new/mouse-inputs --workers 2
 "$PY" "$APPS/scripts/execute_gse211713_communication.py" --data-dir /path/to/new/mouse-inputs --output-dir /path/to/new/mouse-v2 --executed-notebook /path/to/new/mouse-v2/application.executed.ipynb
 ```
@@ -101,6 +142,14 @@ kernel and inspect `sys.executable`, `scgeo.__file__` and the preflight report.
 Use new output directories. Without verified historical Kang runs, omit the reuse
 argument to run all sixteen upstream jobs. Mouse native runs must be regenerated
 if the prepared input differs. Historical hashes must never be reassigned to a new run.
+
+To use the already retained exact new mouse matrix without repeating preparation,
+point `--data-dir` to a verified copy of `reconciliation_v2/mouse_inputs` and omit
+the preparation command. The expected prepared SHA-256 is
+`1ae7e9ee6d07b8775806a53529a4c20999f74388945345d0691ac643cf824227`.
+The full matrix and native run directories are deliberately outside the compact
+ZIP and remain locally available. Independent preparation may reproduce the
+documented doublet/QC difference; never trim cells or replace historical checksums.
 
 CI path filters cover both examples. Since the core candidate is local, the future
 remote job requires an explicitly published, reviewed core SHA via workflow input

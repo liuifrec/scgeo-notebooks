@@ -23,14 +23,14 @@ def notebook(source, executed):
 
 
 def validate():
-    kang = ROOT/'notebooks/applications/regulatory_communication/gse96583/review_v2'
+    kang = ROOT/'notebooks/applications/regulatory_communication/gse96583/review_final'
     manifest = json.loads((kang/'review_manifest.json').read_text())
     for name, entry in manifest['files'].items():
         assert digest(kang/name) == entry['sha256'], name
     assert notebook(kang/'source.ipynb', kang/'application.executed.ipynb') == 6
     sys.path.insert(0, str(ROOT/'scripts'))
     from snapshot_gse211713_communication import validate_snapshot
-    mouse = ROOT/'notebooks/applications/results/gse211713/communication_reconciliation_v2'
+    mouse = ROOT/'notebooks/applications/results/gse211713/communication_reconciliation_final'
     validate_snapshot(mouse)
     receipt = json.loads((mouse/'execution_receipt.json').read_text())
     executed = next(p for p in mouse.glob('*.ipynb') if digest(p)==receipt['executed_notebook_sha256'])
