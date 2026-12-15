@@ -7,7 +7,7 @@ name: Regulatory and communication application
       - "scripts/regulatory_communication/**"
       - "scripts/validate_regcomm_reconciliation.py"
       - "scripts/compare_regcomm_closeout.py"
-      - "tests/test_regulatory_communication.py"
+      - "tests/test_regulatory_communication*.py"
       - "RECONCILIATION*.md"
       - "scripts/inspect_mouse_reproduction.py"
       - "scripts/validate_published_mouse_replay.py"
@@ -28,7 +28,7 @@ name: Regulatory and communication application
       - "scripts/regulatory_communication/**"
       - "scripts/validate_regcomm_reconciliation.py"
       - "scripts/compare_regcomm_closeout.py"
-      - "tests/test_regulatory_communication.py"
+      - "tests/test_regulatory_communication*.py"
       - "RECONCILIATION*.md"
       - "scripts/inspect_mouse_reproduction.py"
       - "scripts/validate_published_mouse_replay.py"
@@ -79,7 +79,7 @@ jobs:
           OPENBLAS_NUM_THREADS: "1"
           OMP_NUM_THREADS: "1"
           MPLBACKEND: Agg
-        run: python -m pytest -q tests/test_*gse211713_communication*.py tests/test_regulatory_communication.py
+        run: python -m pytest -q tests/test_*gse211713_communication*.py tests/test_regulatory_communication*.py
       - name: Verify completed public evidence and source hashes
         run: |
           python scripts/validate_regcomm_reconciliation.py

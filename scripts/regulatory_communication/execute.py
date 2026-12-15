@@ -48,7 +48,8 @@ def main():
         "source_notebook_sha256": hashlib.sha256(notebook.read_bytes()).hexdigest(),
         "executor_sha256": hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
     receipt_path = out / "execution_receipt.json"
-    receipt_path.write_text(json.dumps(receipt, indent=2) + '\n')
+    # The notebook hashes its completed outputs. Keep the pending receipt in
+    # memory so that later completion cannot invalidate that artifact manifest.
     try:
         if args.engine == "inprocess":
             # Reuse the tested cell executor; study estimators remain separate.
