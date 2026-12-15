@@ -16,6 +16,7 @@ from pathlib import Path
 from datetime import datetime, timezone
 from unittest.mock import patch
 import traceback
+import subprocess
 
 import nbformat
 from nbclient import NotebookClient
@@ -121,6 +122,7 @@ def main():
     parser.add_argument('--executed-notebook', type=Path, required=True)
     parser.add_argument('--transport', choices=('tcp', 'ipc'), default='tcp')
     parser.add_argument('--engine', choices=('jupyter', 'inprocess'), default='jupyter')
+    parser.add_argument('--reuse-cpdb-from', type=Path, help='Hash- and matrix-verified retained native run; downstream analysis is reexecuted')
     args = parser.parse_args()
     output = args.output_dir.resolve()
     output.mkdir(parents=True, exist_ok=True)
@@ -128,6 +130,10 @@ def main():
     env.update(SCGEO_COMMUNICATION_DATA_DIR=str(args.data_dir.resolve()),
                SCGEO_COMMUNICATION_OUTPUT_DIR=str(args.output_dir.resolve()),
                MPLBACKEND='Agg', OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1')
+    if args.reuse_cpdb_from:
+        env['SCGEO_COMMUNICATION_REUSE_CPDB_FROM'] = str(args.reuse_cpdb_from.resolve())
+    else:
+        env.pop('SCGEO_COMMUNICATION_REUSE_CPDB_FROM', None)
     nb = nbformat.read(SOURCE, as_version=4)
     source_hash = digest(SOURCE)
     execution_inputs = sorted(set(
@@ -139,6 +145,7 @@ def main():
     nb.metadata['execution'] = {'engine': args.engine, 'python': sys.version,
                                 'kernel_transport': args.transport if args.engine == 'jupyter' else None}
     receipt = {'status': 'running', 'execution_engine': args.engine,
+               'application_source_commit': subprocess.check_output(['git', '-C', str(ROOT), 'rev-parse', 'HEAD'], text=True).strip(),
                'kernel_transport': args.transport if args.engine == 'jupyter' else None,
                'started_at_utc': datetime.now(timezone.utc).isoformat(),
                'source_notebook_sha256': source_hash, 'source_file_sha256': source_hashes}

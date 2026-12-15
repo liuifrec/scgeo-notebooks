@@ -8,6 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
 
 
 def digest(path):
@@ -18,7 +19,7 @@ def digest(path):
     return h.hexdigest()
 
 
-def validate_snapshot(destination):
+def validate_snapshot(destination, *, source_commit=None):
     import nbformat
     dest = Path(destination).resolve()
     manifest = json.loads((dest / 'snapshot_manifest.json').read_text())
@@ -40,8 +41,11 @@ def validate_snapshot(destination):
     if any(o.output_type == 'error' for c in cells for o in c.outputs):
         raise ValueError('Snapshot notebook contains an execution error')
     root = Path(__file__).resolve().parents[1]
+    source_commit = source_commit or receipt.get('application_source_commit')
     for name, sha in receipt['source_file_sha256'].items():
-        if digest(root / name) != sha:
+        actual = (hashlib.sha256(subprocess.check_output(['git', '-C', str(root), 'show', f'{source_commit}:{name}'])).hexdigest()
+                  if source_commit else digest(root / name))
+        if actual != sha:
             raise ValueError(f'Application source differs from the recorded execution: {name}')
     print(f'Validated {len(manifest["files"])} aggregate files and {len(cells)} executed code cells')
 
@@ -92,7 +96,9 @@ def snapshot(data_dir, output_dir, destination):
                  'native_input_feature_map.csv', 'directional_protein_interaction_universe.csv'):
         copy(output / 'cellphonedb' / name, Path('cellphonedb') / name, 'analysis/cellphonedb/' + name)
     for directory in sorted((output / 'cellphonedb').glob('GSM*')):
-        for name in ('import_provenance.json', 'mean_comparability_audit.json'):
+        for name in ('import_provenance.json', 'mean_comparability_audit.json', 'native_reuse_receipt.json'):
+            if name == 'native_reuse_receipt.json' and not (directory / name).exists():
+                continue
             copy(directory / name, Path('cellphonedb') / directory.name / name,
                  f'analysis/cellphonedb/{directory.name}/{name}')
     for relative in (

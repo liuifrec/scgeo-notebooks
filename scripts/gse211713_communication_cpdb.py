@@ -9,10 +9,12 @@ candidate means; no label-permutation or condition p-value is computed here.
 from __future__ import annotations
 
 from datetime import datetime, timezone
+from fractions import Fraction
 import hashlib
 import importlib.metadata
 import json
 import os
+import shutil
 from pathlib import Path
 import tempfile
 import time
@@ -305,9 +307,11 @@ def _population_expression(adata, sample_mask, input_map, coverage):
         if np.any(~np.isfinite(x.data)) or np.any(x.data < 0) or np.any(counts.data < 0):
             raise ValueError("Eligible mapped RNA contains invalid expression values")
         means = np.asarray(x.mean(axis=0)).ravel()
-        fractions = np.asarray((counts > 0).mean(axis=0)).ravel()
-        for pid, mean, fraction in zip(input_map["protein_multidata_id"], means, fractions):
-            expression[(state, int(pid))] = {"mean_log1p_cp10k": float(mean), "fraction_expressing": float(fraction)}
+        detected = np.asarray((counts > 0).sum(axis=0)).ravel().astype(np.int64)
+        for pid, mean, numerator in zip(input_map["protein_multidata_id"], means, detected):
+            expression[(state, int(pid))] = {"mean_log1p_cp10k": float(mean),
+                "fraction_expressing": int(numerator) / count,
+                "n_detected": int(numerator), "n_population": count}
     return expression
 
 
@@ -320,7 +324,8 @@ def _partner_support(partner_id, state, coverage, model, expression):
         component = model["component_map"][pid]
         detail = {key: component[key] for key in ("protein_multidata_id", "uniprot", "db_gene_name",
                   "human_ensembl_id", "human_symbol", "mouse_ensembl_id", "mouse_symbol", "mapping_status")}
-        detail.update(mean_log1p_cp10k=None, fraction_expressing=None, expression_threshold_pass=None)
+        detail.update(mean_log1p_cp10k=None, fraction_expressing=None, n_detected=None,
+                      n_population=None, expression_threshold_pass=None)
         if population_status != "eligible":
             reason = "population_absent" if population_status == "absent" else "insufficient_cells"
         elif component["mapping_status"] != "mapped":
@@ -329,7 +334,15 @@ def _partner_support(partner_id, state, coverage, model, expression):
             reason = "measured_expression_unavailable"
         else:
             detail.update(expression[(state, pid)])
-            passed = detail["fraction_expressing"] > EXPRESSION_THRESHOLD
+            detected, denominator = detail["n_detected"], detail["n_population"]
+            if (isinstance(detected, (bool, np.bool_)) or not isinstance(detected, (int, np.integer))
+                    or denominator != int(coverage.loc[state, "n_cells"])
+                    or not 0 <= detected <= denominator):
+                raise ValueError("Component detection counts do not match the measured population denominator")
+            # Sparse mean accumulation can put exactly 34/340 just above 0.1.
+            # Compare the declared decimal threshold by integer cross-products.
+            threshold = Fraction(str(EXPRESSION_THRESHOLD))
+            passed = detected * threshold.denominator > denominator * threshold.numerator
             detail["expression_threshold_pass"] = bool(passed)
             reason = "supported" if passed else "below_expression_threshold"
         detail["support_status"] = reason
@@ -504,7 +517,79 @@ def _condition_contrasts(candidates, roster):
     return pd.DataFrame(rows)
 
 
-def run_cellphonedb(adata, roster, coverage, data_dir: Path, output: Path):
+def _reuse_native(source, destination, native, sample, expected, prepared_sha):
+    """Verify frozen native inputs and provenance before copying native outputs.
+
+    Downstream support/import tables are deliberately recomputed. An explicitly
+    requested reuse never falls back to a fresh upstream run on a mismatch.
+    """
+    import anndata as ad
+    source = Path(source).resolve()
+    manifest = json.loads((source / "checksums.json").read_text())
+    verified = {}
+
+    def checked(relative, expected_sha=None):
+        path = source / relative
+        sha = expected_sha or manifest.get(str(relative))
+        if not sha or _sha256(path) != sha:
+            raise ValueError(f"Native reuse hash mismatch: {relative}")
+        verified[str(relative)] = sha
+        return path
+
+    summary = json.loads(checked(Path("analysis_summary.json")).read_text())
+    if summary["input_sha256"] != prepared_sha:
+        raise ValueError("Native reuse prepared input differs")
+    prefix = Path("cellphonedb") / sample.sample_id
+    prior = json.loads(checked(prefix / "import_provenance.json").read_text())
+    identities = {"source_id": sample.source_id, "sample_id": sample.sample_id,
+                  "condition": sample.condition, "donor_id": getattr(sample, "donor_id", sample.sample_id)}
+    for name, value in {**expected, **identities}.items():
+        if prior.get(name) != value:
+            raise ValueError(f"Native reuse provenance differs: {name}")
+    original = checked(prefix / "native_input.h5ad", prior["native_input_sha256"])
+    stored = ad.read_h5ad(original)
+    pd.testing.assert_frame_equal(stored.obs.astype(object), native.obs.astype(object), check_dtype=False)
+    pd.testing.assert_frame_equal(stored.var.astype(object), native.var.astype(object), check_dtype=False)
+    if stored.shape != native.shape or (stored.X != native.X).nnz or stored.uns != native.uns:
+        raise ValueError("Native reuse matrix, feature order or normalization differs")
+    metadata = checked(prefix / "native_metadata.tsv")
+    pd.testing.assert_frame_equal(pd.read_csv(metadata, sep="\t"),
+                                 native.obs[["cell_type"]].reset_index().astype(object), check_dtype=False)
+    paths = [original, metadata, checked(prefix / "input_cell_identity_map.tsv.gz"),
+             checked(prefix / "native_means.tsv")]
+    paths += [checked(p.relative_to(source)) for p in sorted((source / prefix / "raw").glob("*")) if p.is_file()]
+    # CPDB 5.0.1 returns float32 means in memory, while TSV reads default to
+    # float64. Restore only a dtype whose values match the archived raw imports
+    # exactly; no estimates or downstream support are reused or substituted.
+    wide = pd.read_csv(source / prefix / "native_means.tsv", sep="\t")
+    imported = pd.read_csv(checked(prefix / "imported_interactions.csv.gz"), low_memory=False)
+    present = imported[imported.id_cp_interaction.isin(wide.id_cp_interaction)]
+    pair_columns = [c for c in wide if "|" in c]
+    lookup = wide.set_index('id_cp_interaction')[pair_columns]
+    values = np.array([lookup.loc[r.id_cp_interaction, r.cell_type_pair] for r in present.itertuples()])
+    expected_means = present['mean'].to_numpy(float)
+    replay_dtype = 'float64'
+    if not np.array_equal(values, expected_means, equal_nan=True):
+        if not np.array_equal(values.astype(np.float32).astype(float), expected_means, equal_nan=True):
+            raise ValueError('Native reuse raw scores differ from archived imported values')
+        wide[pair_columns] = wide[pair_columns].astype(np.float32)
+        replay_dtype = 'float32'
+    for path in paths:
+        target = destination / path.relative_to(source / prefix)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(path, target)
+    _write_json(destination / "native_reuse_receipt.json", {
+        "status": "verified_native_reuse", "source_run": str(source),
+        "source_checksums_sha256": _sha256(source / "checksums.json"),
+        "prepared_sha256": prepared_sha, "identities": identities,
+        "verified_native_parameters": expected, "verified_files": verified,
+        "native_score_replay_dtype": replay_dtype, "archived_raw_score_values_equal": True,
+        "matrix_and_cell_feature_order_equal": True, "upstream_reexecuted": False,
+        "downstream_support_recomputed": True})
+    return wide, prior["native_run_status"]
+
+
+def run_cellphonedb(adata, roster, coverage, data_dir: Path, output: Path, *, reuse_from=None):
     """Run native simple analysis per mouse and return candidates and contrasts.
 
     Candidate rows cover all nine planned mice and four sender compartments for
@@ -541,6 +626,7 @@ def run_cellphonedb(adata, roster, coverage, data_dir: Path, output: Path):
         raise ValueError("Native input feature map contains an unmeasured mouse gene")
     summaries, run_audits = [], []
     database_sha, orthology_sha = _sha256(database), _sha256(orthology_path)
+    prepared_sha = _sha256(data_dir / "prepared.h5ad") if reuse_from is not None else None
     for sample in roster.sort_values("sample_id").itertuples(index=False):
         sample_start = time.perf_counter()
         sample_out = run_root / sample.sample_id
@@ -561,17 +647,25 @@ def run_cellphonedb(adata, roster, coverage, data_dir: Path, output: Path):
             native = ad.AnnData(X=sparse.csr_matrix(adata.X[chosen][:, feature_positions]), obs=native_obs, var=native_var)
             native.uns["normalization_provenance"] = NORMALIZATION
             counts_path, metadata_path = sample_out / "native_input.h5ad", sample_out / "native_metadata.tsv"
-            native.write_h5ad(counts_path, compression="gzip", compression_opts=1)
-            native_obs[["cell_type"]].reset_index().to_csv(metadata_path, sep="\t", index=False)
-            native_obs.reset_index().to_csv(sample_out / "input_cell_identity_map.tsv.gz", sep="\t", index=False)
-            native_result = _native_cpdb(counts_path, metadata_path, database, sample_out / "raw")
-            wide = native_result.get("means_result", native_result.get("means"))
-            if wide is None:
-                native_status = "completed_no_interactions"
-                wide = pd.DataFrame(columns=_META + [f"{a}|{b}" for a in eligible_states for b in eligible_states])
+            if reuse_from is not None:
+                wide, native_status = _reuse_native(reuse_from, sample_out, native, sample, {
+                    "database_sha256": database_sha, "orthology_sha256": orthology_sha,
+                    "method": "analysis", "method_version": method_version, "database_version": DATABASE_VERSION,
+                    "normalization": NORMALIZATION, "expression_threshold": EXPRESSION_THRESHOLD,
+                    "counts_data": "ensembl", "result_precision": 6, "score_interactions": False,
+                    "permutations_performed": False}, prepared_sha)
             else:
-                native_status = "completed"
-            wide.to_csv(sample_out / "native_means.tsv", sep="\t", index=False)
+                native.write_h5ad(counts_path, compression="gzip", compression_opts=1)
+                native_obs[["cell_type"]].reset_index().to_csv(metadata_path, sep="\t", index=False)
+                native_obs.reset_index().to_csv(sample_out / "input_cell_identity_map.tsv.gz", sep="\t", index=False)
+                native_result = _native_cpdb(counts_path, metadata_path, database, sample_out / "raw")
+                wide = native_result.get("means_result", native_result.get("means"))
+                if wide is None:
+                    native_status = "completed_no_interactions"
+                    wide = pd.DataFrame(columns=_META + [f"{a}|{b}" for a in eligible_states for b in eligible_states])
+                else:
+                    native_status = "completed"
+                wide.to_csv(sample_out / "native_means.tsv", sep="\t", index=False)
             imported = sg.get.cellphonedb_results(
                 wide[wide.id_cp_interaction.isin(model["universe"].id_cp_interaction)],
                 interaction_catalog=model["universe"],
@@ -592,7 +686,7 @@ def run_cellphonedb(adata, roster, coverage, data_dir: Path, output: Path):
             raw.attrs = {}
             raw.to_csv(sample_out / "imported_interactions.csv.gz", index=False)
             _write_json(sample_out / "import_provenance.json", imported["provenance"])
-            del native, native_result
+            del native
         elif not len(input_map):
             native_status = "not_run_no_unambiguous_mapped_features"
         expression = _population_expression(adata, sample_mask, input_map, cov)
@@ -619,11 +713,13 @@ def run_cellphonedb(adata, roster, coverage, data_dir: Path, output: Path):
     mapping_counts = {str(key): int(value) for key, value in model["feature_map"]["mapping_status"].value_counts().items()}
     provenance = {"stage": "per_mouse_cellphonedb", "status": "completed", "source_id": SOURCE,
         "created_at_utc": datetime.now(timezone.utc).isoformat(), "method": "analysis", "method_version": method_version,
+        "native_execution": "hash_and_matrix_verified_reuse" if reuse_from is not None else "new_native_runs",
         "database_version": DATABASE_VERSION, "database_sha256": database_sha,
         "database_release_url": DATABASE_RELEASE_URL, "orthology_sha256": orthology_sha,
         "normalization": NORMALIZATION, "normalization_verified_before_feature_restriction": normalization_audit,
         "minimum_population_cells": MIN_CELLS, "expression_fraction_threshold": EXPRESSION_THRESHOLD,
         "expression_fraction_operator": ">", "candidate_sender_states": list(SENDERS), "receiver_state": RECEIVER,
+        "expression_threshold_comparison": "integer detected counts / population denominator; exact decimal threshold cross-products",
         "candidate_universe_definition": "every database directionality Ligand-Receptor and is_ppi=True interaction",
         "candidate_interactions": len(model["universe"]), "candidate_sample_rows": len(candidates),
         "all_planned_sample_rows_retained": True, "mapping_status_counts": mapping_counts,

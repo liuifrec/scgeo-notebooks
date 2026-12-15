@@ -377,6 +377,16 @@ def plot_results(output, effects, programs, candidates, contrasts):
     qualified['abs_difference'] = qualified.difference.abs()
     selected = qualified.sort_values(['abs_difference', 'id_cp_interaction', 'sender'],
                                      ascending=[False, True, True]).head(8)
+    # Human database gene/complex labels are for display only; stable partner
+    # IDs and measured mouse subunits remain in the exported evidence.
+    names = candidates[['id_cp_interaction', 'gene_a', 'gene_b', 'ligand_partner', 'receptor_partner']].drop_duplicates()
+    for side, role in (('a', 'ligand'), ('b', 'receptor')):
+        partner = names[f'{role}_partner']
+        names[f'{role}_display'] = names[f'gene_{side}'].where(
+            partner.str.startswith('simple:') & names[f'gene_{side}'].notna(),
+            partner.str.replace(r'^(simple|complex):', '', regex=True))
+    selected = selected.merge(names[['id_cp_interaction', 'ligand_display', 'receptor_display']],
+                              on='id_cp_interaction', validate='many_to_one', how='left')
     save_table(selected, output, 'displayed_candidates.csv')
     if len(selected):
         sample_order = sorted(candidates.sample_id.unique())
@@ -385,8 +395,8 @@ def plot_results(output, effects, programs, candidates, contrasts):
             f = candidates[(candidates.id_cp_interaction == r.id_cp_interaction)
                            & (candidates.sender == r.sender)].set_index('sample_id')
             matrix.append(f.mean_for_condition_summary.reindex(sample_order).to_numpy(float))
-            labels.append(f'Sender: {r.sender} → receiver: stromal\nLigand: {r.ligand_partner} → receptor: {r.receptor_partner}')
-            rows.append(f.reset_index())
+            labels.append(f'Sender: {r.sender} → receiver: stromal\nLigand: {r.ligand_display} → receptor: {r.receptor_display}')
+            rows.append(f.reset_index().assign(ligand_display=r.ligand_display, receptor_display=r.receptor_display))
         save_table(pd.concat(rows, ignore_index=True), output, 'displayed_candidate_samples.csv')
         fig, ax = plt.subplots(figsize=(15, max(4.5, .72 * len(labels) + 1.8)), layout='constrained')
         im = ax.imshow(np.asarray(matrix), cmap='viridis', aspect='auto')
@@ -427,7 +437,8 @@ def run_application(data_dir, output_dir):
     roster, coverage = roster_and_coverage(a, output)
     effects, programs = geometry_and_programs(a, roster, coverage, output)
     specificity = run_receiver_specificity(a, output)
-    candidates, contrasts = run_cellphonedb(a, roster, coverage, data_dir, output)
+    candidates, contrasts = run_cellphonedb(a, roster, coverage, data_dir, output,
+        reuse_from=os.environ.get('SCGEO_COMMUNICATION_REUSE_CPDB_FROM'))
     evidence = join_evidence(candidates, roster, effects, programs, contrasts, output)
     displayed = plot_results(output, effects, programs, candidates, contrasts)
     selection = displayed[['source_id', 'contrast_id', 'id_cp_interaction', 'sender', 'receiver']].copy()

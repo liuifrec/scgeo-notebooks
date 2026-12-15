@@ -576,6 +576,7 @@ def make_analysis_figures(b, out, geometry, centers, scores, programs, populatio
     # Exercise the established explanatory renderer with its own source export.
     result = sg.pl.shift_curves(b, var_names=["ISG15", "IFIT1"], state=DATASET+"::CD14+ Monocytes",
         panels=("curve",), uncertainty="sample_range", return_result=True, show=False,
+        palette={"ctrl": "#4477aa", "stim": "#cc6677"},
         figsize=(8, 7.5),
         title="Monocyte RNA on the fitted response axis\nGeometric coordinate, not time")
     result.save(figdir / "native_shift_curves", formats=("png", "svg", "pdf"), metadata=metadata)

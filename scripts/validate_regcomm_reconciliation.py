@@ -31,7 +31,7 @@ def validate():
     sys.path.insert(0, str(ROOT/'scripts'))
     from snapshot_gse211713_communication import validate_snapshot
     mouse = ROOT/'notebooks/applications/results/gse211713/communication_reconciliation_final'
-    validate_snapshot(mouse)
+    validate_snapshot(mouse, source_commit='f0aab763ee772e4d66b5db9b8a8bf8d1f52dc719')
     receipt = json.loads((mouse/'execution_receipt.json').read_text())
     executed = next(p for p in mouse.glob('*.ipynb') if digest(p)==receipt['executed_notebook_sha256'])
     assert notebook(ROOT/'notebooks/applications/regulatory_communication/01_gse211713_regulatory_communication.ipynb', executed)==6
@@ -43,7 +43,17 @@ def validate():
         assert hashlib.sha256(content).hexdigest()==sha, name
     for record in json.loads((old/'snapshot_manifest.json').read_text())['files']:
         assert digest(old/record['path'])==record['snapshot_sha256'], record['path']
-    print('PASS: both new executions, code correspondence, aggregate hashes and original mouse snapshot')
+    closeout = ROOT/'notebooks/applications/regulatory_communication/gse96583/review_closeout_v3'
+    manifest = json.loads((closeout/'review_manifest.json').read_text())
+    for name, entry in manifest['files'].items():
+        assert digest(closeout/name)==entry['sha256'], name
+    assert notebook(closeout/'source.ipynb', closeout/'application.executed.ipynb')==6
+    mouse_closeout = ROOT/'notebooks/applications/results/gse211713/communication_closeout_v3'
+    validate_snapshot(mouse_closeout)
+    receipt = json.loads((mouse_closeout/'execution_receipt.json').read_text())
+    executed = next(p for p in mouse_closeout.glob('*.ipynb') if digest(p)==receipt['executed_notebook_sha256'])
+    assert notebook(ROOT/'notebooks/applications/regulatory_communication/01_gse211713_regulatory_communication.ipynb', executed)==6
+    print('PASS: both closeout executions, original reconciliation executions, code correspondence and historical mouse snapshot')
 
 
 if __name__=='__main__':

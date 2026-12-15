@@ -103,8 +103,10 @@ def test_subunit_support_requires_every_component_and_strict_fraction(toy_databa
     model = application._database_model(database, orthology, orthology["mouse_ensembl_id"])
     coverage = pd.DataFrame({"state": [application.RECEIVER], "n_cells": [100],
                              "analysis_status": ["eligible"]}).set_index("state")
-    expression = {(application.RECEIVER, 1): {"mean_log1p_cp10k": 2.0, "fraction_expressing": 0.9},
-                  (application.RECEIVER, 2): {"mean_log1p_cp10k": 0.3, "fraction_expressing": 0.10}}
+    expression = {(application.RECEIVER, 1): {"mean_log1p_cp10k": 2.0, "fraction_expressing": 0.9,
+                                            "n_detected": 90, "n_population": 100},
+                  (application.RECEIVER, 2): {"mean_log1p_cp10k": 0.3, "fraction_expressing": 0.10,
+                                            "n_detected": 10, "n_population": 100}}
     result = application._partner_support(4, application.RECEIVER, coverage, model, expression)
     assert result["status"] == "below_expression_threshold"
     assert result["minimum_mean"] == 0.3 and result["minimum_fraction"] == 0.10
@@ -118,6 +120,29 @@ def test_subunit_support_requires_every_component_and_strict_fraction(toy_databa
     coverage.loc[application.RECEIVER, "analysis_status"] = "insufficient_cells"
     result = application._partner_support(4, application.RECEIVER, coverage, model, expression)
     assert result["status"] == "insufficient_cells" and result["n_measured"] == 0
+
+
+@pytest.mark.parametrize("detected,expected", [(34, "below_expression_threshold"), (35, "supported")])
+def test_strict_ten_percent_uses_integer_detection_counts(toy_database, detected, expected):
+    _, database, orthology = toy_database
+    genes = ["mL", "mR1", "mR2"]
+    model = application._database_model(database, orthology, genes)
+    counts = np.zeros((340, 3), dtype=np.int32)
+    counts[:, :2] = 1
+    counts[:detected, 2] = 1
+    a = ad.AnnData(sparse.csr_matrix(np.log1p(counts)),
+        obs=pd.DataFrame({"state": [application.RECEIVER] * 340}, index=[f"cell_{i}" for i in range(340)]),
+        var=pd.DataFrame(index=genes))
+    a.layers["counts"] = sparse.csr_matrix(counts)
+    coverage = pd.DataFrame({"state": application.STATES, "n_cells": [0, 0, 0, 0, 340],
+        "analysis_status": ["absent"] * 4 + ["eligible"]}).set_index("state")
+    expression = application._population_expression(a, np.ones(340, dtype=bool), model["input_map"], coverage)
+    support = application._partner_support(4, application.RECEIVER, coverage, model, expression)
+    assert support["status"] == expected
+    detail = json.loads(support["details"])[1]
+    assert detail["n_detected"] == detected and detail["n_population"] == 340
+    assert detail["fraction_expressing"] == detected / 340
+    assert detail["expression_threshold_pass"] is (detected == 35)
 
 
 def test_orthology_unavailability_never_becomes_a_zero_gene(toy_database):
@@ -211,6 +236,46 @@ def test_native_mean_comparability_mismatch_is_a_hard_failure(toy_database, toy_
     monkeypatch.setattr(application.importlib.metadata, "version", lambda name: "5.0.1")
     with pytest.raises(ValueError, match="disagree with directly measured subunits"):
         application.run_cellphonedb(adata, roster, coverage, data_dir, tmp_path / "incorrect")
+
+
+def test_verified_native_reuse_recomputes_support_and_rejects_changes(toy_database, toy_data, tmp_path, monkeypatch):
+    data_dir, _, _ = toy_database
+    adata, roster, coverage = toy_data
+    adata.write_h5ad(data_dir / "prepared.h5ad")
+    monkeypatch.setattr(application, "_native_cpdb", _native_fixture(adata))
+    monkeypatch.setattr(application.importlib.metadata, "version", lambda name: "5.0.1")
+    original = tmp_path / "original"
+    before, _ = application.run_cellphonedb(adata, roster, coverage, data_dir, original)
+    application._write_json(original / "analysis_summary.json", {
+        "input_sha256": application._sha256(data_dir / "prepared.h5ad")})
+    checks = {str(p.relative_to(original)): application._sha256(p)
+              for p in original.rglob("*") if p.is_file() and p.suffix != ".h5ad"}
+    application._write_json(original / "checksums.json", checks)
+    monkeypatch.setattr(application, "_native_cpdb", lambda *a: pytest.fail("Upstream was rerun"))
+    replay = tmp_path / "replay"
+    after, _ = application.run_cellphonedb(adata, roster, coverage, data_dir, replay, reuse_from=original)
+    pd.testing.assert_frame_equal(before, after, check_exact=False, atol=1e-12)
+    receipts = list(replay.glob("cellphonedb/*/native_reuse_receipt.json"))
+    assert len(receipts) == 9
+    assert all(json.loads(p.read_text())["matrix_and_cell_feature_order_equal"] for p in receipts)
+    source_sample = original / "cellphonedb/sample_0"
+    native = ad.read_h5ad(source_sample / "native_input.h5ad")
+    sample = next(roster.itertuples(index=False))
+    prepared_sha = application._sha256(data_dir / "prepared.h5ad")
+    with pytest.raises(ValueError, match="prepared input differs"):
+        application._reuse_native(original, tmp_path / "bad", native, sample, {}, "wrong")
+    with pytest.raises(ValueError, match="condition"):
+        application._reuse_native(original, tmp_path / "bad", native, sample._replace(condition="late_17Gy"), {}, prepared_sha)
+    with pytest.raises(ValueError, match="expression_threshold"):
+        application._reuse_native(original, tmp_path / "bad", native, sample, {"expression_threshold": 0.2}, prepared_sha)
+    native.X.data[0] += 1
+    with pytest.raises(ValueError, match="matrix"):
+        application._reuse_native(original, tmp_path / "bad", native, sample, {}, prepared_sha)
+    with (source_sample / "native_means.tsv").open("a") as handle:
+        handle.write("\n")
+    native = ad.read_h5ad(source_sample / "native_input.h5ad")
+    with pytest.raises(ValueError, match="hash mismatch"):
+        application._reuse_native(original, tmp_path / "bad", native, sample, {}, prepared_sha)
 
 
 def test_design_rejects_duplicate_donors_and_wrong_normalization(toy_data):
