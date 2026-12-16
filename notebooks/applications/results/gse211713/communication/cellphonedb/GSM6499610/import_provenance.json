@@ -1,0 +1,40 @@
+{
+  "biological_sample_resolved": true,
+  "condition": "late_17Gy",
+  "condition_test_performed": false,
+  "counts_data": "ensembl",
+  "database_release_url": "https://github.com/ventolab/cellphonedb-data/archive/refs/tags/v5.0.0.zip",
+  "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+  "database_version": "5.0.0",
+  "expression_threshold": 0.1,
+  "input_feature_policy": "participating unique database proteins with unambiguous genes and strict orthology",
+  "input_files": {
+    "means": {
+      "kind": "dataframe",
+      "n_columns": 38,
+      "n_rows": 1485
+    },
+    "population_coverage": {
+      "kind": "dataframe",
+      "n_columns": 6,
+      "n_rows": 8
+    }
+  },
+  "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+  "method": "analysis",
+  "method_version": "5.0.1",
+  "native_input_sha256": "98fc937cba7e59f47cd271d9faf82969cb4f91eedbc5650efd2bd29f1d47d795",
+  "native_run_status": "completed",
+  "normalization": "log1p(10000 * raw counts / full deposited gene-library total)",
+  "orthology_sha256": "91ad5722b2a566578d9b520cde9025779cf3cb7e1209eb6571a7ff07de367823",
+  "permutations_performed": false,
+  "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+  "result_precision": 6,
+  "sample_id": "GSM6499610",
+  "score_interactions": false,
+  "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+  "separator": "|",
+  "source_id": "GSE211713",
+  "species_translation": "strict_bijective_mouse_to_human_orthology",
+  "subunit_coverage": "not_assessed; requires explicit component identities and measured expression"
+}

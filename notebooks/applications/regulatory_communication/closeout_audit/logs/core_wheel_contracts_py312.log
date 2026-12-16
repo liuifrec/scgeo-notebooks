@@ -1,0 +1,11 @@
+........................................................................ [ 53%]
+...............................................................          [100%]
+=============================== warnings summary ===============================
+tests/test_cellphonedb_reconciliation.py::test_categorical_native_catalog_completion_uses_labels_without_changing_inputs
+tests/test_cellphonedb_reconciliation.py::test_categorical_native_catalog_completion_uses_labels_without_changing_inputs
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo/tests/test_cellphonedb_reconciliation.py:102: Pandas4Warning: For backward compatibility, 'str' dtypes are included by select_dtypes when 'object' dtype is specified. This behavior is deprecated and will be removed in a future version. Explicitly pass 'str' to `include` to select them, or to `exclude` to remove them and silence this warning.
+  See https://pandas.pydata.org/docs/dev/user_guide/migration.html#string-migration-select-dtypes for details on how to write code that works with pandas 2 and 3.
+    for column in frame.select_dtypes(include="object"):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+135 passed, 2 warnings in 3.71s

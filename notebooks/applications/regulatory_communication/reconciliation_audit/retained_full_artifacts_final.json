@@ -1,0 +1,2968 @@
+{
+  "kind": "complete retained local inputs and final executions; excludes environments; not all files are included in compact review ZIP",
+  "root": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2",
+  "files": {
+    "mouse_inputs/analysis_specification.json": {
+      "sha256": "f0177de143df910e249a40c5170965691fdaf033250dbbdade1d860b05770ac6",
+      "bytes": 6493,
+      "symlink_target": null
+    },
+    "mouse_inputs/annotation_confidence_counts.csv": {
+      "sha256": "690c74ff2d0c913e35bee65f218ff9b8190501b493c6e2166e41bf00364b8cea",
+      "bytes": 5855,
+      "symlink_target": null
+    },
+    "mouse_inputs/cellphonedb_database_v5.0.0/cellphonedb.zip": {
+      "sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+      "bytes": 115911,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499593_doublets.log": {
+      "sha256": "ea6e61ff0a55acd8b7095e5557a417733dd025832c09289af8331334dee0e58f",
+      "bytes": 367,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499594_doublets.log": {
+      "sha256": "bae89bea0c58269f36551ecc6464859d48c5b1752b256f7fd1fb959bf2301f00",
+      "bytes": 369,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499595_doublets.log": {
+      "sha256": "cf904834244f13ff0f7f64fbaf4f0c7935922397b476c03e0bcbc57ebb615e21",
+      "bytes": 370,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499596_doublets.log": {
+      "sha256": "a292b4a519c6c2c116c1df97d102076b9f4036a23abdc24b39930fddb08495aa",
+      "bytes": 367,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499597_doublets.log": {
+      "sha256": "040f2340ff07df8dea094e9172b2b93c35aa95b254af9e5519376d0ba752ba28",
+      "bytes": 367,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499609_doublets.log": {
+      "sha256": "8a0b17828a1efd2bf40b4900df42c73ce7d6403832c396b539f047f15e24e2e9",
+      "bytes": 368,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499610_doublets.log": {
+      "sha256": "17b0e10ce81570793db28f22be62dcaba96e68840ab559a659cd671cb748ec2d",
+      "bytes": 369,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499611_doublets.log": {
+      "sha256": "065f8526f23533ab7ac8bf7d05cb38243c6f91042c6ac0b0f648df9da0571e5e",
+      "bytes": 369,
+      "symlink_target": null
+    },
+    "mouse_inputs/logs/GSM6499612_doublets.log": {
+      "sha256": "c0b3c2e3c63bf14f47ec247e7012d6bb1387b7103e089cb2cbc775b29af5eddb",
+      "bytes": 365,
+      "symlink_target": null
+    },
+    "mouse_inputs/manifests/samples/GSM6499593_download_manifest.json": {
+      "sha256": "c3046445523b48c35b5b16854b91ef11fd9126355987d50d164c07be29633c8e",
+      "bytes": 1614,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499593_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499593_reconstruction.json": {
+      "sha256": "43df61ea680e208dc64c291f8ff912a9636d1360b905e249b152bf5412623ea6",
+      "bytes": 1100,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499593_reconstruction.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499594_download_manifest.json": {
+      "sha256": "5d9c0df4a42c5f185dbe8f9bbab85900216b64e518c04e9cee66c6b720ded4c5",
+      "bytes": 1613,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499594_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499594_reconstruction.json": {
+      "sha256": "b6805866a9de7fbc967f5eb7dc72f6ba66ac3a6dbbf29133e1a193cb27322939",
+      "bytes": 1096,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499594_reconstruction.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499595_download_manifest.json": {
+      "sha256": "78536af561fbec174e0ccc301792b066fc9d3cba187f361232968a2f0ecf6c4f",
+      "bytes": 1612,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499595_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499595_reconstruction.json": {
+      "sha256": "4be7c11a1346bc179c0407ce7b2abd1264c44a89c0e8c936ae4679302c87cd1d",
+      "bytes": 1102,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499595_reconstruction.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499596_download_manifest.json": {
+      "sha256": "1cd7c4a6ef3308f74060d349167534ac72c750ef1a98c6e773070ad43938a802",
+      "bytes": 1612,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499596_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499596_reconstruction.json": {
+      "sha256": "bdfa5fb2c52accd0250202c4411b9e771e41753cb668ad8ae53b0baf53833179",
+      "bytes": 1101,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499596_reconstruction.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499597_download_manifest.json": {
+      "sha256": "f6a6b8428504881c82e17d357a34562e1a98a58f79c13741823926ce37eafdf0",
+      "bytes": 1614,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499597_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499597_reconstruction.json": {
+      "sha256": "6b259077e2e4975877eb65204ba44d318476c9806451571eb8fb5640dd56dd31",
+      "bytes": 1098,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499597_reconstruction.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499609_download_manifest.json": {
+      "sha256": "bd12f45b46f84dfe46c5ba5c0698ebbc866499811778af4f30b1be899f0193d2",
+      "bytes": 1668,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499609_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499609_reconstruction.json": {
+      "sha256": "50775b515ddab303fed06992a408bb20ee514d03c1ed4dc0536c151a020bcf65",
+      "bytes": 1098,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499609_reconstruction.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499610_download_manifest.json": {
+      "sha256": "66e958f48d313485c4c2c026ee4885aa157e452e256efef0c0187eab6b3c9751",
+      "bytes": 1667,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499610_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499610_reconstruction.json": {
+      "sha256": "96b63e61a399a1635195edac6de3511d963db38eb1ce14d9d08a67b5766b04ee",
+      "bytes": 1096,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499610_reconstruction.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499611_download_manifest.json": {
+      "sha256": "8162644b606b771aa5c26f713fec1e1731ae7ac5c01fe588fe1abcaf63adddd2",
+      "bytes": 1666,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499611_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499611_reconstruction.json": {
+      "sha256": "02cc50687a25c9bf815a650df9f243c42dc00cec20de94d3963de5f7fffd895b",
+      "bytes": 1101,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499611_reconstruction.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499612_download_manifest.json": {
+      "sha256": "d10f744da3d17319dfe94752ebcd0bbd387642c98590b9311a65c271cdb70dc1",
+      "bytes": 1666,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499612_download_manifest.json"
+    },
+    "mouse_inputs/manifests/samples/GSM6499612_reconstruction.json": {
+      "sha256": "1ed409c0b5d3468b4c37aaf8129f0ba2266a33f11a2bdcf3775ddc149776dff4",
+      "bytes": 1097,
+      "symlink_target": "/home/liuyuchen/data/gse211713/manifests/samples/GSM6499612_reconstruction.json"
+    },
+    "mouse_inputs/orthology/orthology_audit.csv": {
+      "sha256": "2503223bdf145fab1a14c5ff30833605003024807d6d51fbf1048cfbd74c5221",
+      "bytes": 6648338,
+      "symlink_target": null
+    },
+    "mouse_inputs/orthology/orthology_report.json": {
+      "sha256": "7c0c059ed86f10191009bd085ef60773115acc5dcdf801ec70e499ab3ffe860e",
+      "bytes": 528,
+      "symlink_target": null
+    },
+    "mouse_inputs/orthology/query.xml": {
+      "sha256": "98d5552151320b7cf9f276cab7aedf1f10ba4d54323e30ba6ff31b877b6de4b0",
+      "bytes": 531,
+      "symlink_target": null
+    },
+    "mouse_inputs/orthology/retrieval.json": {
+      "sha256": "49b2f34aafeb9d04a48519c83ac15ae07e5faffec0a65a266b649b19c03a6d90",
+      "bytes": 1661,
+      "symlink_target": null
+    },
+    "mouse_inputs/orthology/strict_mouse_human.csv": {
+      "sha256": "91ad5722b2a566578d9b520cde9025779cf3cb7e1209eb6571a7ff07de367823",
+      "bytes": 1503262,
+      "symlink_target": null
+    },
+    "mouse_inputs/population_coverage.csv": {
+      "sha256": "b3eb99c0ce6ae8dcfc216762f872b3f1134f3b251250633109f3d311e8b90205",
+      "bytes": 4535,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_cosine-2020.py312.1.nbc": {
+      "sha256": "dac60336559a461e4efb6da2847120ba3cdc90bb9a3283b5f8bfb6717b6f9b84",
+      "bytes": 43094,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_cosine-2020.py312.2.nbc": {
+      "sha256": "a53c39815099b081a448bb05cfe1f5042c10924cec0c5ae9f82e00ae05dd68c0",
+      "bytes": 43156,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_cosine-2020.py312.nbi": {
+      "sha256": "7128df5fdf828e20f50c89e351cbd71ed30eb2cce13c2af738315b38cd593c06",
+      "bytes": 2911,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_cosine_with_norms-2117.py312.1.nbc": {
+      "sha256": "7e982f79e87549434c8f1add0d71f280af9dd180a785809b4e2e67888d17a168",
+      "bytes": 31273,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_cosine_with_norms-2117.py312.nbi": {
+      "sha256": "06c9363cb53bfafd543dca7a5ce7e52bf6fc1c09a1dcae912fd8b6c3dccd014b",
+      "bytes": 1300,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_dot-2071.py312.1.nbc": {
+      "sha256": "3d5e282bbe6ebb98a1b8fd1a4e1445ac3052ba55ce275c7a6fbccac5cd0c952a",
+      "bytes": 40565,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_dot-2071.py312.2.nbc": {
+      "sha256": "85abe4aa5c4d54640bc42d28e76350261becaaa4338906d241887794a27b0b2c",
+      "bytes": 40643,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_dot-2071.py312.nbi": {
+      "sha256": "44002c921044c50b4cfaa5b48edbd793e9a1a45c151a53261cb30325881bd03e",
+      "bytes": 2905,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_dot_with_norms-2218.py312.1.nbc": {
+      "sha256": "b69e4280b45b0d32cbac9726070a29ed32bb7249a65481c6f1b794585253fbda",
+      "bytes": 30555,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_alternative_dot_with_norms-2218.py312.nbi": {
+      "sha256": "085278a43cc46981cc504e275ff697b80892e5749894b7b55bb20eff10433658",
+      "bytes": 1297,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_direct_cosine-2145.py312.1.nbc": {
+      "sha256": "edb1badde9f013807c053deeac025e1de158395bba9f216ae5228cb5d99b8ba0",
+      "bytes": 38824,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_direct_cosine-2145.py312.2.nbc": {
+      "sha256": "2d424c8139b49e2984840b6d8b78a9935c5bad7508bb0c908a1c5a7ede4709e0",
+      "bytes": 38882,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_direct_cosine-2145.py312.nbi": {
+      "sha256": "4a47114a9ef847e2b36a7b821596ae3ea91d3e9eedef088d1598ec23f8c8d86b",
+      "bytes": 2901,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_direct_cosine_with_norms-2186.py312.1.nbc": {
+      "sha256": "e6eb909ef6f233caec85eabd359e26fb10cba9e07ad5204bf4e99139b96ea12c",
+      "bytes": 29989,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.quantized_int8_direct_cosine_with_norms-2186.py312.nbi": {
+      "sha256": "3babd0f52fcafe8785f14fa4915f772f0ea4329ed234b46c6e305c8abe997f57",
+      "bytes": 1295,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.squared_euclidean-63.py312.1.nbc": {
+      "sha256": "8e7483981dca08b004c4b78a46a37686de9e8d4f0735a57d875fa8164c1b8dbf",
+      "bytes": 16880,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/distances.squared_euclidean-63.py312.nbi": {
+      "sha256": "074f1f546b75b83dad1c3c1e9f15174cea5a9cc48c682d11570118b02a8aaea4",
+      "bytes": 1554,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._child_seeds-44.py312.1.nbc": {
+      "sha256": "906a7e73ce810ec3ca5cdb8038e62a1b97bf2a419fd005732c3959f16dddd11d",
+      "bytes": 38823,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._child_seeds-44.py312.nbi": {
+      "sha256": "037edd9d975b411eef3d2a8039d6b3a0098f5a4b97a7b26aa2293ddb05459b30",
+      "bytes": 1561,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._dense_local_subtrees-168.py312.1.nbc": {
+      "sha256": "dcaac6a8260a7ca53f17e0fad7f200f8466f13eef6a5fef66f3ac1fcf54c6255",
+      "bytes": 87196,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._dense_local_subtrees-168.py312.nbi": {
+      "sha256": "b4b52ba8c50037a419652e8b58d030ee31c9080af95046731f3357ab5df87ac6",
+      "bytes": 2029,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._dense_planes-109.py312.1.nbc": {
+      "sha256": "89d296e72be9f4dc9644de655f1ccde30c7799c19c40390700ff73ae92f26f44",
+      "bytes": 61101,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._dense_planes-109.py312.nbi": {
+      "sha256": "20610631c34b1438a522aa9b4943782408cc1970947170987efd5fc1e480e3dc",
+      "bytes": 1981,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._dense_sides-119.py312.1.nbc": {
+      "sha256": "01731c2caf5857d5e124e18f6ca19680f2cf60a55f352bdca3b6ff192f92852b",
+      "bytes": 71718,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._dense_sides-119.py312.nbi": {
+      "sha256": "a22655b294162e2653cf902158d6847baa5811390db46b11bb881fee585affa7",
+      "bytes": 1932,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._leaves_to_array-458.py312.1.nbc": {
+      "sha256": "1bbba1736b3c2345b183337bb28a2af3e0ca48166f1a89c113ea78536c229adf",
+      "bytes": 52277,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._leaves_to_array-458.py312.nbi": {
+      "sha256": "1638d0cf5ab14d8247c3dc87e135865e3825a3df9a855235c2a6d966b87d978c",
+      "bytes": 1662,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._partition-436.py312.1.nbc": {
+      "sha256": "145f952c63e6bb9d0a771eb5e5a5c45ad2ca4f57ff2738a88de8a53eb60dd199",
+      "bytes": 39466,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._partition-436.py312.nbi": {
+      "sha256": "b59ff67c96c29b5b317613642058746b1166e90637d7129289f1f92dfc4c3afd",
+      "bytes": 1761,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._root_seeds-36.py312.1.nbc": {
+      "sha256": "f77c62e56164f194d9c2eb85a96330a90ac1ce41766f2d8d994324d1a456d872",
+      "bytes": 29674,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._root_seeds-36.py312.nbi": {
+      "sha256": "4b34b9557ed4009afa5ace0f0467c1adbab2fec72efb0d15bf5dcf13f814ce0a",
+      "bytes": 1485,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._set_assignments-427.py312.1.nbc": {
+      "sha256": "8f04240f744e2020cccb694f75d01260c85923971f397b33955df7f467624c18",
+      "bytes": 40597,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/hybrid_forest._set_assignments-427.py312.nbi": {
+      "sha256": "0012d931b89fc9b2d444d49d1c0f5d65e691af1710bb42542272364345ebd969",
+      "bytes": 1729,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/kernels.generate_graph_update_array_batched-186.py312.1.nbc": {
+      "sha256": "fff5a92cd9f369fd480b6692f6e845ab397715a4b0232ead550f9be78cd21625",
+      "bytes": 138120,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/kernels.generate_graph_update_array_batched-186.py312.nbi": {
+      "sha256": "11dc05ca05ed4e952c4b43c8f16c141ae0951df94e5bf37e275511f3822d4252",
+      "bytes": 2235,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/pynndescent_.nn_descent_squared_euclidean-500.py312.1.nbc": {
+      "sha256": "a2847312aadffc43a853786aab1bdf2eee115fa7c1c46dcb7b8d88d702a19601",
+      "bytes": 746289,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/pynndescent_.nn_descent_squared_euclidean-500.py312.nbi": {
+      "sha256": "9850f9bd4449b0a8f073fa9a278471b7016c642adfe1ef74fb6cb33748532f01",
+      "bytes": 2262,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.angular_bitpacked_random_projection_split-182.py312.1.nbc": {
+      "sha256": "a55e9486307f757de175ad8d5908459beb88403127975ad729e81cadb305aea0",
+      "bytes": 113959,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.angular_bitpacked_random_projection_split-182.py312.nbi": {
+      "sha256": "56cd54e0ec0e9b81072bdffbb753c2e8b610049485f72b3e29f7504953ecaecd",
+      "bytes": 2220,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.angular_hub_split-962.py312.1.nbc": {
+      "sha256": "e08483bbbe22790836c457cc68f6a175e5aa8f6ce319bb46ea7295787226c402",
+      "bytes": 169793,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.angular_hub_split-962.py312.nbi": {
+      "sha256": "5893ed8339756d023a8231b8de7b48b84e10b646f02a3ef65686aabfa8259838",
+      "bytes": 2240,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.angular_random_projection_split-49.py312.1.nbc": {
+      "sha256": "99d7775510bfc4ff165c588409490a0fadc096fcd2e6e95ca4144b224440473b",
+      "bytes": 115704,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.angular_random_projection_split-49.py312.nbi": {
+      "sha256": "6bccb300d51c6ebf948dbc874eb2be9a36a7e2073b5b8c8869fb378e7bf62a3f",
+      "bytes": 2216,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.binary_search-697.py312.1.nbc": {
+      "sha256": "fefa91478fa0f570fe2857675ea82b10f5cc3f352b7372fd2f13e142ded03b91",
+      "bytes": 17220,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.binary_search-697.py312.nbi": {
+      "sha256": "a5c61ad5a44b3bd4244037d1eb37db30fa1d7a7dd15184b58e7d0994d88afc6c",
+      "bytes": 1613,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.bit_hub_split-1984.py312.1.nbc": {
+      "sha256": "e3cce2bbcdea56040e98eb8070d1d13369cd74f23f4867f21ebec370e7753226",
+      "bytes": 185224,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.bit_hub_split-1984.py312.nbi": {
+      "sha256": "325291da4a416021c4eb9c0abc317a9dfff038ce56e28f604149b5a77b30a999",
+      "bytes": 2256,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.compute_global_degrees-718.py312.1.nbc": {
+      "sha256": "2da2545a06a820d1805ede23bbf74a86b391b44faad21ec00eed341217ffe46a",
+      "bytes": 38195,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.compute_global_degrees-718.py312.nbi": {
+      "sha256": "5626f3c6ecae924c8943af807c85d4ac3052c3b961371e3ac79f6c7e2f9ea4c8",
+      "bytes": 1678,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.euclidean_hub_split-818.py312.1.nbc": {
+      "sha256": "793cfa14650154c75bf78427998a3b22e3fcf3556f72e995cea908b4b7431947",
+      "bytes": 162653,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.euclidean_hub_split-818.py312.nbi": {
+      "sha256": "4f860690bf7c1e56ec5f69b785eca8ee5566354c3b713d7de2c196169484b993",
+      "bytes": 2242,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.euclidean_random_projection_split-312.py312.1.nbc": {
+      "sha256": "0c49a25bff3d40e24ad37824e22981a457c346faf7cc05a8ccb895aa54673f4e",
+      "bytes": 99874,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.euclidean_random_projection_split-312.py312.nbi": {
+      "sha256": "cae681b2eea5dba76301ab578ca4cfa2c8e1b86e6e8ede297100031bd1c18242",
+      "bytes": 2219,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.get_top_k_hub_indices-754.py312.1.nbc": {
+      "sha256": "69d5f5fda23306b5430287f5bf5fb18772dc390bac3781cae1e159e362a780a8",
+      "bytes": 54314,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.get_top_k_hub_indices-754.py312.nbi": {
+      "sha256": "11eff1745d63e046aaf4a9a1753c2f80a436ceb3c17d256913942fd7a1c255dd",
+      "bytes": 1661,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.get_top_k_hub_indices_bit-1943.py312.1.nbc": {
+      "sha256": "92a4a25c1af027cddb3032381f5cb5f31ddc416a992bbdfc843ae414ced1c8d7",
+      "bytes": 54358,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.get_top_k_hub_indices_bit-1943.py312.nbi": {
+      "sha256": "ad9ce8dd52f45280e1caeb4778b98c4025c5d97fb79c7d0817cdda6d3b0c880d",
+      "bytes": 1765,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_angular_tree-2347.py312.1.nbc": {
+      "sha256": "f4443a4c66003ec944054dfdaf618f2de581e9068c0ff97c1bf54b62e6542921",
+      "bytes": 126322,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_angular_tree-2347.py312.nbi": {
+      "sha256": "8cd36a6b1b2a5c777dfc96baa54bd3c6132de0b2a67b198f0c5830049713d0b1",
+      "bytes": 2368,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_bit_hub_tree_recursive-2123.py312.1.nbc": {
+      "sha256": "28c7d6729e802ec3f451bdd2831b496e6cf3d87f365e95384b118d91f9443ded",
+      "bytes": 166710,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_bit_hub_tree_recursive-2123.py312.nbi": {
+      "sha256": "97f1fcb1cc7d9aa540508bd6d04f3e17b68885a57c85d925f6d25f66d6fb2160",
+      "bytes": 2435,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_bit_tree-2423.py312.1.nbc": {
+      "sha256": "fff52014dc1e0255fe07fa515ae215e85864a742cfcb430a459a338b99d599c2",
+      "bytes": 116740,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_bit_tree-2423.py312.nbi": {
+      "sha256": "ebf041fe1ffd78697208b775d526b7b28460dc0db954f2f533cbcd948b678f5f",
+      "bytes": 2359,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_euclidean_tree-2271.py312.1.nbc": {
+      "sha256": "88a14a48976b5c2d2ae21f508d11f7e4c06a304eeee27aa3d649dfce137f664f",
+      "bytes": 115117,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_euclidean_tree-2271.py312.nbi": {
+      "sha256": "b4013ab219441bce7fae26075dbcfbbe7c1381cdc1336de07231a946feac7a9b",
+      "bytes": 2370,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_hub_angular_tree-1203.py312.1.nbc": {
+      "sha256": "10965e17d2455073d0f54116e1361058d2d7f0ade7d94dfdc108e4479659be5a",
+      "bytes": 175129,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_hub_angular_tree-1203.py312.nbi": {
+      "sha256": "6402b668b7578ea482f72800882915b53bc5838754ae19b50bf28067ea2d6810",
+      "bytes": 2434,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_hub_euclidean_tree-1101.py312.1.nbc": {
+      "sha256": "6de798506734ee79d8dbb924cf927c2a9179dcf5cca683db3943f939a7796c12",
+      "bytes": 172337,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.make_hub_euclidean_tree-1101.py312.nbi": {
+      "sha256": "8962e8dd27305a06e44436bc858a69245102c819a679c17dd3dc579fc0cfe5a5",
+      "bytes": 2436,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.search_flat_bit_tree-2870.py312.1.nbc": {
+      "sha256": "cb571decc01b55d7c08099731431bd6f08e947000ecbf05de1abb08a70bd3952",
+      "bytes": 46839,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.search_flat_bit_tree-2870.py312.2.nbc": {
+      "sha256": "69dc6753d6f89d12e836eb423b869d9d0312d6686885c453e2c8532e8a07b526",
+      "bytes": 47017,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.search_flat_bit_tree-2870.py312.nbi": {
+      "sha256": "b92d619e80034d43257187178e324127d07d0fddfc8d82033b6aa47ef8acbd28",
+      "bytes": 3351,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.search_flat_tree-2843.py312.1.nbc": {
+      "sha256": "67dbf5a3fd46d13529bec7fcebab7572f9c0709ed13a0f939e98ccd00ad26339",
+      "bytes": 38743,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.search_flat_tree-2843.py312.2.nbc": {
+      "sha256": "d19b336452f31528e863ce510689f054b058ca3bc686bf83816e5e6e1fcb3519",
+      "bytes": 38933,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.search_flat_tree-2843.py312.nbi": {
+      "sha256": "97831705db846153ff0051da923f51e304adf3da7d82b4ec19c9495e87364844",
+      "bytes": 3237,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.select_side-2772.py312.1.nbc": {
+      "sha256": "90691b80f8b4424e3994f58afdbc8f0c2916a3bfe4c056c39244ea49e619be00",
+      "bytes": 29256,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.select_side-2772.py312.2.nbc": {
+      "sha256": "70ef115190c25ff3bacc36c698a3b46fd6ec90041782e42171c9f5eb3c67bccf",
+      "bytes": 29322,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.select_side-2772.py312.nbi": {
+      "sha256": "d41bd6de1de2c5a3532296c8160b2dd518bf1392b730f8617b8fb0dd866ac765",
+      "bytes": 2985,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.select_side_bit-2807.py312.1.nbc": {
+      "sha256": "de6e02e3784bf7be05d34b1dc9b62049e079e87e58474f78311b6d5dce2e22e9",
+      "bytes": 35958,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.select_side_bit-2807.py312.2.nbc": {
+      "sha256": "c93f19f6ba2e7bd0bdc70793712c37e8b4231fdef1b20cfdb43a618c455fddc8",
+      "bytes": 36008,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/rp_trees.select_side_bit-2807.py312.nbi": {
+      "sha256": "5cb979a1cbcd5ea0d1546c36a0d11671707f23fa9351f5d477006c4976f9bc76",
+      "bytes": 3029,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.apply_graph_update_array-1114.py312.1.nbc": {
+      "sha256": "3bdbdd65350451e598a5ed9b155d1a65f112cdfa70c026f72d9f2732c71ae44b",
+      "bytes": 67407,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.apply_graph_update_array-1114.py312.nbi": {
+      "sha256": "5c31dee2a67488c202d4944e5b139049fa57a72515dab9885c2d49d4167441c1",
+      "bytes": 2215,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.apply_sorted_graph_update_array-1252.py312.1.nbc": {
+      "sha256": "6116bb39e629812c848ba49ead99625616897315a973c8f85d601047b50ff1b9",
+      "bytes": 66932,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.apply_sorted_graph_update_array-1252.py312.nbi": {
+      "sha256": "0934eed01992b1fd7351ef7ed0dbe9b8dcf1728abbae3244638efbd139f7c3fb",
+      "bytes": 2222,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.build_candidates_owner-776.py312.1.nbc": {
+      "sha256": "63d79490ef12193f5899efc5f046205e5879dfed006388869be695fbfdf94257",
+      "bytes": 366862,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.build_candidates_owner-776.py312.nbi": {
+      "sha256": "6023ba49aed2094049ece9c2dde512c241749bf6d6b1abdb24eae695ee1af158",
+      "bytes": 2383,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.check_and_mark_visited-469.py312.1.nbc": {
+      "sha256": "1dd513159136aed2fa49a8b7e1e0d2d4bf062d3b0ffe07df80b67b5ae0ad6dd5",
+      "bytes": 14094,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.check_and_mark_visited-469.py312.nbi": {
+      "sha256": "040a56abf5cf79abfe94ac524983a6c36f7cd9d681eda2bc331ddc1e6baae948",
+      "bytes": 1262,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.checked_flagged_heap_push-610.py312.1.nbc": {
+      "sha256": "1c4b05d876fb085d5dd4e14c71787787939292eebe02d9fabcd54ce7d4cc2265",
+      "bytes": 36132,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.checked_flagged_heap_push-610.py312.nbi": {
+      "sha256": "d2a91af083f0f29b464734758bc3dfcf995d2e91dfa41b7d77614f21c6b34864",
+      "bytes": 1287,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.checked_heap_push-540.py312.1.nbc": {
+      "sha256": "03dfda8c16176a2cd7b0d63040ed4980adcb51d4170f894a3cf3c8e5401baa59",
+      "bytes": 33185,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.checked_heap_push-540.py312.nbi": {
+      "sha256": "2b1350fe5e1b7f4e7aa51df5cdd65b63a752cda350acf85d5561b6996d13bf25",
+      "bytes": 1268,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.deheap_sort-320.py312.1.nbc": {
+      "sha256": "d466ccaeb48d0cb143cda84a14f87cdf7944a4d413b68a966e1590cb03a55255",
+      "bytes": 41199,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.deheap_sort-320.py312.nbi": {
+      "sha256": "def0b4e10bb61febce375d6a61e1bd2a6e2277a9a76002ccd2850ec8b991f695",
+      "bytes": 1660,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.has_been_visited-454.py312.1.nbc": {
+      "sha256": "d34091b3bc2e815c6e75974f2c182c5b461364b8be0372a9660b2c675ce57d4e",
+      "bytes": 12051,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.has_been_visited-454.py312.nbi": {
+      "sha256": "4da118b23a30e7ca75dfa95109081070ab60f47cfcd2b5dd13adc10d5566720a",
+      "bytes": 1256,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.make_heap-261.py312.1.nbc": {
+      "sha256": "0637d70eccbd596ffaf7ea4cf0ed958495b003203ed1496e0ab615bf72a77b4b",
+      "bytes": 52116,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.make_heap-261.py312.nbi": {
+      "sha256": "b44cfb7d5bb6ed35a8cd89bf06a95854c618343fdae426ddb3caf4856e8dba24",
+      "bytes": 1437,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.mark_visited-461.py312.1.nbc": {
+      "sha256": "d438293510b92d0dd232a64ed8e2eae48eab20d7a5128245a1469f93d55c2c51",
+      "bytes": 12380,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.mark_visited-461.py312.nbi": {
+      "sha256": "7b338a08dfcca1fd16990f057545f04dcad19b75f377a1bdfca6c1a3b8a83db6",
+      "bytes": 1254,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.norm-191.py312.1.nbc": {
+      "sha256": "e61c6991a7938da085db9a766092a96b0f8eacbe61499c9d8e63201a2953a7f8",
+      "bytes": 17619,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.norm-191.py312.2.nbc": {
+      "sha256": "ca16ce728937182176130366d9ebb6022324621ef5cfe18b36516bd295f578cf",
+      "bytes": 17662,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.norm-191.py312.nbi": {
+      "sha256": "3947aeda4c5938cf0c855fb1accda30e624329e0f0a537a35a85b7a4be69eae6",
+      "bytes": 2780,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.seed-120.py312.1.nbc": {
+      "sha256": "c7e238e3b82df49a2ab1bbf8a408f57a862cc354fd21aa7404cdd0b9e564526b",
+      "bytes": 18378,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.seed-120.py312.nbi": {
+      "sha256": "46e93f9a170f965e67691acd5dead159ea82f067ad462d707dc51b5c44f356e8",
+      "bytes": 1245,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.siftdown-296.py312.1.nbc": {
+      "sha256": "e7287f1d6456b8b3b366fb0a478915e8761526ad4aa697cf8cc3331d70290cf3",
+      "bytes": 23507,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.siftdown-296.py312.nbi": {
+      "sha256": "294c0b0795b0bd5a79de16c4cda91c132fb518f266de92982397e3b1003bf3ea",
+      "bytes": 1817,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.simple_heap_push-483.py312.1.nbc": {
+      "sha256": "23c1c2c7d1a8db0171ad535cd69e1096295a3b5c16d73e47204becc30a391011",
+      "bytes": 24682,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.simple_heap_push-483.py312.nbi": {
+      "sha256": "d4fafd9c886a7c34caef42ffecaaf8a3981c301c1c374b8bd5a7c6b45518014a",
+      "bytes": 1267,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.sort_updates_by_block-1184.py312.1.nbc": {
+      "sha256": "e2dfe00ef2c087102333037711aa5b8db59f8b8f996c5f67882e8ae45e4d78b7",
+      "bytes": 61924,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.sort_updates_by_block-1184.py312.nbi": {
+      "sha256": "a67f4f4033aa3210d3583692d43a0b2f1bd261e40d77a2c24924ede0d4d9ead7",
+      "bytes": 1776,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.tau_rand-174.py312.1.nbc": {
+      "sha256": "fd01de14c0915dd84eac9b7f8f2ffd74ee5798c2e39f26ee7d4a79aca8a96630",
+      "bytes": 16850,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.tau_rand-174.py312.nbi": {
+      "sha256": "80c0ba97ba7e120579346b20715bace885fb1eba3c26d6aad8613542948740cc",
+      "bytes": 1243,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.tau_rand_int-126.py312.1.nbc": {
+      "sha256": "0dcfc5484c8618a3ef5858bc7eded366c7622d25eb96a5089603cec5dbf66bd0",
+      "bytes": 19752,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/_numba_cache/pynndescent_46665b51f342b3300cc015fc373a46f191c6e98f/utils.tau_rand_int-126.py312.nbi": {
+      "sha256": "19a49507f588688a8d38194d413f4d36d60725f01fd67701d62f0cca1a861eed",
+      "bytes": 1247,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/cluster_marker_scores.csv": {
+      "sha256": "3f00a4b1126a99c7bc972b9c95fdc597aa09d6b3f1dc5e6443a943778059bf73",
+      "bytes": 3212,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/marker_definitions.csv": {
+      "sha256": "1379785c9ccc1b19f36c30812a3975561771173307d5bde2be2644d18332fb7b",
+      "bytes": 5521,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/runtime_memory.csv": {
+      "sha256": "e3a4d61b144767fb7029b1de8b6c2062ae8c4bf338b1da0644a51b3352c20815",
+      "bytes": 561,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/annotation/state_marker_scores.csv": {
+      "sha256": "a52ec672d823e015640be62d49fe921144bef31d0395fb748539e5c16c8bd5c2",
+      "bytes": 7063,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/gene_universe_and_hvgs.csv": {
+      "sha256": "e79a15afb35f2dece3a825332e66e7e2048cc2e7c8d4f4578bf22a4e334b3eb9",
+      "bytes": 4047269,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/per_cell_qc.csv.gz": {
+      "sha256": "ae2e81a55076f14e2fa3b50a23fc88917d09347876ac709e87bf6b29bf6f9300",
+      "bytes": 3507195,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499593.csv.gz": {
+      "sha256": "eb2c22ec53cb25c39f0a8ef025fe47e424e20c0a5e2379d0ab25c394f16d4f60",
+      "bytes": 58229,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499593.json": {
+      "sha256": "2d9fc89dc5cd620ccfe1faf0aa9fc54b0b2dc6557a39d630b687b2d39f2e6e89",
+      "bytes": 393,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499594.csv.gz": {
+      "sha256": "ebe45946ac8fb77567d7325120dbd6c2d238bf6026480aced12a28b68e8fcd9e",
+      "bytes": 50454,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499594.json": {
+      "sha256": "15f84b228a89abac859128d66f7e6cefdc4fa852550248c9293f8192e514a179",
+      "bytes": 395,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499595.csv.gz": {
+      "sha256": "834be0fa39ddc0461136bd47696dcdc257adc301a5d7028a918b93aec6ac0254",
+      "bytes": 45794,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499595.json": {
+      "sha256": "493cdd73bb968e1390c42436e6f2836b4c1667ddf9d9a06fdbc828ba29b2e373",
+      "bytes": 396,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499596.csv.gz": {
+      "sha256": "24a5a85ea220063acb36672ea35c8822d8f1707266da2157afd3bd6b77fdc5c4",
+      "bytes": 39769,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499596.json": {
+      "sha256": "6a44e1a5be6a3b41ef6e0121d675f51213915b77aed44804ccd3be445b81d03c",
+      "bytes": 393,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499597.csv.gz": {
+      "sha256": "3ed37c4ee55c476bf6b0d1039798ff2b7ee7c704a61d466d28fdb7f34d0b2e71",
+      "bytes": 50614,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499597.json": {
+      "sha256": "bba864c6363a4b858f50f1b4a6ddd71c46c6bf0810c199a616083dfd667117b1",
+      "bytes": 393,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499609.csv.gz": {
+      "sha256": "9b8e3f7e611ad687e1394783e3a00d7b8eb313d7b405b9935e2d7c61e183e8ea",
+      "bytes": 79044,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499609.json": {
+      "sha256": "e34e83af8389a002650e00e4a126391aaeebf3db2ca832cc1401634cd05a40c1",
+      "bytes": 394,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499610.csv.gz": {
+      "sha256": "295c8bcdb30e779c81e7d16ee1357b1a1a2cc7ff3974ca43c89432249f5d3b00",
+      "bytes": 46884,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499610.json": {
+      "sha256": "e268ef9e17d16a4f7dab131f2c9b439b2b0ca105ab2b116669b31ee7ee72219d",
+      "bytes": 395,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499611.csv.gz": {
+      "sha256": "e6928bab995583030c4cf19a3368f13e8cfc805708fa480cb4e39e60a9e37764",
+      "bytes": 56189,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499611.json": {
+      "sha256": "d29f0141fe38db440fa44d99fb1a9ccb321bb65bcd0474652399f351dd77939d",
+      "bytes": 395,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499612.csv.gz": {
+      "sha256": "4cf72cb1cdc3970f2a60f136fa32b9204fb861d632c3b46b79668f58c72b0534",
+      "bytes": 66940,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/doublet_scores/GSM6499612.json": {
+      "sha256": "2fe97d5d9d14eccba6688f388cc10d558a0bfedd84cac74d7937a780bd23810a",
+      "bytes": 391,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/memory_metrics_stage.csv": {
+      "sha256": "9632fd673b785cb0fb144420e1757ae7e5ec07489a4a69c320980881d5d33880",
+      "bytes": 213,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/metrics_report.json": {
+      "sha256": "d22c730a2769d5f82d23702f4d49091efa33dc16e88d1f0766e0354be6494482",
+      "bytes": 139,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/per_cell_qc_pre_doublet.csv.gz": {
+      "sha256": "8d7f54bf25c3a2ffd40b1c6b140c8e3730b4a3f2ff560b2eef64daeb1511b284",
+      "bytes": 3140993,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/qc_filter_rules.csv": {
+      "sha256": "fbd0c7e8734afce97743c300794c5bfd5c75b033d8dc76bfad4316baabd74bb9",
+      "bytes": 1441,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation/qc/qc_summary_by_mouse_pre_doublet.csv": {
+      "sha256": "d561f94df2b29435e08e684a11405e5b9b425219f7dd8d2c427ce7a0e458a930",
+      "bytes": 1156,
+      "symlink_target": null
+    },
+    "mouse_inputs/preparation_report.json": {
+      "sha256": "dcc1557a9b81f510a8ff192b97f3003acae2cc3a6439c38a16f021def23c5835",
+      "bytes": 3413,
+      "symlink_target": null
+    },
+    "mouse_inputs/prepared.h5ad": {
+      "sha256": "1ae7e9ee6d07b8775806a53529a4c20999f74388945345d0691ac643cf824227",
+      "bytes": 664696483,
+      "symlink_target": null
+    },
+    "mouse_inputs/raw_nine.h5ad": {
+      "sha256": "5efbbbed6e778d71071adca6e7cfba7b1e62de88e3e67e196a01edd1721e179d",
+      "bytes": 307043713,
+      "symlink_target": null
+    },
+    "mouse_inputs/sample_h5ad/GSM6499593.h5ad": {
+      "sha256": "2db4d43e59a717efbfaa0876f7779d1428376dab64dd86394e371afc881c895e",
+      "bytes": 40733795,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499593.h5ad"
+    },
+    "mouse_inputs/sample_h5ad/GSM6499594.h5ad": {
+      "sha256": "6c00ce845d7e2d9712a87663936839ad875dec77ab3d5f20980996415809e34e",
+      "bytes": 31894155,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499594.h5ad"
+    },
+    "mouse_inputs/sample_h5ad/GSM6499595.h5ad": {
+      "sha256": "604f3813cb7a37b758e671d2c3ec677d085bf35d710e48c7554078d67a03f84b",
+      "bytes": 28330401,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499595.h5ad"
+    },
+    "mouse_inputs/sample_h5ad/GSM6499596.h5ad": {
+      "sha256": "b9abb2254d87ea0c456fa48de89028f1c2e70aa2869acbe06ef6ce9cecf709c1",
+      "bytes": 26914004,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499596.h5ad"
+    },
+    "mouse_inputs/sample_h5ad/GSM6499597.h5ad": {
+      "sha256": "cd60cd594cba10026a63ed54c4d8c831c5193f6bb570820f667288cc214efaf6",
+      "bytes": 34634315,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499597.h5ad"
+    },
+    "mouse_inputs/sample_h5ad/GSM6499609.h5ad": {
+      "sha256": "d43074afafe1976987bf41d26984da9e3d8a833b5d2c5f42cf80b5d0bab214a0",
+      "bytes": 50005703,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499609.h5ad"
+    },
+    "mouse_inputs/sample_h5ad/GSM6499610.h5ad": {
+      "sha256": "6a9158549f8c83a8eb56d5cf431402c56edb3ed19f4527dd6e1c1e2d8eae5807",
+      "bytes": 30387101,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499610.h5ad"
+    },
+    "mouse_inputs/sample_h5ad/GSM6499611.h5ad": {
+      "sha256": "0d73928d018107272e0f9cbf74bd191a40971ce558372d45078e2e8aa030ee68",
+      "bytes": 36145707,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499611.h5ad"
+    },
+    "mouse_inputs/sample_h5ad/GSM6499612.h5ad": {
+      "sha256": "e8a7fa5ee5301f0b15f6f0a02126dfa4390bfb020bf835a59ef142603526d807",
+      "bytes": 40369057,
+      "symlink_target": "/home/liuyuchen/data/gse211713/sample_h5ad/GSM6499612.h5ad"
+    },
+    "mouse_inputs/sample_manifest.csv": {
+      "sha256": "eb5735db4a83862aaac5a947ea529950667e8a992d9819beb744f2f62d4bd218",
+      "bytes": 1111,
+      "symlink_target": null
+    },
+    "mouse_run_final/analysis_summary.json": {
+      "sha256": "727a663f409b09357783d6542ff87e511b79baaa3007b8e24b79204220a9b1bf",
+      "bytes": 11281,
+      "symlink_target": null
+    },
+    "mouse_run_final/application.executed.ipynb": {
+      "sha256": "291df7971447189f6e1ffd7af8bdab7f13f5e394f55c2a63bc6d483c71c51cbc",
+      "bytes": 686135,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/direct_subunit_RNA.csv.gz": {
+      "sha256": "1c8e0c9c4ed91ef576ffa7344f7a090b37c48f0e73be48d48304a9deefdb5c54",
+      "bytes": 215176,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/import_provenance.json": {
+      "sha256": "f247f3e668255c3a823dbc56226b438c6c087484e58be7835c2d1ca85c8fd247",
+      "bytes": 2500,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/imported_interactions.csv.gz": {
+      "sha256": "c8afb9cfa720fb73a75f8d692f2374e8706432b27dd9502ba1336d89bfa0fd28",
+      "bytes": 895833,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/input_cell_identity_map.tsv.gz": {
+      "sha256": "2ec30bb414b7bdefb0d5ce50f6c0c17e214209c6bde59462c034866c195d085b",
+      "bytes": 50517,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/mean_comparability_audit.json": {
+      "sha256": "61f9f15d7ac299c6299e6927ea85f5aba568d117465eed5128eee4cda2849972",
+      "bytes": 597,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/native_input.h5ad": {
+      "sha256": "e2ebefefcb560db6c4814fa1358836705fd6597208c325c7837235bf0d80da7e",
+      "bytes": 2207019,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/native_means.tsv": {
+      "sha256": "c8277105fe3f058c5491c2df4d79d5a1e82cc23f81ef3a08a162a85e0d07c6f8",
+      "bytes": 526719,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/native_metadata.tsv": {
+      "sha256": "858aa6c5f8da07e1bcb61e4c2854b577ab193308658b66b0f049d3560a95410b",
+      "bytes": 142659,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "3249bd42527dc821d3f24681eb98cf4a72990458b52948e93af08cc683048ac1",
+      "bytes": 484359,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "bf15f026ffbb27507df4d4886da833975091c971bd2181a0422115d9140fe4a7",
+      "bytes": 483497,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499593/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "c8277105fe3f058c5491c2df4d79d5a1e82cc23f81ef3a08a162a85e0d07c6f8",
+      "bytes": 526719,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/direct_subunit_RNA.csv.gz": {
+      "sha256": "920c7a72fee42dbebc23597309cd85c7ef771c0fb6a1f2742967692ff53064a9",
+      "bytes": 209067,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/import_provenance.json": {
+      "sha256": "f793b3f6dc87abfc71be1eb08d6beabfaab493a9270b71efbe5613d220267a4d",
+      "bytes": 2500,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/imported_interactions.csv.gz": {
+      "sha256": "b6ca9bac3595dab958cfc6b89b380581345b1b4026a8a0c562bef26996fcefbc",
+      "bytes": 866276,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/input_cell_identity_map.tsv.gz": {
+      "sha256": "91f153ea4257f50f33294719dfd35f9c10b74008a5e854f66a3339335a2b8401",
+      "bytes": 47893,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/mean_comparability_audit.json": {
+      "sha256": "7ede0a0f81f37b03226307ba011a18a18a3b2298fcfb87310310d465929689ff",
+      "bytes": 597,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/native_input.h5ad": {
+      "sha256": "69ab41dfc9c5d87c4a15d87c4e940f1aca499d8a9773be3b5de9ba97d89823b5",
+      "bytes": 1919018,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/native_means.tsv": {
+      "sha256": "13d0781a962a14de5ac9f28fe3701b07a6fe110cf1fef6919a41bdea7a586298",
+      "bytes": 472724,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/native_metadata.tsv": {
+      "sha256": "860aa37d01ae3d4a251cba4db0cc5b97324218541eabdb4d7df2f9002de72ec0",
+      "bytes": 135124,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "5aa80daa948c704b4b2a65fd99603ed6a6c87920c13cc9bb2c6397e2d6b3d1f2",
+      "bytes": 433119,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "b8512abf58f67489126f00be3786f3ad6979e14dcb9329fd623c244e25f8ca95",
+      "bytes": 423703,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499594/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "13d0781a962a14de5ac9f28fe3701b07a6fe110cf1fef6919a41bdea7a586298",
+      "bytes": 472724,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/direct_subunit_RNA.csv.gz": {
+      "sha256": "953fbb053003340c4941cf10ce2b8ecd7270784e096317dd57bb69ae996fee4a",
+      "bytes": 209089,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/import_provenance.json": {
+      "sha256": "66b020e60b2eeb8ad15fab15f4a56ab32607f089d7e302388c7e52ca5e5b7718",
+      "bytes": 2500,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/imported_interactions.csv.gz": {
+      "sha256": "8dcc53206cdf93dee528d3bc2975aaeb1e97713e76c16eedc0cf91e5a0f33345",
+      "bytes": 852605,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/input_cell_identity_map.tsv.gz": {
+      "sha256": "98aa630cdaf3299efc5ac7c705fd318aee1de2776e95dad89563d46d3b0d1734",
+      "bytes": 40604,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/mean_comparability_audit.json": {
+      "sha256": "5f6368207f102b91f5771ef93657fd30070600e7b28eb540c1579f5f587a3d37",
+      "bytes": 599,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/native_input.h5ad": {
+      "sha256": "00e02b00494d8109c7afd84c21f4d1092f4ff24ae0534c64cf6c1662a1069909",
+      "bytes": 1643423,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/native_means.tsv": {
+      "sha256": "28d97d00223b2099b38b6b8e754211b6e8417c8251cec057ce0bb64d675d459f",
+      "bytes": 450685,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/native_metadata.tsv": {
+      "sha256": "ac5bf396a35db6f7500bfbd6c11f06c110769673fd13c8b371ed3db7af4b7348",
+      "bytes": 111988,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "91f18063041845df19e61901da78d8675a7f40f999e6186bc732725885d4b1c1",
+      "bytes": 423089,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "5219c1d8f6c40aa49586bc28a003cc336be6a498f0c5ebd235622d7cfe553880",
+      "bytes": 422547,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499595/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "28d97d00223b2099b38b6b8e754211b6e8417c8251cec057ce0bb64d675d459f",
+      "bytes": 450685,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/direct_subunit_RNA.csv.gz": {
+      "sha256": "f678234cd6b8b7df51bf23d5014d0cd3a9be4400008994963cb0cf04dc1af1ba",
+      "bytes": 209917,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/import_provenance.json": {
+      "sha256": "b2f76fc802eed0ed104b6bc9a85bc563ee1ad7c006d19dcbd6853b0408a24942",
+      "bytes": 2500,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/imported_interactions.csv.gz": {
+      "sha256": "54a31af9d19a82c783a01706273c7620cc7aee129099682c27442d0f4f173e41",
+      "bytes": 858042,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/input_cell_identity_map.tsv.gz": {
+      "sha256": "24f95a4c35cabbbaa8edff146bed093d9a982c86ecead9d5f28c211e597f2b5b",
+      "bytes": 35881,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/mean_comparability_audit.json": {
+      "sha256": "ef48b78ceba649e2c219acc676648accc5dcf5b9b2fe21643fd3bb58694b0689",
+      "bytes": 598,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/native_input.h5ad": {
+      "sha256": "0889762c5998d5ca9b9332bd6f6f8cd5dbce2041853d53a02d90ded8a81957c6",
+      "bytes": 1494921,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/native_means.tsv": {
+      "sha256": "d4e8a93e81b06eae74aa6eb4321be00fc626a321bf90a43f2b72ca945a323788",
+      "bytes": 485755,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/native_metadata.tsv": {
+      "sha256": "8889d0e0e074189c437b08f455f104e53aebf5ae40a57eca16115b896bcf67a6",
+      "bytes": 98550,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "55a831bae5ad73afe5fdddd4bbeebafa6b55e64033a22d744a18094fc5c1c77e",
+      "bytes": 448196,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "e907e025af1aa7702936dc0d9862357c91461c2ae1e096101275cec3a1400f4c",
+      "bytes": 448597,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499596/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "d4e8a93e81b06eae74aa6eb4321be00fc626a321bf90a43f2b72ca945a323788",
+      "bytes": 485755,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/direct_subunit_RNA.csv.gz": {
+      "sha256": "f2f80a427a3e7c1d54af93faffabd26982d71892c5f3d51d76d6750fc47908bf",
+      "bytes": 211898,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/import_provenance.json": {
+      "sha256": "41a3c591abfd6e18adfa5597f7b89d95659dc6ec163f93ad5123ce071bdd4262",
+      "bytes": 2500,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/imported_interactions.csv.gz": {
+      "sha256": "fe27d8bd6240acae1b51f8ffcb7771f8b8d8e7bb063640bdae055e02d0709773",
+      "bytes": 865244,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/input_cell_identity_map.tsv.gz": {
+      "sha256": "6fb12cfd8a76f097c54fb06ddfeaef1b8d5b1c5beb51154dc6e0041bacca4b8f",
+      "bytes": 45566,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/mean_comparability_audit.json": {
+      "sha256": "50bd208cedc30e4735aa0f57c384d02e0bd56aed1f798f7484809ee00cede407",
+      "bytes": 598,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/native_input.h5ad": {
+      "sha256": "440057c0aed0e532aeaad09b7a7a093bcd6b81bfa06634350eb09fbeeea038a9",
+      "bytes": 1943529,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/native_means.tsv": {
+      "sha256": "f48b81e9f393a65899788f05b2f2f8b17eec86329bf79d9b23bed98287a980ca",
+      "bytes": 492630,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/native_metadata.tsv": {
+      "sha256": "e586d5ffd529bb9ab023a8ac8b9899d26d45f885d6092929090afb2167cb28ea",
+      "bytes": 128224,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "0257a9d40f9fdba78500e0d7cd2dcbeafba72e3ae9721894f5e17dc537441e9c",
+      "bytes": 452726,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "20080b375ae3fa668cc43143134d9f1f844b634020156d6679cb464c834a11db",
+      "bytes": 453006,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499597/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "f48b81e9f393a65899788f05b2f2f8b17eec86329bf79d9b23bed98287a980ca",
+      "bytes": 492630,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/direct_subunit_RNA.csv.gz": {
+      "sha256": "c8303bd2012bc6742da3e9d8e2aab3097255c2909193ffb9a47e3844d6c20f87",
+      "bytes": 213304,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/import_provenance.json": {
+      "sha256": "e95e4899e148b8e5ef544c1153122342f8b28407a18f68139b4f415376796284",
+      "bytes": 2502,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/imported_interactions.csv.gz": {
+      "sha256": "5c91d2e5830b246a210fdb546974da943585894cd43ac94beafbf870a361398f",
+      "bytes": 873062,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/input_cell_identity_map.tsv.gz": {
+      "sha256": "1341c5e4488e08996c21670154f802f1c006f8b1d88b42c0395fbe2358340483",
+      "bytes": 64271,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/mean_comparability_audit.json": {
+      "sha256": "73ee9cde5a1ce3be47b72899eb8c53ddd2a78447de6c0814f75ca26713e152a5",
+      "bytes": 599,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/native_input.h5ad": {
+      "sha256": "9c3441e291d7d93a9d3da42a595a61015bf5702ef1065003c03b8cfe656bd909",
+      "bytes": 2618941,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/native_means.tsv": {
+      "sha256": "d30cddda00c18cc9f915c4b6acb2c6bebb9f664a0db8bf854cce5228700923f3",
+      "bytes": 503685,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/native_metadata.tsv": {
+      "sha256": "a42c3cc6e41dcc43bb23820e843d98657fde1951ad2abe687b2ba572f3990604",
+      "bytes": 182557,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "ce1d0302f1423962681507e5d1049b3937b90cc9027a8c4f3daaeceb4299601d",
+      "bytes": 458383,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "96f8078ea10fecde1dec7b57f65bac96c062a15e4047b1c9b2f1ac2bf6579b0a",
+      "bytes": 459082,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499609/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "d30cddda00c18cc9f915c4b6acb2c6bebb9f664a0db8bf854cce5228700923f3",
+      "bytes": 503685,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/direct_subunit_RNA.csv.gz": {
+      "sha256": "ea2ac26c553f8e649f5da01806303808e09f1d35fde57b5641e6d0aca1bcb231",
+      "bytes": 207399,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/import_provenance.json": {
+      "sha256": "37c4f8a10aebc7d945a555bdcee093a7375f498481b502fbb7286468611692a8",
+      "bytes": 2502,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/imported_interactions.csv.gz": {
+      "sha256": "59ee1c72092466ce2f8eb12e4f177e76996a1898168ff233d797bac81461b186",
+      "bytes": 872323,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/input_cell_identity_map.tsv.gz": {
+      "sha256": "82dc547d73f4971c410bfa93482d57566e862250a53dc2969a8190ab72a378ba",
+      "bytes": 39892,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/mean_comparability_audit.json": {
+      "sha256": "5476d3d7ac7d5d9c904bf3f60e0f5b8a22beb60b790514e2894b4509d8939e1e",
+      "bytes": 598,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/native_input.h5ad": {
+      "sha256": "f651a7d5525d78351df5ec86e9ea716859b64bd14e632a0d189b7d16f5a98ac9",
+      "bytes": 1604126,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/native_means.tsv": {
+      "sha256": "dd96e162c2b2fe7b287b3058261fa622f17f9b52bb224a448bb30fa9ca904c60",
+      "bytes": 481893,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/native_metadata.tsv": {
+      "sha256": "291878022882c75ab4631ab7caf3a04009352f0fc15074c2d7e8830062b1a82d",
+      "bytes": 110822,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "c7c154e82a2fd306165fdf7b14a9f6d351483de44bf6017a50534378c15390e9",
+      "bytes": 451866,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "9c757bb9f961bf97da58ce571215ff040745d1520f6940a012e55177705a3d45",
+      "bytes": 451469,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499610/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "dd96e162c2b2fe7b287b3058261fa622f17f9b52bb224a448bb30fa9ca904c60",
+      "bytes": 481893,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/direct_subunit_RNA.csv.gz": {
+      "sha256": "7b73a056cacc06382be5dc99ebd9379ef783deaec1bf1adb56c0c17e7b8787b4",
+      "bytes": 213422,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/import_provenance.json": {
+      "sha256": "2ddc293a51034e2eb95ff08c5a42e61b9bbaa2dfdcd4ef108f0efd8e0f581332",
+      "bytes": 2502,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/imported_interactions.csv.gz": {
+      "sha256": "e8de1d0621d77ec0a4fbc0a9a0f686b1d2d57656beb1303ce062d0a1127cf06e",
+      "bytes": 880220,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/input_cell_identity_map.tsv.gz": {
+      "sha256": "1f5ded9c050983522dd264955c80e6e9c484ef7fcc753e058e577fde30c1845a",
+      "bytes": 47032,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/mean_comparability_audit.json": {
+      "sha256": "85970e365eb97036e193b94b93300eff25c971e84ba660894745d691cfd91d17",
+      "bytes": 598,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/native_input.h5ad": {
+      "sha256": "d38f2e02571d2b9cf5d62598ca1cb83d6b771c38fcf96348c9b417ef89a1f70c",
+      "bytes": 1974416,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/native_means.tsv": {
+      "sha256": "24d6b573408fe6e1f0fa03e789460bc2fe3fa3e0bdabbf4ca4d2aa5bc4451632",
+      "bytes": 507110,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/native_metadata.tsv": {
+      "sha256": "9c78cd7d59c2e816c3bf05995c94dbee1f5eba61038f0bb74c8138ba5d46af21",
+      "bytes": 132244,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "d093c994a19e83dbab3d7c7b0a554cb65f8a5fe2fdd08bcd5cef13fdb4a3383c",
+      "bytes": 465836,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "ba1066c6cb019e1ec63d76954cfd4eba3d7b4e4b5adf2b8fd6498ac8eb033d2d",
+      "bytes": 466276,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499611/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "24d6b573408fe6e1f0fa03e789460bc2fe3fa3e0bdabbf4ca4d2aa5bc4451632",
+      "bytes": 507110,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/direct_subunit_RNA.csv.gz": {
+      "sha256": "f5534ac5b66e80ac48ecd4512a7ba29c8529f730075980c4bad6c5e98f187b3b",
+      "bytes": 207802,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/import_provenance.json": {
+      "sha256": "0fddbb8fb8a2fb78b06849aa424d83af1d22818a71c57247b5cedbdbbdc2e34b",
+      "bytes": 2502,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/imported_interactions.csv.gz": {
+      "sha256": "8bbfeff65a710aaa025ef3d0221e227802bef4a5e60fd26820937d7e120f54b9",
+      "bytes": 885031,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/input_cell_identity_map.tsv.gz": {
+      "sha256": "19d83108c2cd25ceb1b9a23423c7adde0d38d7a95552b1e14af63a145b327cf2",
+      "bytes": 53679,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/mean_comparability_audit.json": {
+      "sha256": "87d3fd82e9e63e35e09f4156b2d1629929d9168207fe706832fd19c5d041261a",
+      "bytes": 598,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/native_input.h5ad": {
+      "sha256": "4aa820831d3c2d206f9895a299e275cf55ba93b26795350033aa2cc911493668",
+      "bytes": 2099095,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/native_means.tsv": {
+      "sha256": "c82ba81f3feb0620e8a4a001d6c45105b0b7217ec58bc366d864ffd51f3dbaf6",
+      "bytes": 459973,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/native_metadata.tsv": {
+      "sha256": "5f5b828887e9436143efd27b564a2fc301d9723556ebc4c948077cda808d8743",
+      "bytes": 150074,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/raw/simple_analysis_deconvoluted_per_mouse.txt": {
+      "sha256": "eb69469a5276d6a631748222ce5307e92c48a9a87e06fb7912f3f4c85ee7b1ac",
+      "bytes": 417196,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/raw/simple_analysis_deconvoluted_percents_per_mouse.txt": {
+      "sha256": "a0132c21530838677ba0269176ba30f4a4467bbc8b5047abb8a9089a66f3a952",
+      "bytes": 416558,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/GSM6499612/raw/simple_analysis_means_result_per_mouse.txt": {
+      "sha256": "c82ba81f3feb0620e8a4a001d6c45105b0b7217ec58bc366d864ffd51f3dbaf6",
+      "bytes": 459973,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/directional_protein_interaction_universe.csv": {
+      "sha256": "a10fbcc000a6927defcbb0d9ec52a855bb7105086d87770ebe309f3b3e8525d7",
+      "bytes": 419879,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/native_input_feature_map.csv": {
+      "sha256": "cbc86bd3a3921dd0de0ccaba3d7d6e710b83ff2738463c0edd6e36b6c321b88a",
+      "bytes": 111319,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/protein_orthology_mapping_audit.csv": {
+      "sha256": "b6674cdab2210a7ece40f322f9ba03172e7088c0d54111215d60d944b5f5ea86",
+      "bytes": 140671,
+      "symlink_target": null
+    },
+    "mouse_run_final/cellphonedb/run_provenance.json": {
+      "sha256": "882dd6a19d01f8a703554634ba77323e5c2a6fcb7ec5615f7d56079c52faf4fa",
+      "bytes": 8899,
+      "symlink_target": null
+    },
+    "mouse_run_final/checksums.json": {
+      "sha256": "ece7add329028be140100b90aecf1b767a65cbdd1da0e4b58e843acdbfa7bd85",
+      "bytes": 16539,
+      "symlink_target": null
+    },
+    "mouse_run_final/communication_candidate_samples.csv.gz": {
+      "sha256": "b91a7c116490daaa3c1f374f1f1e3ff820b1350f07d85089d67891bb97468c32",
+      "bytes": 4559211,
+      "symlink_target": null
+    },
+    "mouse_run_final/communication_condition_contrasts.csv": {
+      "sha256": "10a4bd621a0ec96b5f049b873569d5e0e4ca8422c9cf8975b91c4555e3b01977",
+      "bytes": 2555272,
+      "symlink_target": null
+    },
+    "mouse_run_final/displayed_candidate_samples.csv": {
+      "sha256": "9d20c4e0388e2fb7f98c3c2d2686d441b2747f1a254af6bb4218cf1341d9995e",
+      "bytes": 145035,
+      "symlink_target": null
+    },
+    "mouse_run_final/displayed_candidates.csv": {
+      "sha256": "75f17dea25195cb7fcec96b3b1c6c0503aa431391507506d3f5db628b8163b0c",
+      "bytes": 5727,
+      "symlink_target": null
+    },
+    "mouse_run_final/displayed_integrated_evidence.csv.gz": {
+      "sha256": "c1ceaa8318fe6b01cfbc28c1b64a608875efceb3e4c00a7b9636f4c815203ca2",
+      "bytes": 18499,
+      "symlink_target": null
+    },
+    "mouse_run_final/environment_verification.json": {
+      "sha256": "532a71867839e00fb9958b921369d58a0c53f11b972bb35bc0ffdd2a7d2e1c40",
+      "bytes": 11666,
+      "symlink_target": null
+    },
+    "mouse_run_final/evidence_join_audit.json": {
+      "sha256": "e14b7c204b689be94e941d140e1978179ab4722ddac6876e351f57ad7ddb86cd",
+      "bytes": 578,
+      "symlink_target": null
+    },
+    "mouse_run_final/execution_receipt.json": {
+      "sha256": "85db14cd252e9f9f5da2833db9bb03e83f23b16dc0b5f461c5ec0501b2cf663c",
+      "bytes": 3510,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/communication_candidates.pdf": {
+      "sha256": "d4aa47afb8a952aac0101037d582bb5dc1199ba89cda34f9217cc12826455ece",
+      "bytes": 47165,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/communication_candidates.png": {
+      "sha256": "7be0444bd8c6958e633d3d3aa1281802cffb5db00a06369a786f30d56835f0f7",
+      "bytes": 237821,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/communication_candidates.svg": {
+      "sha256": "e5838a382df86eca955299a201710eaaed29d404354dcb344e408578b96a3063",
+      "bytes": 38026,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/receiver_programs.pdf": {
+      "sha256": "7d7fdc7adc6f8bdea35fd2007bdf95eb57a57ae8c60b50b85e34dbf908762dd4",
+      "bytes": 17781,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/receiver_programs.png": {
+      "sha256": "b1faa3b7cb7275704db1fac1749e760eb6d563ba604d2906b7b82f55ddcf1f17",
+      "bytes": 79937,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/receiver_programs.svg": {
+      "sha256": "b3934ad1df8ed75365fa2562cda6451480ac1d12eab49c86bc5616fc80025069",
+      "bytes": 18711,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/state_geometry.pdf": {
+      "sha256": "6bf8895f7ba41bf71aa078e62b22e5ba2f976510e6911d154ee1d7b5c580751e",
+      "bytes": 17568,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/state_geometry.png": {
+      "sha256": "a579f3d6d400cfb56c9f60200ed02b5e4ff9535c3e657d5e5395d296bea1059c",
+      "bytes": 92625,
+      "symlink_target": null
+    },
+    "mouse_run_final/figures/state_geometry.svg": {
+      "sha256": "1f153096411a356cfa79ba8133f939c9624433ca1ccf1dd3f1897c3fcdd07915",
+      "bytes": 25596,
+      "symlink_target": null
+    },
+    "mouse_run_final/gene_contributions.csv.gz": {
+      "sha256": "258d50dd29c16c0bac6bfdd8044f85cdc14be889b6b8abb2867467a000a2cca3",
+      "bytes": 1036873,
+      "symlink_target": null
+    },
+    "mouse_run_final/integrated_evidence.csv.gz": {
+      "sha256": "e0361ea2c0e025d17af6de34f479ded9835dd876a72a6699163db1b5de657531",
+      "bytes": 7182308,
+      "symlink_target": null
+    },
+    "mouse_run_final/interaction_program_links.csv": {
+      "sha256": "11ac8077a97356208d971ca9fd2ca48ab51fd810cf49b862bd91fc06719f4b16",
+      "bytes": 612215,
+      "symlink_target": null
+    },
+    "mouse_run_final/mapping_audit.json": {
+      "sha256": "c62969d807fb3ba6150a36e0569a52d81e4e2028eb1514c15dfccd859c52e48c",
+      "bytes": 1036,
+      "symlink_target": null
+    },
+    "mouse_run_final/molecular_accounting_summary.csv": {
+      "sha256": "6efb1236f4b68cd9dad46f1b27e323aa3f896ba53132a6d84f82bdb6309b3cb6",
+      "bytes": 288,
+      "symlink_target": null
+    },
+    "mouse_run_final/population_coverage.csv": {
+      "sha256": "5abfc76271d9b90ac5596aeed2176eb67f04cad92d490306c18111b2a48a9dc0",
+      "bytes": 6222,
+      "symlink_target": null
+    },
+    "mouse_run_final/program_contrasts.csv": {
+      "sha256": "4ead30c890bb7f9d411d6edb3ad6ff1b39b85a9a72d99a3b29d74fb243dfcaef",
+      "bytes": 2424,
+      "symlink_target": null
+    },
+    "mouse_run_final/program_contributions.csv": {
+      "sha256": "aebaff5b69abe23ff5d9556b924eca18560fd4057a98eef9c340e21418e6e31c",
+      "bytes": 338,
+      "symlink_target": null
+    },
+    "mouse_run_final/program_membership.csv": {
+      "sha256": "bcc7381fdca5c59aab2ad69aaf9e46638d71fee73e0f8503d6f6cc07b3bb947b",
+      "bytes": 1974,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_audit.json": {
+      "sha256": "3eacc08bdf7aa6548e64a4e079d515a31204674f7c9c0e17ef16ad3a47fa5c32",
+      "bytes": 28412,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_coverage.csv": {
+      "sha256": "386a6b25cdb02b4a938e75b28b21e736cc901e36d6f5214b1f0375f719ecda4c",
+      "bytes": 5396,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_high_confidence_geometry.csv": {
+      "sha256": "c46052aade9429ce02c0f06a4143a00e5fdb14d1c863f64f21628b7c644732d1",
+      "bytes": 712,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_high_confidence_program_contrasts.csv": {
+      "sha256": "8025a67d07056a88abfa3c4ff1b4c550e0d1501147fcf4ded52b545383855dd9",
+      "bytes": 1012,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_high_confidence_sample_centers.csv": {
+      "sha256": "1d3deeb19e8623e15d661a9f4d25f6f481e34c82d3b889ef980a9008913f1c23",
+      "bytes": 35514,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_high_confidence_sample_programs.csv": {
+      "sha256": "7d1281210a93785edc35d66d0cba0d574f308d1cc842b65a754e8953d5620c0b",
+      "bytes": 4130,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_lineages.csv": {
+      "sha256": "228d0286b93d467e3a3383e5be99bbcb5f20c507ace1a8e78c405347ff22de70",
+      "bytes": 51096,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_markers.csv": {
+      "sha256": "60ebe10cecef76b629a1aa8533c123ebaa6861feb80cfe5c02ebc3a92c69c6bb",
+      "bytes": 348362,
+      "symlink_target": null
+    },
+    "mouse_run_final/receiver_specificity_refined_composition.csv": {
+      "sha256": "c371a6ce8ed13a024b89ec5d09dca560cc70399d71532e23750c6cd4b2a56010",
+      "bytes": 17630,
+      "symlink_target": null
+    },
+    "mouse_run_final/refined_composition.csv": {
+      "sha256": "9bdcd0210c1e47763a7e3a67a513655276bd97ce9c7cfbda7fce2c7a70310a55",
+      "bytes": 15313,
+      "symlink_target": null
+    },
+    "mouse_run_final/representation_estimator_sensitivity.csv": {
+      "sha256": "d73dc772438e657b6c90294e680da0d40681c5cc80bfce611dbe674fc1280bb3",
+      "bytes": 2222,
+      "symlink_target": null
+    },
+    "mouse_run_final/sample_centers.csv": {
+      "sha256": "98c0c72e672964caa2c61c260f5384df893fd448637076ec86f3b32b0fc72e45",
+      "bytes": 118155,
+      "symlink_target": null
+    },
+    "mouse_run_final/sample_contrasts.csv": {
+      "sha256": "c4d8e5296f92bf9782e57a7754e26003ec8ec2741add555ae84d10bda81e56e6",
+      "bytes": 784,
+      "symlink_target": null
+    },
+    "mouse_run_final/sample_programs.csv": {
+      "sha256": "2c8e100c181d59e3d2fa608169851202339bea16b2d8673b70080b3602500ed9",
+      "bytes": 22061,
+      "symlink_target": null
+    },
+    "mouse_run_final/state_effects.csv": {
+      "sha256": "66cba78f8464160493f8fd9d7df890eef9fcd4e8764d3be9534297af714b6765",
+      "bytes": 1527,
+      "symlink_target": null
+    },
+    "kang_run_final/analysis_validation.json": {
+      "sha256": "c22c968dc9b51e05351c313b71577d7136348b3b2f03fe1e704a3abd5bc3e739",
+      "bytes": 1161,
+      "symlink_target": null
+    },
+    "kang_run_final/application.executed.ipynb": {
+      "sha256": "518cd05f1019dc7857acbfee34cc8434795369da9c790b5d9a6eca0f6a23baf6",
+      "bytes": 3322854,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/counts.h5ad": {
+      "sha256": "72682c41c226b3fa3ae8b47e07c42224ac14b1ce87693a07faac7e562b4e7363",
+      "bytes": 5722946,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted.tsv": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/means_result.tsv": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/metadata.tsv": {
+      "sha256": "bdee1bc250593308a0971f8534268d21de750159e3d5e1b7d7975dc50d748e79",
+      "bytes": 163767,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/run.json": {
+      "sha256": "fc3e15cd822ed7fe5915f08a88b303bc877ba265d30259208e1ae9c36cf7c644",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+      "bytes": 107570,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+      "bytes": 106253,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+      "bytes": 197135,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/counts.h5ad": {
+      "sha256": "02c971807a453ae77a4bf0f6937986815610e7cff44e435d4ef93d86d8084725",
+      "bytes": 5199526,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/deconvoluted.tsv": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/deconvoluted_percents.tsv": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/means_result.tsv": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/metadata.tsv": {
+      "sha256": "8e4f9538fa9c39a7bba497755366668727f5e835d91f91411a385c6a8a90eff9",
+      "bytes": 140773,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/run.json": {
+      "sha256": "48e9c0958ffaf66a907c5c517e43bec52bee3c26896ad6cc184196699b0fe01b",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+      "bytes": 93273,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+      "bytes": 92918,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1015_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+      "bytes": 176662,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/counts.h5ad": {
+      "sha256": "f8da9a59a8c31272ae1d6a6c6773cd73c5340e0b0f60806f9803e7ae544f13ad",
+      "bytes": 3735482,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted.tsv": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/means_result.tsv": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/metadata.tsv": {
+      "sha256": "306eec83b15c2402b6040ce205c30aaadf6a5e680c9723f2f5c0e620fd589ed3",
+      "bytes": 103071,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/run.json": {
+      "sha256": "a1979b365be60d163ac49bbd8a18ab634f5ebbd912c5a3daa5e7a97f42e71bea",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+      "bytes": 82023,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+      "bytes": 81324,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+      "bytes": 151182,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/counts.h5ad": {
+      "sha256": "cb6757f08d4a5129771988337c77d7374f7ca9c9837fa488b9a7935674173b78",
+      "bytes": 3635680,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/deconvoluted.tsv": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/deconvoluted_percents.tsv": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/means_result.tsv": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/metadata.tsv": {
+      "sha256": "a7d935dad598f2471952cbf580c44acd3a18672ee653ca56c0c1215b47515ed2",
+      "bytes": 97728,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/run.json": {
+      "sha256": "a0cd9eab3680aa0aabee3fa12a285007193b3b1e095dac5953cf15212a2ad3a6",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+      "bytes": 71063,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+      "bytes": 69789,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1016_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+      "bytes": 123654,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/counts.h5ad": {
+      "sha256": "21906e975b44f0e422c3d72d872a0cdd93f3d12f9e1b5f60f51f2fe33f27242f",
+      "bytes": 2540003,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/deconvoluted.tsv": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/means_result.tsv": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/metadata.tsv": {
+      "sha256": "5f726b57f43a13e2c5d4e7cc9cd7d048b4df97a3f21a205d0833805d4e10ee6a",
+      "bytes": 50523,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/run.json": {
+      "sha256": "42b4a8f398079d7b8837bc05ad43ae36e714fea2034ed139207bd02435d6676b",
+      "bytes": 539,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+      "bytes": 69250,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+      "bytes": 68224,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+      "bytes": 129060,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/counts.h5ad": {
+      "sha256": "e93214547618d016f28383b2b786fcf216755354f02a7921937273ef80dfc0f6",
+      "bytes": 3174288,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/deconvoluted.tsv": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/deconvoluted_percents.tsv": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/means_result.tsv": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/metadata.tsv": {
+      "sha256": "fe660b087607d83dd7e9642b828bcc6e0ab33e568b145eb70f94d45c2e519359",
+      "bytes": 68731,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/run.json": {
+      "sha256": "b25a29f9182027d0ee787d2a91205392dc0bbf84ebcd2e2fbf17657a6bb34bd2",
+      "bytes": 539,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+      "bytes": 68009,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+      "bytes": 67911,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_101_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+      "bytes": 119389,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/counts.h5ad": {
+      "sha256": "6639dfca6c8a5ced4b14f2e59f7eb096330d665b4e45a0c517363550596e22cd",
+      "bytes": 1766061,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted.tsv": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/means_result.tsv": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/metadata.tsv": {
+      "sha256": "929944f7b774254e734a123b3f10a9672df741dc348892876e6c6f53d0629d9a",
+      "bytes": 27840,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/run.json": {
+      "sha256": "a99e49e5940593ad03916233d222df230da92058f5e7c85a8f6531674be6dfa7",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+      "bytes": 55995,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+      "bytes": 54903,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+      "bytes": 105165,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/counts.h5ad": {
+      "sha256": "63a4e5e1ebd79d6946e867e4181d9f5e0e28150fae9c86ec4b5c2defde0f0e0c",
+      "bytes": 2113932,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/deconvoluted.tsv": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/deconvoluted_percents.tsv": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/means_result.tsv": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/metadata.tsv": {
+      "sha256": "348f88624bcf2963a1e1fdcd32d0e8f602d3f57eba0d083e3acd230ca86c1415",
+      "bytes": 38656,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/run.json": {
+      "sha256": "028f6d5f64d5cd897756a0033866a3ae8396dbb47ac0c1749efab90f26deaa9b",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+      "bytes": 52678,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+      "bytes": 51677,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1039_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+      "bytes": 102714,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/counts.h5ad": {
+      "sha256": "116267e8d7da9d486cdfffdb980a83a7a92a6ec401350fb49af5ac55f9bbe58c",
+      "bytes": 1919819,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/deconvoluted.tsv": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/means_result.tsv": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/metadata.tsv": {
+      "sha256": "30ba029828adf995b45ae1cd03a96993ffb6ff3d17def3c66ffc6da37092c6d1",
+      "bytes": 30754,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/run.json": {
+      "sha256": "efdb23bceb56ab200d9844cda04ea59b953b84f409cd1a2cece322d0cb22c91d",
+      "bytes": 539,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+      "bytes": 51991,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+      "bytes": 51476,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+      "bytes": 88465,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/counts.h5ad": {
+      "sha256": "e568652471a829a0825dc05d5c65cada79b3c46a8d4328d401eaca0f99a10280",
+      "bytes": 1952298,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/deconvoluted.tsv": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/deconvoluted_percents.tsv": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/means_result.tsv": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/metadata.tsv": {
+      "sha256": "03f85e457c4a0a8ee93e8d83e61a1dea2a957f5275cc0e4bda47a67eea80b593",
+      "bytes": 31008,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/run.json": {
+      "sha256": "b5cc56fa2aa47066fbdf24d543628b3ca11dfbad16b974ad3ffb13798d918eca",
+      "bytes": 539,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+      "bytes": 60546,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+      "bytes": 57698,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_107_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+      "bytes": 114328,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/counts.h5ad": {
+      "sha256": "b25dbe70215757568db457b56c2c58ea1ba30464c4a2a2df73a6fe9ed44894b9",
+      "bytes": 4199190,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted.tsv": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/means_result.tsv": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/metadata.tsv": {
+      "sha256": "aa7b5f0bb6eb2db44d18445d7dabaac575629bc19f39ff513c92a8482eeadd56",
+      "bytes": 112267,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/run.json": {
+      "sha256": "111c48e2dc577573f0c4d3449bedc9d68e42778b6ff1293cb6b5d894f76c0ba3",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+      "bytes": 95508,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+      "bytes": 95478,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+      "bytes": 174313,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/counts.h5ad": {
+      "sha256": "3727829d2868948790e1d8a938654c2e9e279e82da8bf6428cd078a1e8c6784e",
+      "bytes": 3559181,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/deconvoluted.tsv": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/deconvoluted_percents.tsv": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/means_result.tsv": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/metadata.tsv": {
+      "sha256": "d94063153ba2731e9a6af527783bbfe02243555ba99dc3875f5a88d174d7f457",
+      "bytes": 87145,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/run.json": {
+      "sha256": "1e20afb123d944f14b1df77c4215254011613a5ec1cc1732f8e6ed798c714423",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+      "bytes": 74436,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+      "bytes": 73974,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1244_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+      "bytes": 142338,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/counts.h5ad": {
+      "sha256": "58713a72f63177dcccac2d068e985dd7edb80305650ab66bcb0a469f5c0a69a1",
+      "bytes": 4533275,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted.tsv": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/means_result.tsv": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/metadata.tsv": {
+      "sha256": "0ebecd2e1009c78b2a9bf38148bc2f7beb0e3ab38f49350c20135af9c962f12c",
+      "bytes": 124821,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/run.json": {
+      "sha256": "96f5b84ced39e87072af409a43bfc95aab8b597b34bbb6fded4aa75d51da4099",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+      "bytes": 95411,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+      "bytes": 95352,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+      "bytes": 174787,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/counts.h5ad": {
+      "sha256": "1351537b38fcb590449be5227e2f2ed0466a51358887e128b1d097f452b5c26f",
+      "bytes": 4472942,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/deconvoluted.tsv": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/deconvoluted_percents.tsv": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/means_result.tsv": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/metadata.tsv": {
+      "sha256": "705e9c1a20238aa6f7257a4437a785621e8c9650b4ba89a8475bc864df6b97f2",
+      "bytes": 120209,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/run.json": {
+      "sha256": "2c2e56afd4a70e22ff21675de106f1878dbf47daf0451974db23e43a9b4b7a3e",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+      "bytes": 80661,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+      "bytes": 80302,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1256_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+      "bytes": 156554,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/counts.h5ad": {
+      "sha256": "f3cfc4d0b2e3cb25c5dbfa8dbe1d623d9adf40c91315ff296c86d3cb5f18bc10",
+      "bytes": 4192421,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted.tsv": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted_percents.tsv": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/means_result.tsv": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/metadata.tsv": {
+      "sha256": "c659fe2682a380efd3062e9a9ffdaec9c5f462bef24d16cb8d97d8f0191b5085",
+      "bytes": 120527,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/run.json": {
+      "sha256": "fda40c2c947851ff8367e555994f40ce25e4ef7244fde83c45345fb9f3cebb3a",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+      "bytes": 96233,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+      "bytes": 96051,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_means_result_frozen.txt": {
+      "sha256": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+      "bytes": 176255,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/counts.h5ad": {
+      "sha256": "e17b2f1e6f5e38e4cb2c096ec517d6788c8169d2c6446a379dbb48579e6bbe56",
+      "bytes": 5187022,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/deconvoluted.tsv": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/deconvoluted_percents.tsv": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/means_result.tsv": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/metadata.tsv": {
+      "sha256": "e51ce6ff0931282f9374ed3474f85b92d7a7262119854a51e1be3b5761c028f9",
+      "bytes": 151143,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/run.json": {
+      "sha256": "af7288a92706a4587b43c303e1c04f086521d4966c74447bd4f3ef6899700800",
+      "bytes": 540,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_frozen.txt": {
+      "sha256": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+      "bytes": 87147,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_percents_frozen.txt": {
+      "sha256": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+      "bytes": 86937,
+      "symlink_target": null
+    },
+    "kang_run_final/cellphonedb/GSE96583_patient_1488_stim/simple_analysis_means_result_frozen.txt": {
+      "sha256": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+      "bytes": 148874,
+      "symlink_target": null
+    },
+    "kang_run_final/communication_provenance.json": {
+      "sha256": "e978e2b105dfb74442912af93d2d54a6e4832f84421668280df4859ce025e91a",
+      "bytes": 81711,
+      "symlink_target": null
+    },
+    "kang_run_final/environment.json": {
+      "sha256": "b446522f4bd6598ff7ffe7eb36222d6e625092f69496d7b358edc84410cc991c",
+      "bytes": 10793,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/candidate_communication.json": {
+      "sha256": "93050181e77ae2037e53ef119cf99231fb1d7640e6f3a5ce21a1ddc7d27cfa42",
+      "bytes": 4419,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/candidate_communication.pdf": {
+      "sha256": "885c9dddea9db2ccd951ff99ffbd902426c0ff120264de3e22a39bec03404caf",
+      "bytes": 25857,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/candidate_communication.png": {
+      "sha256": "403768680a2156009feef18cbc5a8ac6a68e314a914a1db5f29cd97171d4f940",
+      "bytes": 321972,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/candidate_communication.svg": {
+      "sha256": "e7154eca328bdc0ff25c8626d5f4630e70eb42b0fda256c2ea774f66bf872842",
+      "bytes": 24661,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/candidate_communication_data.csv": {
+      "sha256": "1335c8ab1362a0d42994e9bb6d7e04dcf75b034269dd58f578713a7fd0bddaa0",
+      "bytes": 8368,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/composition.json": {
+      "sha256": "7237d92d88cdf0eb452136314546691b295ceab75be8f004e67076f914958c48",
+      "bytes": 2100,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/composition.pdf": {
+      "sha256": "d4481d231434e1544a7166ccbb0fced5fa1e6642fc87a76949b11d8f4cea2075",
+      "bytes": 20181,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/composition.png": {
+      "sha256": "1c58103fa06a0e85960d7cc75b98b95e80fa659bb6eea898a809fb0373c290dd",
+      "bytes": 189566,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/composition.svg": {
+      "sha256": "33adc97e13fccf8811adeeefd7d82a661fa3b8deaf666504cb24de9d36698315",
+      "bytes": 44067,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/composition_data.csv": {
+      "sha256": "ec4ed317412e2022014e61f3dae86f6375dd6f4be08d0884a4d2fcb7a5590b8a",
+      "bytes": 21058,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves.json": {
+      "sha256": "a0d9c1e5a0eb9848d4bd6cec7acf479ef453294df39dcf924b9e456fb978d9f0",
+      "bytes": 7843,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves.pdf": {
+      "sha256": "5884b408ce0caf3d73f34df3fc174dda157e397fa3e77fbb9c6902b8510c77f9",
+      "bytes": 295398,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves.png": {
+      "sha256": "697c8a4e9853d82832534cb3ee1a48ed544233706a3dddef1adf7970b4ef7b51",
+      "bytes": 835762,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves.svg": {
+      "sha256": "15dd41f2deb658e60b9a17aafd1408d52e3c8cd4898b9bddb51b28ebee13f359",
+      "bytes": 574651,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves_cells.csv": {
+      "sha256": "68f2a627d3269144074406ddcdfec8c66f55d06b00648e4a1c67800a65dd38a7",
+      "bytes": 2467592,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves_coverage.csv": {
+      "sha256": "872c32f24dbbd5c14afb69478a31399dbc565b590d2bb1ccb524fd1fe69209c0",
+      "bytes": 1384,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves_curves.csv": {
+      "sha256": "1f96ccde46fe32d2c6dcff90b61332f2c9be581334c1dd831691a0f1734ddd6e",
+      "bytes": 49650,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves_features.csv": {
+      "sha256": "994622b075ee55da347e31386308961726322002ed7586d7c0831852f3524119",
+      "bytes": 243,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves_panel_status.csv": {
+      "sha256": "f7bb47694b8daee0c380618c96a063cec9e29d392961da813ba58b91d962d84f",
+      "bytes": 142,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves_sample_curves.csv": {
+      "sha256": "8f56abdac0bd30a1657e545ef17ead5c1b35181328c522a0063760821c90e87d",
+      "bytes": 355351,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/native_shift_curves_sample_expression.csv": {
+      "sha256": "2824c295f1bed697b9064c495414991c83121fe4242712e37b6ae7d4c036524e",
+      "bytes": 4779,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/regulatory_programs.json": {
+      "sha256": "9bdc366447a569c4b619420c98f3c15371a2e04c908366a8c1bc988ca501029a",
+      "bytes": 3610,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/regulatory_programs.pdf": {
+      "sha256": "cff33ba991a6ebea8f7cab17203951c289756fecab646e2eec1db132d8e0b557",
+      "bytes": 28461,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/regulatory_programs.png": {
+      "sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137",
+      "bytes": 733357,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/regulatory_programs.svg": {
+      "sha256": "80a511b466686a06bc171f90eadcb5d7316ed2fad8d9d06bc0404c1d8d256c6b",
+      "bytes": 48128,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/regulatory_programs_samples.csv": {
+      "sha256": "fb827f9a01948df281d279ace5e2270ef4bc49f529034524fe99bfc7ece7cf3e",
+      "bytes": 9983,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/regulatory_programs_summaries.csv": {
+      "sha256": "cba6b95ffa2e93c8699003738e1596fcc8035b29f4df6862846b00113f5b89f8",
+      "bytes": 2790,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/state_geometry.json": {
+      "sha256": "f713c431f2abeedcfa36e5866b3bb47a7f81246ed7fc58593b6c8a99574d3626",
+      "bytes": 3129,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/state_geometry.pdf": {
+      "sha256": "50f4183910f317aa89a26da2ac3f08493af52e8596f6d2a08d849d321fecfaa7",
+      "bytes": 25319,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/state_geometry.png": {
+      "sha256": "633b77ed3a32fa21e96278271fd4f4d3727cf1f61a9df23c382b0cbc9c371c33",
+      "bytes": 388378,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/state_geometry.svg": {
+      "sha256": "ec8f4e931e38125080f8fb09cd1e73fe9d335444f73019b9454ab1175fb66b02",
+      "bytes": 28618,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/state_geometry_centers.csv": {
+      "sha256": "46f11b12265c479f65f074204a858227d5537a888bccd59a1ae1b51405ba9cda",
+      "bytes": 2889,
+      "symlink_target": null
+    },
+    "kang_run_final/figures/state_geometry_effects_30pc.csv": {
+      "sha256": "792e3508c939b3d144ba7bd78089cdd7c4b7c7dd40e4316a79657188bbb696f3",
+      "bytes": 1444,
+      "symlink_target": null
+    },
+    "kang_run_final/input_audit.json": {
+      "sha256": "8be5b81bf147303fafaee6f545df47f987e3e20c6c9a4e70c5fcabdc81979b14",
+      "bytes": 2025,
+      "symlink_target": null
+    },
+    "kang_run_final/integration_validation.json": {
+      "sha256": "d1328096d33a9a9341d74765870c4e7924a091efbc06b30d06021521ef58b811",
+      "bytes": 756,
+      "symlink_target": null
+    },
+    "kang_run_final/kernels/regcomm/kernel.json": {
+      "sha256": "6af4799a73fa0032047019476c9dfb89bd68deabe681658b0ca44546e0808e3b",
+      "bytes": 261,
+      "symlink_target": null
+    },
+    "kang_run_final/mplconfig/fontlist-v3.11.0.json": {
+      "sha256": "7ccddafa58ad43be168a3f50a9402c61f61e8a5eec2c74a366f61d884db2c05e",
+      "bytes": 184075,
+      "symlink_target": null
+    },
+    "kang_run_final/native_reuse_receipt.json": {
+      "sha256": "d5dde7cda4a2a26a7bf6d08f4e388729fc0b9fc6121cd7142c85982bac69c72e",
+      "bytes": 29590,
+      "symlink_target": null
+    },
+    "kang_run_final/normalized.h5ad": {
+      "sha256": "b0fd808ccb800328a837979b337ce8268618b00272b805f047ee74b436094ba0",
+      "bytes": 42419960,
+      "symlink_target": null
+    },
+    "kang_run_final/paired_estimator_validation.json": {
+      "sha256": "529fa25be125d03c956bd792d180adbc827a082a859ac91f77944985d4c05476",
+      "bytes": 813,
+      "symlink_target": null
+    },
+    "kang_run_final/representation_mapping.npz": {
+      "sha256": "10615bcf4c9c72c1bfb5d51d5f052694fc64a522fc8b2918d693df292ff909c0",
+      "bytes": 1088846,
+      "symlink_target": null
+    },
+    "kang_run_final/representations.h5ad": {
+      "sha256": "f6ae88f2a8ffeb8176e5029703ac1516415dd06c784fff32cdcf4fd8014a70d9",
+      "bytes": 64000790,
+      "symlink_target": null
+    },
+    "kang_run_final/review_validation.json": {
+      "sha256": "9842a5536e1f0f1859c3cf4c0b06a776015d136f6843add0aa972448b94cd1fa",
+      "bytes": 686,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/cellsign_all_priors.csv.gz": {
+      "sha256": "8180bd500c7fbcdf51baf827daa05cb7766add22e38b67d423a3be00bde2cad2",
+      "bytes": 3301,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/cellsign_bridge_audit.csv.gz": {
+      "sha256": "a92be336b233a961bda4eabee770434af95d3b684b86609b8fac131bd84b745f",
+      "bytes": 206655,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/cellsign_prior.csv.gz": {
+      "sha256": "c2e16aec22675b4ae102a26910f3613caf0baf3494c311f9fffdb457cc768209",
+      "bytes": 567,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/communication_samples.csv.gz": {
+      "sha256": "98c1928da55f7edacabe7f9d1b6a025bdfe56f305a56e18f40b09b862b90f03a",
+      "bytes": 9440600,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/communication_summary.csv.gz": {
+      "sha256": "d18e2bd8281ad362c149fcaca2dfaed36fbceb602ec8e56e5621fd2c73a45bf2",
+      "bytes": 951645,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/component_expression.csv.gz": {
+      "sha256": "20e9671750032e275c5061b86261086ee19d17b6cfcc9e1d727ff6a822707ab3",
+      "bytes": 569819,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/component_support.csv.gz": {
+      "sha256": "99df8babbd67f6938153d508528c39e68c3846c3ff2a183924d2a3ab61bccd54",
+      "bytes": 1321626,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/composition.csv.gz": {
+      "sha256": "184de9d956f27a5d75fb9c74438c7bb432297e69fbcdd7c64826cf75a23210cb",
+      "bytes": 888,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/displayed_communication.csv.gz": {
+      "sha256": "5aba7f4b754ef6c8d79f7781d41304b3bd9b2a98db4f990c3f2b6bc995b2d2d4",
+      "bytes": 1485,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/exogenous_ifnb1_check.csv.gz": {
+      "sha256": "ea3f87165d1422ee1137d7bf8940350db4267f8b849a311d0d0401b641a07f6b",
+      "bytes": 1600,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_cells.csv.gz": {
+      "sha256": "1d5d98b510b02ea5070ae53cb3ef921abf06e1481b0d41a2032691bebf9817b1",
+      "bytes": 356116,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_composition.csv.gz": {
+      "sha256": "caf5f7fc8ea0ce3da77d9511ff81cc67cd04b73b8dd97c04fdecd7d8fb1a7b42",
+      "bytes": 101,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_genes.csv.gz": {
+      "sha256": "5804091565e359f02357b49e08fa626cad11fa72bfe6095032c9dba4d65b96a0",
+      "bytes": 1213600,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_local_genes.csv.gz": {
+      "sha256": "1d7e9af7e8fb0dbd14e000e20791644cffda8693e457881092b3a479c349353e",
+      "bytes": 167,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_local_summary.csv.gz": {
+      "sha256": "8f670b45095674ccd6cc24110a010ba5a98598f00708f0096e20cb7c4e7bfdd6",
+      "bytes": 176,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_module_membership.csv.gz": {
+      "sha256": "d08f5764c2b7f3c6b2a4897169ad9a0a932afc7715ce2795f4295d8543b81bfd",
+      "bytes": 80,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_programs.csv.gz": {
+      "sha256": "0af5cbf2bd59a617faa0c44a0eb99a0fcc54d477f07865455e819074403a7b76",
+      "bytes": 116,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_regulators.csv.gz": {
+      "sha256": "54e2b6ea1717433fed8ace5daaa9765690854aa6ed93293f2a7d8c9239ff179f",
+      "bytes": 372,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_regulon_membership.csv.gz": {
+      "sha256": "3149ba747003180d45d7d2fa5632bc42209363810241f3e239f7363cfe8ce0da",
+      "bytes": 1749,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_samples.csv.gz": {
+      "sha256": "059483a9f81821df55d182041dc245cfa8d759355026f9fcd7a461bd78dd8b10",
+      "bytes": 674,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/explanation_summary.csv.gz": {
+      "sha256": "f1e3857aa697d33b8e1453ccc68fa98a70a641f6a9ec634dd4219966310d5024",
+      "bytes": 310,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/feature_order.csv.gz": {
+      "sha256": "87fb90242be9cd6a07fc9dd1fa7ab8564d0b51437d8c7d7f81aaf0612e264cac",
+      "bytes": 228987,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/geometry.csv.gz": {
+      "sha256": "0e2d8d11bce99d3d87e8c804f8851045d6ff794f82fd1d9c6a181e52bf381a15",
+      "bytes": 576,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/ifnb1_component_support.csv.gz": {
+      "sha256": "ce8f495fb58bc31b1dd2bd84669df849477f5b0d5109acfc4ae9fe9ab3dc7b44",
+      "bytes": 7597,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1015_ctrl.csv.gz": {
+      "sha256": "584c4670162342f67f3fc3782f9a789208a109b2d86512e0c75d74a7a4b752ce",
+      "bytes": 1039515,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1015_stim.csv.gz": {
+      "sha256": "6bbc2c4e02f60d6087d40d1e1e3d0d402eb31dffa9bf518283fe1af040aa6ff9",
+      "bytes": 1037461,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1016_ctrl.csv.gz": {
+      "sha256": "5ad26cb0eddd05aa76af0b1a482a413aad5f65ef4f3db331e623cfbf1b5d1778",
+      "bytes": 1011701,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1016_stim.csv.gz": {
+      "sha256": "8311719063e36db761c93570f08ade6edf536edf24639ab7b04498d5c72b4b79",
+      "bytes": 994038,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_101_ctrl.csv.gz": {
+      "sha256": "1f9c427f392a5d279651f7eb18e7e0aab0ba9174baef617ce9978431f461bf20",
+      "bytes": 992323,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_101_stim.csv.gz": {
+      "sha256": "6901d0bddfedab0361268263fba7ea10300da1b58953f315728a42a1a44b7544",
+      "bytes": 993230,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1039_ctrl.csv.gz": {
+      "sha256": "1c486a523f50eebb8207bf4d96a90f2e1eddc983f501067d66d6058ca875ca38",
+      "bytes": 979170,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1039_stim.csv.gz": {
+      "sha256": "ec50104ffc6983a76e75c1f76509a974fdee21d4f7f00718aae9b24302c2e5f2",
+      "bytes": 983803,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_107_ctrl.csv.gz": {
+      "sha256": "eca9460942da4bf4ff57f7b68f131588ec181ceb358a68943ca4072ad8573959",
+      "bytes": 973388,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_107_stim.csv.gz": {
+      "sha256": "b1800623d06237e402ffd0726128ee5f6c1e47c74b893ca791eeabf533a03c93",
+      "bytes": 964027,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1244_ctrl.csv.gz": {
+      "sha256": "2b1d6e9dcc4f4f9ebc250fdf06cb4ae853985663895a71bc1a757a87fd4c4f9d",
+      "bytes": 1023988,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1244_stim.csv.gz": {
+      "sha256": "cbe411d0cea3a7384d84561466df9aa97584a19560bcf04991e36ccd1da63a76",
+      "bytes": 1012962,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1256_ctrl.csv.gz": {
+      "sha256": "65c13705416073f0d0b4cd09ad062619cde4d7e08b54cc0bd692c98a3dab8ea7",
+      "bytes": 1031119,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1256_stim.csv.gz": {
+      "sha256": "d30755116daa448079e0fff1897487ebe8994b0eb844aa819862eb26d09d9c09",
+      "bytes": 1024902,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1488_ctrl.csv.gz": {
+      "sha256": "e5a60bc273e47f471ea62c9ec5e44b73f2e222c32cab5994b54445a20dcab6c1",
+      "bytes": 1026502,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/imported_GSE96583_patient_1488_stim.csv.gz": {
+      "sha256": "6924aee9254ae9a07f2ee99a729751bfd51d7e891d4ef05afd0ef76eb5cb18b0",
+      "bytes": 1024847,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/integrated_evidence.csv.gz": {
+      "sha256": "004fabd7bd311ead3f95fd179f646586f4656cb66174af9fa38fecabfea88946",
+      "bytes": 1822299,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/interaction_catalog.csv.gz": {
+      "sha256": "43938524e4c3c1a554d45335dc77a05112f95c143c6e28457d600288a8532a09",
+      "bytes": 33359,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/local_geometry_ordered_rank_summary.csv.gz": {
+      "sha256": "65e2ced375e50214b1c01790dc2942e178a79e97e3e1c493d6ec8cc64fb66154",
+      "bytes": 259,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/local_geometry_pair_summary.csv.gz": {
+      "sha256": "4e60a95d13e267d37402a691b7d73faf3d0efe0a31d4eacef4e02a34c02277d6",
+      "bytes": 5970,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/local_geometry_representation_summary.csv.gz": {
+      "sha256": "ff92a7fdc0fe4e7895d894c340233096edcb637cdff94562518074397ac850da",
+      "bytes": 467,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/local_geometry_state_graph_summary.csv.gz": {
+      "sha256": "4c2c5670e11deed3fccd6cf413c7a0ac882848591c32d17f722231137f576fce",
+      "bytes": 324,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/local_geometry_state_pair_summary.csv.gz": {
+      "sha256": "ebdbbf57b5c7ee93c3dea8e9e92ddd0767c0ee4643ad32db8704708f7dccf364",
+      "bytes": 4090,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/populations.csv.gz": {
+      "sha256": "273bd389f364d8858faaa41f029987cdc7b87ea294e0b6f58846ff41b4077554",
+      "bytes": 2353,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/program_samples.csv.gz": {
+      "sha256": "8b228324d99d05459cb89e9428efee0ea91869b9c8b76c27945bcfea61a0e9e4",
+      "bytes": 1414,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/program_summary.csv.gz": {
+      "sha256": "5c7e37a49f73d6c8a1cb817d6da8015e2a58463555ea9f9d8b8327f7db8accc0",
+      "bytes": 853,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/regulatory_prior.csv.gz": {
+      "sha256": "83390ca10f0cbc70e449362c250341601ee5f584c6cfd53085be06ebca3dcb23",
+      "bytes": 2101,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/representation_class_agreement.csv.gz": {
+      "sha256": "0df3976384921f607d87417dc18fa3872c7bdb9b2f415e89d056ece398ab7a33",
+      "bytes": 198,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/representation_consensus_state.csv.gz": {
+      "sha256": "ec17670b76669331045efc97ef7fbe3040a2bb3e3d3a75b7c076f91dc008e6d2",
+      "bytes": 539,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/representation_per_rep_state.csv.gz": {
+      "sha256": "c91cf6ca9d1debd5e6fff7c3e24a0288ad09b64fbc6e016166296d864386ac6e",
+      "bytes": 784,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/representation_rank_correlation.csv.gz": {
+      "sha256": "1b6d7402398cf0a2786e4985d19ae59946ebc9286a7cac5d6df22c2a6028b94e",
+      "bytes": 129,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/required_components.csv.gz": {
+      "sha256": "38d29192cabf1f73d5a4217d0483a84c322a2f82d6ef2ec2171496ee7d194a23",
+      "bytes": 10373,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/sample_centers.csv.gz": {
+      "sha256": "4c3bc31ee7cac6077eae29e0d7b2387cd348ae365322a31ad56e465acb1bfe8a",
+      "bytes": 13406,
+      "symlink_target": null
+    },
+    "kang_run_final/tables/state_report.csv.gz": {
+      "sha256": "27aaf1067758222594da87721d9e04edae0736c84e32612eb022e0369fcc8710",
+      "bytes": 1038,
+      "symlink_target": null
+    },
+    "kang_run_final/validation_report.json": {
+      "sha256": "950472609f94f5c157ce71c5b084324d92ce3703998f36285e5145dd9af65ceb",
+      "bytes": 59306,
+      "symlink_target": null
+    }
+  },
+  "file_count": 591,
+  "bytes": 1598968367,
+  "preparation_input_preserved": true,
+  "native_CPDB_run_directories": {
+    "kang": 16,
+    "mouse": 9
+  }
+}

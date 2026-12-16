@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "prior_manifest": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/audit/final/retained_full_artifacts_final.json",
+  "prior_manifest_sha256": "26fe73671b01845cc4940ef7451cef0f422c86cbd1fda909f46d2e0a63453890",
+  "verified_files": 591,
+  "verified_bytes": 1598968367,
+  "mismatches": [],
+  "historical_receipts_rewritten": false
+}

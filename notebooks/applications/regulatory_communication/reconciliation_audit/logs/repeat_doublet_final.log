@@ -1,0 +1,17 @@
+/home/liuyuchen/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-pqdm12uz because there was an issue with the default path (/home/liuyuchen/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+{"status": "passed", "gsm": "GSM6499593", "cells": 7255, "fixed_threshold": 0.25, "automatic_threshold_reported_not_used": 0.6410179187962155, "fixed_threshold_flags": 111, "score_median": 0.022574907648105075, "score_max": 0.8057851239669419, "scrublet_version": "0.2.3", "random_seed": 1729, "peak_rss_gib": 0.9654998779296875, "runtime_seconds": 5.013474509993102}
+{
+  "ok": true,
+  "sample_id": "GSM6499593",
+  "cells": 7255,
+  "raw_input_sha256": "2db4d43e59a717efbfaa0876f7779d1428376dab64dd86394e371afc881c895e",
+  "qc_helper_sha256": "786d3b658423b1d00c4c3ababe4a4e3212d0f3eebe2a84fc6e6cac5739b18082",
+  "script_sha256": "ae81bde24720f90b224439b5af03a64cff5039f3d54a7ac6842635e7efeee8fb",
+  "reference_scores_sha256": "eb2c22ec53cb25c39f0a8ef025fe47e424e20c0a5e2379d0ab25c394f16d4f60",
+  "repeat_scores_sha256": "649436c2522f2a73d4c9ab8da644a5abc3a2cbec3aa096bfeba9d058693b363c",
+  "scores_and_flags_exactly_identical": true,
+  "max_absolute_score_difference": 0.0,
+  "historical_nine_mouse_scores_available": false,
+  "interpretation": "Within-current-environment repeat only; does not explain the historical discrepancy."
+}

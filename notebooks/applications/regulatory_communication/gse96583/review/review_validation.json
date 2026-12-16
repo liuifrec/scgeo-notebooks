@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "verified_run_files": 243,
+  "executed_code_cells": 6,
+  "executed_notebook_sha256": "dd69e7430b86ded331564c72097efa091e2cccdc870077c8267c00e1834ab5bc",
+  "checked_cpdb_scores": 43396,
+  "max_score_error": 1.6052234363961304e-06,
+  "upstream_scores_replaced": false,
+  "score_definition": "minimum required subunit mean per complex, then partner mean; zero when either partner mean is zero",
+  "verification_script_sha256": "77e11b639cdbed9571a125ea6d1050440ce3e63d88568de93da947bc02e007a8"
+}

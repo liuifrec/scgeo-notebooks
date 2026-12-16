@@ -1,0 +1,160 @@
+{
+  "schema_version": "scgeo.plot_export.v1",
+  "software": {
+    "scgeo": "0.2.1",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "plot": {
+    "dataset": "GSE96583",
+    "contrast": "IFN-beta minus control",
+    "sample_design": "eight paired donor strata; shared condition pools",
+    "inference": "descriptive conditional donor bootstrap; no treatment significance claim"
+  },
+  "warnings": [],
+  "export": {
+    "formats": [
+      "png",
+      "svg",
+      "pdf"
+    ],
+    "dpi": 300.0,
+    "transparent": false,
+    "bbox_inches": null,
+    "panel_labels": {},
+    "canvas_mm": [
+      241.29999999999998,
+      165.1
+    ]
+  },
+  "style": {
+    "font.family": [
+      "sans-serif"
+    ],
+    "font.size": 10.0,
+    "axes.titlesize": "large",
+    "axes.labelsize": "medium",
+    "xtick.labelsize": "medium",
+    "ytick.labelsize": "medium",
+    "legend.fontsize": "medium",
+    "pdf.fonttype": 42,
+    "svg.fonttype": "none"
+  },
+  "figures": {
+    "png": {
+      "file": "regulatory_programs.png",
+      "sha256": "34b479739ebd138e2d4f60be9be8f4ea68335fc50963b6f046183daaba90d137"
+    },
+    "svg": {
+      "file": "regulatory_programs.svg",
+      "sha256": "80a511b466686a06bc171f90eadcb5d7316ed2fad8d9d06bc0404c1d8d256c6b"
+    },
+    "pdf": {
+      "file": "regulatory_programs.pdf",
+      "sha256": "cff33ba991a6ebea8f7cab17203951c289756fecab646e2eec1db132d8e0b557"
+    }
+  },
+  "tables": {
+    "samples": {
+      "file": "regulatory_programs_samples.csv",
+      "rows": 64,
+      "columns": [
+        "dataset_id",
+        "state_id",
+        "sample_id",
+        "donor_id",
+        "condition",
+        "pool_id",
+        "program",
+        "signed_target_expression",
+        "n_cells",
+        "measured_targets"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "float64",
+        "int64",
+        "int64"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "fb827f9a01948df281d279ace5e2270ef4bc49f529034524fe99bfc7ece7cf3e"
+    },
+    "summaries": {
+      "file": "regulatory_programs_summaries.csv",
+      "rows": 4,
+      "columns": [
+        "dataset_id",
+        "state_id",
+        "program",
+        "contrast",
+        "eligible_donor_ids",
+        "excluded_donor_reasons",
+        "interval_estimator",
+        "bootstrap_draws",
+        "bootstrap_seed",
+        "n_pairs",
+        "n_roster_donors",
+        "excluded_donors",
+        "status",
+        "mean_ctrl",
+        "mean_stim",
+        "paired_delta",
+        "ci_low",
+        "ci_high",
+        "positive_pairs",
+        "negative_pairs",
+        "zero_pairs",
+        "total_prior_targets",
+        "measured_targets",
+        "geometric_contribution",
+        "regulatory_source",
+        "evidence_status"
+      ],
+      "dtypes": [
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "object",
+        "int64",
+        "int64",
+        "int64",
+        "int64",
+        "object",
+        "object",
+        "float64",
+        "float64",
+        "float64",
+        "float64",
+        "float64",
+        "int64",
+        "int64",
+        "int64",
+        "int64",
+        "int64",
+        "float64",
+        "object",
+        "object"
+      ],
+      "index_included": false,
+      "index_names": [
+        null
+      ],
+      "attributes": {},
+      "sha256": "cba6b95ffa2e93c8699003738e1596fcc8035b29f4df6862846b00113f5b89f8"
+    }
+  }
+}

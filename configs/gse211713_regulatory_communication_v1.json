@@ -1,0 +1,189 @@
+{
+  "schema_version": "gse211713_regulatory_communication_v1",
+  "design_recorded_date": "2026-12-15",
+  "application": "New nine-mouse regulatory-program and CellPhoneDB communication application; not reproduction of frozen all-20 analysis",
+  "source_id": "GSE211713",
+  "organism": "Mus musculus",
+  "reference_assembly": "mm10",
+  "contrast_id": "control_vs_late_17Gy",
+  "condition0": "control",
+  "condition1": "late_17Gy",
+  "biological_unit": "independent mouse lung/GSM",
+  "paired": false,
+  "samples": [
+    {
+      "geo_accession": "GSM6499593",
+      "sample_title": "Ctrl_1",
+      "dose_gy": 0,
+      "time_month": null,
+      "replicate_number": 1,
+      "biosample_accession": "SAMN30429819",
+      "sra_experiment": "SRX17163435",
+      "deposited_filtered_cells": 7255,
+      "barcode_file_bytes": 37624,
+      "matrix_file_bytes": 59256597
+    },
+    {
+      "geo_accession": "GSM6499594",
+      "sample_title": "Ctrl_2",
+      "dose_gy": 0,
+      "time_month": null,
+      "replicate_number": 2,
+      "biosample_accession": "SAMN30429818",
+      "sra_experiment": "SRX17163436",
+      "deposited_filtered_cells": 6216,
+      "barcode_file_bytes": 32562,
+      "matrix_file_bytes": 45570655
+    },
+    {
+      "geo_accession": "GSM6499595",
+      "sample_title": "Ctrl_3",
+      "dose_gy": 0,
+      "time_month": null,
+      "replicate_number": 3,
+      "biosample_accession": "SAMN30429817",
+      "sra_experiment": "SRX17163437",
+      "deposited_filtered_cells": 5640,
+      "barcode_file_bytes": 29758,
+      "matrix_file_bytes": 40161404
+    },
+    {
+      "geo_accession": "GSM6499596",
+      "sample_title": "Ctrl_4",
+      "dose_gy": 0,
+      "time_month": null,
+      "replicate_number": 4,
+      "biosample_accession": "SAMN30429816",
+      "sra_experiment": "SRX17163438",
+      "deposited_filtered_cells": 4931,
+      "barcode_file_bytes": 26124,
+      "matrix_file_bytes": 38046210
+    },
+    {
+      "geo_accession": "GSM6499597",
+      "sample_title": "Ctrl_5",
+      "dose_gy": 0,
+      "time_month": null,
+      "replicate_number": 5,
+      "biosample_accession": "SAMN30429815",
+      "sra_experiment": "SRX17163439",
+      "deposited_filtered_cells": 6253,
+      "barcode_file_bytes": 32812,
+      "matrix_file_bytes": 49913584
+    },
+    {
+      "geo_accession": "GSM6499609",
+      "sample_title": "IR_17Gy_4M_1",
+      "dose_gy": 17,
+      "time_month": 4,
+      "replicate_number": 1,
+      "biosample_accession": "SAMN30429803",
+      "sra_experiment": "SRX17163443",
+      "deposited_filtered_cells": 9732,
+      "barcode_file_bytes": 49571,
+      "matrix_file_bytes": 73663750
+    },
+    {
+      "geo_accession": "GSM6499610",
+      "sample_title": "IR_17Gy_4M_2",
+      "dose_gy": 17,
+      "time_month": 4,
+      "replicate_number": 2,
+      "biosample_accession": "SAMN30429802",
+      "sra_experiment": "SRX17163444",
+      "deposited_filtered_cells": 5794,
+      "barcode_file_bytes": 30474,
+      "matrix_file_bytes": 43354276
+    },
+    {
+      "geo_accession": "GSM6499611",
+      "sample_title": "IR_17Gy_5M_1",
+      "dose_gy": 17,
+      "time_month": 5,
+      "replicate_number": 1,
+      "biosample_accession": "SAMN30429801",
+      "sra_experiment": "SRX17163445",
+      "deposited_filtered_cells": 7042,
+      "barcode_file_bytes": 36498,
+      "matrix_file_bytes": 52026335
+    },
+    {
+      "geo_accession": "GSM6499612",
+      "sample_title": "IR_17Gy_5M_2",
+      "dose_gy": 17,
+      "time_month": 5,
+      "replicate_number": 2,
+      "biosample_accession": "SAMN30429800",
+      "sra_experiment": "SRX17163446",
+      "deposited_filtered_cells": 8367,
+      "barcode_file_bytes": 43013,
+      "matrix_file_bytes": 58825877
+    }
+  ],
+  "primary_receiver": "fibroblast/stromal",
+  "candidate_sender_scope": "measured, sufficiently covered major compartments; no unmeasured niche populations",
+  "minimum_cells_per_population_sample": 30,
+  "minimum_eligible_samples_per_condition": 3,
+  "annotation": {
+    "source": "configs/gse211713_annotation_markers_v1.json",
+    "method": "existing condition-blind marker/Leiden helpers",
+    "status": "marker_inferred_not_publication_barcode_mapped",
+    "retain_ambiguous": true,
+    "umap": false
+  },
+  "qc": {
+    "source": "scripts/gse211713_qc_common.py::QC_RULES",
+    "retain_full_deposited_gene_universe": true,
+    "normalization": "log1p(10000 * raw counts / full deposited gene-library total)",
+    "raw_counts_layer": "counts"
+  },
+  "representation": {
+    "name": "X_pca30",
+    "hvg_count": 3500,
+    "hvg_selection": "existing dispersion_hvgs, condition-blind raw-count dispersion",
+    "n_components": 30,
+    "solver": "arpack",
+    "random_seed": 1729,
+    "feature_order": "deposited mouse Ensembl stable IDs",
+    "affine_contract": "X_pca30 = X @ varm[PCs] + uns[pca][intercept]",
+    "frozen_paper_representation": false
+  },
+  "orthology": {
+    "source": "Ensembl BioMart",
+    "url": "https://www.ensembl.org/biomart/martservice",
+    "dataset": "mmusculus_gene_ensembl",
+    "requirements": [
+      "ortholog_one2one",
+      "orthology_confidence=1",
+      "nonempty stable IDs and human symbols",
+      "one-to-one stable ID and human-symbol uniqueness before feature intersection"
+    ],
+    "join": "mouse Ensembl stable ID",
+    "symbol_capitalization_is_mapping": false
+  },
+  "interpretation_limits": [
+    "Cross-sectional independent mice; no pairing or longitudinal inference",
+    "Late condition includes months 4 and 5",
+    "Control individual month/age correspondence unavailable",
+    "Sample-specific technical batch and chemistry unavailable",
+    "Dissociation/capture bias limits abundance interpretation",
+    "Filtered deposit lacks empty droplets for original SoupX reproduction",
+    "Marker-inferred labels and marker programs are not independent biological validation",
+    "Orthology-translated human interaction priors support candidate interactions from measured mouse RNA",
+    "CellPhoneDB label-permutation specificity does not test mouse-level condition effects"
+  ],
+  "sources": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211713",
+      "role": "official sample design and processed counts"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-023-38134-z",
+      "role": "primary study, prior CellChat application, experimental limitations"
+    },
+    {
+      "url": "https://www.ensembl.org/info/genome/compara/homology_types.html",
+      "role": "orthology semantics"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+state,n_cells_historical,n_cells_new,n_cells_change
+ambiguous/low-quality,2547,4200,1653
+endothelial,3765,3853,88
+epithelial,9321,7670,-1651
+fibroblast/stromal,3207,3120,-87
+lymphoid,22749,22709,-40
+mast,323,308,-15
+myeloid,12434,12496,62
+proliferating,3272,3274,2

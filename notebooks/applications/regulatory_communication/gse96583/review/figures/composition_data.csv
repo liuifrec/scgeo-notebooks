@@ -1,0 +1,129 @@
+sample_id,donor_id,condition,dataset_id,pool_id,cell_type,state_id,n_cells,fraction
+GSE96583::patient_101::ctrl,GSE96583::patient_101,ctrl,GSE96583,GSE96583::condition_pool::ctrl,B cells,GSE96583::B cells,106,0.1235431235431235
+GSE96583::patient_101::ctrl,GSE96583::patient_101,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD14+ Monocytes,GSE96583::CD14+ Monocytes,207,0.2412587412587412
+GSE96583::patient_101::ctrl,GSE96583::patient_101,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD4 T cells,GSE96583::CD4 T cells,353,0.4114219114219114
+GSE96583::patient_101::ctrl,GSE96583::patient_101,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD8 T cells,GSE96583::CD8 T cells,29,0.0337995337995338
+GSE96583::patient_101::ctrl,GSE96583::patient_101,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Dendritic cells,GSE96583::Dendritic cells,25,0.0291375291375291
+GSE96583::patient_101::ctrl,GSE96583::patient_101,ctrl,GSE96583,GSE96583::condition_pool::ctrl,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,72,0.0839160839160839
+GSE96583::patient_101::ctrl,GSE96583::patient_101,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Megakaryocytes,GSE96583::Megakaryocytes,1,0.0011655011655011
+GSE96583::patient_101::ctrl,GSE96583::patient_101,ctrl,GSE96583,GSE96583::condition_pool::ctrl,NK cells,GSE96583::NK cells,65,0.0757575757575757
+GSE96583::patient_101::stim,GSE96583::patient_101,stim,GSE96583,GSE96583::condition_pool::stim,B cells,GSE96583::B cells,141,0.120926243567753
+GSE96583::patient_101::stim,GSE96583::patient_101,stim,GSE96583,GSE96583::condition_pool::stim,CD14+ Monocytes,GSE96583::CD14+ Monocytes,269,0.2307032590051458
+GSE96583::patient_101::stim,GSE96583::patient_101,stim,GSE96583,GSE96583::condition_pool::stim,CD4 T cells,GSE96583::CD4 T cells,467,0.4005145797598627
+GSE96583::patient_101::stim,GSE96583::patient_101,stim,GSE96583,GSE96583::condition_pool::stim,CD8 T cells,GSE96583::CD8 T cells,54,0.04631217838765
+GSE96583::patient_101::stim,GSE96583::patient_101,stim,GSE96583,GSE96583::condition_pool::stim,Dendritic cells,GSE96583::Dendritic cells,39,0.0334476843910806
+GSE96583::patient_101::stim,GSE96583::patient_101,stim,GSE96583,GSE96583::condition_pool::stim,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,112,0.0960548885077186
+GSE96583::patient_101::stim,GSE96583::patient_101,stim,GSE96583,GSE96583::condition_pool::stim,Megakaryocytes,GSE96583::Megakaryocytes,0,0.0
+GSE96583::patient_101::stim,GSE96583::patient_101,stim,GSE96583,GSE96583::condition_pool::stim,NK cells,GSE96583::NK cells,84,0.072041166380789
+GSE96583::patient_1015::ctrl,GSE96583::patient_1015,ctrl,GSE96583,GSE96583::condition_pool::ctrl,B cells,GSE96583::B cells,459,0.1676406135865595
+GSE96583::patient_1015::ctrl,GSE96583::patient_1015,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD14+ Monocytes,GSE96583::CD14+ Monocytes,859,0.3137326515704894
+GSE96583::patient_1015::ctrl,GSE96583::patient_1015,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD4 T cells,GSE96583::CD4 T cells,951,0.3473338203067933
+GSE96583::patient_1015::ctrl,GSE96583::patient_1015,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD8 T cells,GSE96583::CD8 T cells,85,0.0310445580715851
+GSE96583::patient_1015::ctrl,GSE96583::patient_1015,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Dendritic cells,GSE96583::Dendritic cells,40,0.0146092037983929
+GSE96583::patient_1015::ctrl,GSE96583::patient_1015,ctrl,GSE96583,GSE96583::condition_pool::ctrl,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,164,0.0598977355734112
+GSE96583::patient_1015::ctrl,GSE96583::patient_1015,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Megakaryocytes,GSE96583::Megakaryocytes,1,0.0003652300949598
+GSE96583::patient_1015::ctrl,GSE96583::patient_1015,ctrl,GSE96583,GSE96583::condition_pool::ctrl,NK cells,GSE96583::NK cells,179,0.0653761869978086
+GSE96583::patient_1015::stim,GSE96583::patient_1015,stim,GSE96583,GSE96583::condition_pool::stim,B cells,GSE96583::B cells,366,0.1556122448979592
+GSE96583::patient_1015::stim,GSE96583::patient_1015,stim,GSE96583,GSE96583::condition_pool::stim,CD14+ Monocytes,GSE96583::CD14+ Monocytes,718,0.3052721088435374
+GSE96583::patient_1015::stim,GSE96583::patient_1015,stim,GSE96583,GSE96583::condition_pool::stim,CD4 T cells,GSE96583::CD4 T cells,835,0.3550170068027211
+GSE96583::patient_1015::stim,GSE96583::patient_1015,stim,GSE96583,GSE96583::condition_pool::stim,CD8 T cells,GSE96583::CD8 T cells,60,0.0255102040816326
+GSE96583::patient_1015::stim,GSE96583::patient_1015,stim,GSE96583,GSE96583::condition_pool::stim,Dendritic cells,GSE96583::Dendritic cells,36,0.0153061224489795
+GSE96583::patient_1015::stim,GSE96583::patient_1015,stim,GSE96583,GSE96583::condition_pool::stim,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,159,0.0676020408163265
+GSE96583::patient_1015::stim,GSE96583::patient_1015,stim,GSE96583,GSE96583::condition_pool::stim,Megakaryocytes,GSE96583::Megakaryocytes,3,0.0012755102040816
+GSE96583::patient_1015::stim,GSE96583::patient_1015,stim,GSE96583,GSE96583::condition_pool::stim,NK cells,GSE96583::NK cells,175,0.0744047619047619
+GSE96583::patient_1016::ctrl,GSE96583::patient_1016,ctrl,GSE96583,GSE96583::condition_pool::ctrl,B cells,GSE96583::B cells,125,0.0725478816018572
+GSE96583::patient_1016::ctrl,GSE96583::patient_1016,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD14+ Monocytes,GSE96583::CD14+ Monocytes,393,0.2280905397562391
+GSE96583::patient_1016::ctrl,GSE96583::patient_1016,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD4 T cells,GSE96583::CD4 T cells,502,0.2913522925130586
+GSE96583::patient_1016::ctrl,GSE96583::patient_1016,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD8 T cells,GSE96583::CD8 T cells,504,0.2925130586186883
+GSE96583::patient_1016::ctrl,GSE96583::patient_1016,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Dendritic cells,GSE96583::Dendritic cells,27,0.0156703424260011
+GSE96583::patient_1016::ctrl,GSE96583::patient_1016,ctrl,GSE96583,GSE96583::condition_pool::ctrl,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,81,0.0470110272780034
+GSE96583::patient_1016::ctrl,GSE96583::patient_1016,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Megakaryocytes,GSE96583::Megakaryocytes,1,0.0005803830528148
+GSE96583::patient_1016::ctrl,GSE96583::patient_1016,ctrl,GSE96583,GSE96583::condition_pool::ctrl,NK cells,GSE96583::NK cells,90,0.0522344747533372
+GSE96583::patient_1016::stim,GSE96583::patient_1016,stim,GSE96583,GSE96583::condition_pool::stim,B cells,GSE96583::B cells,123,0.0752293577981651
+GSE96583::patient_1016::stim,GSE96583::patient_1016,stim,GSE96583,GSE96583::condition_pool::stim,CD14+ Monocytes,GSE96583::CD14+ Monocytes,355,0.2171253822629969
+GSE96583::patient_1016::stim,GSE96583::patient_1016,stim,GSE96583,GSE96583::condition_pool::stim,CD4 T cells,GSE96583::CD4 T cells,461,0.2819571865443425
+GSE96583::patient_1016::stim,GSE96583::patient_1016,stim,GSE96583,GSE96583::condition_pool::stim,CD8 T cells,GSE96583::CD8 T cells,489,0.2990825688073394
+GSE96583::patient_1016::stim,GSE96583::patient_1016,stim,GSE96583,GSE96583::condition_pool::stim,Dendritic cells,GSE96583::Dendritic cells,20,0.0122324159021406
+GSE96583::patient_1016::stim,GSE96583::patient_1016,stim,GSE96583,GSE96583::condition_pool::stim,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,89,0.0544342507645259
+GSE96583::patient_1016::stim,GSE96583::patient_1016,stim,GSE96583,GSE96583::condition_pool::stim,Megakaryocytes,GSE96583::Megakaryocytes,0,0.0
+GSE96583::patient_1016::stim,GSE96583::patient_1016,stim,GSE96583,GSE96583::condition_pool::stim,NK cells,GSE96583::NK cells,98,0.0599388379204893
+GSE96583::patient_1039::ctrl,GSE96583::patient_1039,ctrl,GSE96583,GSE96583::condition_pool::ctrl,B cells,GSE96583::B cells,26,0.0563991323210412
+GSE96583::patient_1039::ctrl,GSE96583::patient_1039,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD14+ Monocytes,GSE96583::CD14+ Monocytes,126,0.2733188720173535
+GSE96583::patient_1039::ctrl,GSE96583::patient_1039,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD4 T cells,GSE96583::CD4 T cells,201,0.4360086767895879
+GSE96583::patient_1039::ctrl,GSE96583::patient_1039,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD8 T cells,GSE96583::CD8 T cells,9,0.0195227765726681
+GSE96583::patient_1039::ctrl,GSE96583::patient_1039,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Dendritic cells,GSE96583::Dendritic cells,10,0.0216919739696312
+GSE96583::patient_1039::ctrl,GSE96583::patient_1039,ctrl,GSE96583,GSE96583::condition_pool::ctrl,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,15,0.0325379609544468
+GSE96583::patient_1039::ctrl,GSE96583::patient_1039,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Megakaryocytes,GSE96583::Megakaryocytes,53,0.1149674620390455
+GSE96583::patient_1039::ctrl,GSE96583::patient_1039,ctrl,GSE96583,GSE96583::condition_pool::ctrl,NK cells,GSE96583::NK cells,21,0.0455531453362256
+GSE96583::patient_1039::stim,GSE96583::patient_1039,stim,GSE96583,GSE96583::condition_pool::stim,B cells,GSE96583::B cells,41,0.06396255850234
+GSE96583::patient_1039::stim,GSE96583::patient_1039,stim,GSE96583,GSE96583::condition_pool::stim,CD14+ Monocytes,GSE96583::CD14+ Monocytes,164,0.2558502340093603
+GSE96583::patient_1039::stim,GSE96583::patient_1039,stim,GSE96583,GSE96583::condition_pool::stim,CD4 T cells,GSE96583::CD4 T cells,302,0.4711388455538221
+GSE96583::patient_1039::stim,GSE96583::patient_1039,stim,GSE96583,GSE96583::condition_pool::stim,CD8 T cells,GSE96583::CD8 T cells,11,0.0171606864274571
+GSE96583::patient_1039::stim,GSE96583::patient_1039,stim,GSE96583,GSE96583::condition_pool::stim,Dendritic cells,GSE96583::Dendritic cells,18,0.0280811232449297
+GSE96583::patient_1039::stim,GSE96583::patient_1039,stim,GSE96583,GSE96583::condition_pool::stim,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,25,0.0390015600624025
+GSE96583::patient_1039::stim,GSE96583::patient_1039,stim,GSE96583,GSE96583::condition_pool::stim,Megakaryocytes,GSE96583::Megakaryocytes,58,0.0904836193447738
+GSE96583::patient_1039::stim,GSE96583::patient_1039,stim,GSE96583,GSE96583::condition_pool::stim,NK cells,GSE96583::NK cells,22,0.0343213728549142
+GSE96583::patient_107::ctrl,GSE96583::patient_107,ctrl,GSE96583,GSE96583::condition_pool::ctrl,B cells,GSE96583::B cells,44,0.0851063829787234
+GSE96583::patient_107::ctrl,GSE96583::patient_107,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD14+ Monocytes,GSE96583::CD14+ Monocytes,210,0.4061895551257253
+GSE96583::patient_107::ctrl,GSE96583::patient_107,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD4 T cells,GSE96583::CD4 T cells,180,0.3481624758220503
+GSE96583::patient_107::ctrl,GSE96583::patient_107,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD8 T cells,GSE96583::CD8 T cells,8,0.0154738878143133
+GSE96583::patient_107::ctrl,GSE96583::patient_107,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Dendritic cells,GSE96583::Dendritic cells,14,0.0270793036750483
+GSE96583::patient_107::ctrl,GSE96583::patient_107,ctrl,GSE96583,GSE96583::condition_pool::ctrl,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,24,0.04642166344294
+GSE96583::patient_107::ctrl,GSE96583::patient_107,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Megakaryocytes,GSE96583::Megakaryocytes,0,0.0
+GSE96583::patient_107::ctrl,GSE96583::patient_107,ctrl,GSE96583,GSE96583::condition_pool::ctrl,NK cells,GSE96583::NK cells,37,0.0715667311411992
+GSE96583::patient_107::stim,GSE96583::patient_107,stim,GSE96583,GSE96583::condition_pool::stim,B cells,GSE96583::B cells,60,0.1142857142857142
+GSE96583::patient_107::stim,GSE96583::patient_107,stim,GSE96583,GSE96583::condition_pool::stim,CD14+ Monocytes,GSE96583::CD14+ Monocytes,179,0.3409523809523809
+GSE96583::patient_107::stim,GSE96583::patient_107,stim,GSE96583,GSE96583::condition_pool::stim,CD4 T cells,GSE96583::CD4 T cells,199,0.379047619047619
+GSE96583::patient_107::stim,GSE96583::patient_107,stim,GSE96583,GSE96583::condition_pool::stim,CD8 T cells,GSE96583::CD8 T cells,10,0.019047619047619
+GSE96583::patient_107::stim,GSE96583::patient_107,stim,GSE96583,GSE96583::condition_pool::stim,Dendritic cells,GSE96583::Dendritic cells,16,0.0304761904761904
+GSE96583::patient_107::stim,GSE96583::patient_107,stim,GSE96583,GSE96583::condition_pool::stim,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,20,0.0380952380952381
+GSE96583::patient_107::stim,GSE96583::patient_107,stim,GSE96583,GSE96583::condition_pool::stim,Megakaryocytes,GSE96583::Megakaryocytes,1,0.0019047619047619
+GSE96583::patient_107::stim,GSE96583::patient_107,stim,GSE96583,GSE96583::condition_pool::stim,NK cells,GSE96583::NK cells,40,0.0761904761904762
+GSE96583::patient_1244::ctrl,GSE96583::patient_1244,ctrl,GSE96583,GSE96583::condition_pool::ctrl,B cells,GSE96583::B cells,118,0.0627993613624268
+GSE96583::patient_1244::ctrl,GSE96583::patient_1244,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD14+ Monocytes,GSE96583::CD14+ Monocytes,418,0.2224587546567323
+GSE96583::patient_1244::ctrl,GSE96583::patient_1244,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD4 T cells,GSE96583::CD4 T cells,1108,0.5896753592336349
+GSE96583::patient_1244::ctrl,GSE96583::patient_1244,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD8 T cells,GSE96583::CD8 T cells,29,0.0154337413517828
+GSE96583::patient_1244::ctrl,GSE96583::patient_1244,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Dendritic cells,GSE96583::Dendritic cells,62,0.0329962746141564
+GSE96583::patient_1244::ctrl,GSE96583::patient_1244,ctrl,GSE96583,GSE96583::condition_pool::ctrl,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,41,0.021820117083555
+GSE96583::patient_1244::ctrl,GSE96583::patient_1244,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Megakaryocytes,GSE96583::Megakaryocytes,1,0.0005321979776476
+GSE96583::patient_1244::ctrl,GSE96583::patient_1244,ctrl,GSE96583,GSE96583::condition_pool::ctrl,NK cells,GSE96583::NK cells,102,0.0542841937200638
+GSE96583::patient_1244::stim,GSE96583::patient_1244,stim,GSE96583,GSE96583::condition_pool::stim,B cells,GSE96583::B cells,96,0.0655737704918032
+GSE96583::patient_1244::stim,GSE96583::patient_1244,stim,GSE96583,GSE96583::condition_pool::stim,CD14+ Monocytes,GSE96583::CD14+ Monocytes,300,0.2049180327868852
+GSE96583::patient_1244::stim,GSE96583::patient_1244,stim,GSE96583,GSE96583::condition_pool::stim,CD4 T cells,GSE96583::CD4 T cells,892,0.6092896174863388
+GSE96583::patient_1244::stim,GSE96583::patient_1244,stim,GSE96583,GSE96583::condition_pool::stim,CD8 T cells,GSE96583::CD8 T cells,12,0.0081967213114754
+GSE96583::patient_1244::stim,GSE96583::patient_1244,stim,GSE96583,GSE96583::condition_pool::stim,Dendritic cells,GSE96583::Dendritic cells,37,0.0252732240437158
+GSE96583::patient_1244::stim,GSE96583::patient_1244,stim,GSE96583,GSE96583::condition_pool::stim,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,17,0.0116120218579234
+GSE96583::patient_1244::stim,GSE96583::patient_1244,stim,GSE96583,GSE96583::condition_pool::stim,Megakaryocytes,GSE96583::Megakaryocytes,3,0.0020491803278688
+GSE96583::patient_1244::stim,GSE96583::patient_1244,stim,GSE96583,GSE96583::condition_pool::stim,NK cells,GSE96583::NK cells,107,0.073087431693989
+GSE96583::patient_1256::ctrl,GSE96583::patient_1256,ctrl,GSE96583,GSE96583::condition_pool::ctrl,B cells,GSE96583::B cells,218,0.103415559772296
+GSE96583::patient_1256::ctrl,GSE96583::patient_1256,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD14+ Monocytes,GSE96583::CD14+ Monocytes,402,0.1907020872865275
+GSE96583::patient_1256::ctrl,GSE96583::patient_1256,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD4 T cells,GSE96583::CD4 T cells,1049,0.4976280834914611
+GSE96583::patient_1256::ctrl,GSE96583::patient_1256,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD8 T cells,GSE96583::CD8 T cells,114,0.0540796963946869
+GSE96583::patient_1256::ctrl,GSE96583::patient_1256,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Dendritic cells,GSE96583::Dendritic cells,34,0.0161290322580645
+GSE96583::patient_1256::ctrl,GSE96583::patient_1256,ctrl,GSE96583,GSE96583::condition_pool::ctrl,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,47,0.0222960151802656
+GSE96583::patient_1256::ctrl,GSE96583::patient_1256,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Megakaryocytes,GSE96583::Megakaryocytes,2,0.0009487666034155
+GSE96583::patient_1256::ctrl,GSE96583::patient_1256,ctrl,GSE96583,GSE96583::condition_pool::ctrl,NK cells,GSE96583::NK cells,242,0.1148007590132827
+GSE96583::patient_1256::stim,GSE96583::patient_1256,stim,GSE96583,GSE96583::condition_pool::stim,B cells,GSE96583::B cells,219,0.1080947680157946
+GSE96583::patient_1256::stim,GSE96583::patient_1256,stim,GSE96583,GSE96583::condition_pool::stim,CD14+ Monocytes,GSE96583::CD14+ Monocytes,387,0.1910167818361303
+GSE96583::patient_1256::stim,GSE96583::patient_1256,stim,GSE96583,GSE96583::condition_pool::stim,CD4 T cells,GSE96583::CD4 T cells,993,0.4901283316880553
+GSE96583::patient_1256::stim,GSE96583::patient_1256,stim,GSE96583,GSE96583::condition_pool::stim,CD8 T cells,GSE96583::CD8 T cells,132,0.0651530108588351
+GSE96583::patient_1256::stim,GSE96583::patient_1256,stim,GSE96583,GSE96583::condition_pool::stim,Dendritic cells,GSE96583::Dendritic cells,48,0.0236920039486673
+GSE96583::patient_1256::stim,GSE96583::patient_1256,stim,GSE96583,GSE96583::condition_pool::stim,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,57,0.0281342546890424
+GSE96583::patient_1256::stim,GSE96583::patient_1256,stim,GSE96583,GSE96583::condition_pool::stim,Megakaryocytes,GSE96583::Megakaryocytes,4,0.0019743336623889
+GSE96583::patient_1256::stim,GSE96583::patient_1256,stim,GSE96583,GSE96583::condition_pool::stim,NK cells,GSE96583::NK cells,186,0.0918065153010858
+GSE96583::patient_1488::ctrl,GSE96583::patient_1488,ctrl,GSE96583,GSE96583::condition_pool::ctrl,B cells,GSE96583::B cells,220,0.1083210241260462
+GSE96583::patient_1488::ctrl,GSE96583::patient_1488,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD14+ Monocytes,GSE96583::CD14+ Monocytes,317,0.156080748399803
+GSE96583::patient_1488::ctrl,GSE96583::patient_1488,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD4 T cells,GSE96583::CD4 T cells,1216,0.5987198424421467
+GSE96583::patient_1488::ctrl,GSE96583::patient_1488,ctrl,GSE96583,GSE96583::condition_pool::ctrl,CD8 T cells,GSE96583::CD8 T cells,33,0.0162481536189069
+GSE96583::patient_1488::ctrl,GSE96583::patient_1488,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Dendritic cells,GSE96583::Dendritic cells,46,0.0226489414081733
+GSE96583::patient_1488::ctrl,GSE96583::patient_1488,ctrl,GSE96583,GSE96583::condition_pool::ctrl,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,76,0.0374199901526341
+GSE96583::patient_1488::ctrl,GSE96583::patient_1488,ctrl,GSE96583,GSE96583::condition_pool::ctrl,Megakaryocytes,GSE96583::Megakaryocytes,4,0.0019694731659281
+GSE96583::patient_1488::ctrl,GSE96583::patient_1488,ctrl,GSE96583,GSE96583::condition_pool::ctrl,NK cells,GSE96583::NK cells,119,0.0585918266863614
+GSE96583::patient_1488::stim,GSE96583::patient_1488,stim,GSE96583,GSE96583::condition_pool::stim,B cells,GSE96583::B cells,289,0.1133777952138093
+GSE96583::patient_1488::stim,GSE96583::patient_1488,stim,GSE96583,GSE96583::condition_pool::stim,CD14+ Monocytes,GSE96583::CD14+ Monocytes,393,0.1541781090623774
+GSE96583::patient_1488::stim,GSE96583::patient_1488,stim,GSE96583,GSE96583::condition_pool::stim,CD4 T cells,GSE96583::CD4 T cells,1529,0.5998430757159671
+GSE96583::patient_1488::stim,GSE96583::patient_1488,stim,GSE96583,GSE96583::condition_pool::stim,CD8 T cells,GSE96583::CD8 T cells,42,0.0164770498234601
+GSE96583::patient_1488::stim,GSE96583::patient_1488,stim,GSE96583,GSE96583::condition_pool::stim,Dendritic cells,GSE96583::Dendritic cells,57,0.0223617104746959
+GSE96583::patient_1488::stim,GSE96583::patient_1488,stim,GSE96583,GSE96583::condition_pool::stim,FCGR3A+ Monocytes,GSE96583::FCGR3A+ Monocytes,90,0.0353079639074146
+GSE96583::patient_1488::stim,GSE96583::patient_1488,stim,GSE96583,GSE96583::condition_pool::stim,Megakaryocytes,GSE96583::Megakaryocytes,0,0.0
+GSE96583::patient_1488::stim,GSE96583::patient_1488,stim,GSE96583,GSE96583::condition_pool::stim,NK cells,GSE96583::NK cells,149,0.0584542958022754

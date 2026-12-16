@@ -1,0 +1,129 @@
+source_id,contrast_id,id_cp_interaction,sender,receiver,ligand_partner,receptor_partner,program,n_pairs,eligible_donor_ids,receptor_tf_prior_match,bridge_eligible,bridge_status
+GSE96583,stim-ctrl,CPI-SS00561BBD7,B cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,B cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,B cells,CD4 T cells,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,B cells,CD4 T cells,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD14+ Monocytes,CD14+ Monocytes,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD14+ Monocytes,CD14+ Monocytes,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD14+ Monocytes,CD4 T cells,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD14+ Monocytes,CD4 T cells,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD4 T cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD4 T cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD4 T cells,CD4 T cells,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD4 T cells,CD4 T cells,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD8 T cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD8 T cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD8 T cells,CD4 T cells,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,CD8 T cells,CD4 T cells,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,Dendritic cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,Dendritic cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,Dendritic cells,CD4 T cells,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,Dendritic cells,CD4 T cells,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,FCGR3A+ Monocytes,CD14+ Monocytes,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,FCGR3A+ Monocytes,CD14+ Monocytes,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,FCGR3A+ Monocytes,CD4 T cells,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,FCGR3A+ Monocytes,CD4 T cells,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,Megakaryocytes,CD14+ Monocytes,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,Megakaryocytes,CD14+ Monocytes,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,Megakaryocytes,CD4 T cells,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,Megakaryocytes,CD4 T cells,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,NK cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,NK cells,CD14+ Monocytes,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,NK cells,CD4 T cells,simple:P15151,simple:Q495A1,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS00561BBD7,NK cells,CD4 T cells,simple:P15151,simple:Q495A1,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,B cells,CD14+ Monocytes,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,B cells,CD14+ Monocytes,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,B cells,CD4 T cells,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,B cells,CD4 T cells,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD14+ Monocytes,CD14+ Monocytes,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD14+ Monocytes,CD14+ Monocytes,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD14+ Monocytes,CD4 T cells,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD14+ Monocytes,CD4 T cells,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD4 T cells,CD14+ Monocytes,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD4 T cells,CD14+ Monocytes,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD4 T cells,CD4 T cells,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD4 T cells,CD4 T cells,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD8 T cells,CD14+ Monocytes,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD8 T cells,CD14+ Monocytes,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD8 T cells,CD4 T cells,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,CD8 T cells,CD4 T cells,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,Dendritic cells,CD14+ Monocytes,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,Dendritic cells,CD14+ Monocytes,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,Dendritic cells,CD4 T cells,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,Dendritic cells,CD4 T cells,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,FCGR3A+ Monocytes,CD14+ Monocytes,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,FCGR3A+ Monocytes,CD14+ Monocytes,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,FCGR3A+ Monocytes,CD4 T cells,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,FCGR3A+ Monocytes,CD4 T cells,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,Megakaryocytes,CD14+ Monocytes,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,Megakaryocytes,CD14+ Monocytes,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,Megakaryocytes,CD4 T cells,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,Megakaryocytes,CD4 T cells,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,NK cells,CD14+ Monocytes,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,NK cells,CD14+ Monocytes,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,NK cells,CD4 T cells,simple:P42081,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0452C6098,NK cells,CD4 T cells,simple:P42081,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,B cells,CD14+ Monocytes,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,B cells,CD14+ Monocytes,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,B cells,CD4 T cells,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,B cells,CD4 T cells,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD14+ Monocytes,CD14+ Monocytes,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD14+ Monocytes,CD14+ Monocytes,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD14+ Monocytes,CD4 T cells,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD14+ Monocytes,CD4 T cells,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD4 T cells,CD14+ Monocytes,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD4 T cells,CD14+ Monocytes,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD4 T cells,CD4 T cells,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD4 T cells,CD4 T cells,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD8 T cells,CD14+ Monocytes,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD8 T cells,CD14+ Monocytes,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD8 T cells,CD4 T cells,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,CD8 T cells,CD4 T cells,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,Dendritic cells,CD14+ Monocytes,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,Dendritic cells,CD14+ Monocytes,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,Dendritic cells,CD4 T cells,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,Dendritic cells,CD4 T cells,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,FCGR3A+ Monocytes,CD14+ Monocytes,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,FCGR3A+ Monocytes,CD14+ Monocytes,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,FCGR3A+ Monocytes,CD4 T cells,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,FCGR3A+ Monocytes,CD4 T cells,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,Megakaryocytes,CD14+ Monocytes,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,Megakaryocytes,CD14+ Monocytes,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,Megakaryocytes,CD4 T cells,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,Megakaryocytes,CD4 T cells,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,NK cells,CD14+ Monocytes,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,NK cells,CD14+ Monocytes,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,NK cells,CD4 T cells,simple:Q99075,simple:P00533,NFKB1,0,,False,False,no_selected_TF_match
+GSE96583,stim-ctrl,CPI-SS09B2ACA25,NK cells,CD4 T cells,simple:Q99075,simple:P00533,STAT1,0,,True,False,inadequate_component_or_population_pair_coverage
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,B cells,CD14+ Monocytes,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,B cells,CD14+ Monocytes,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,B cells,CD4 T cells,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,B cells,CD4 T cells,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD14+ Monocytes,CD14+ Monocytes,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD14+ Monocytes,CD14+ Monocytes,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD14+ Monocytes,CD4 T cells,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD14+ Monocytes,CD4 T cells,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD4 T cells,CD14+ Monocytes,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD4 T cells,CD14+ Monocytes,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD4 T cells,CD4 T cells,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD4 T cells,CD4 T cells,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD8 T cells,CD14+ Monocytes,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD8 T cells,CD14+ Monocytes,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD8 T cells,CD4 T cells,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,CD8 T cells,CD4 T cells,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,Dendritic cells,CD14+ Monocytes,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,Dendritic cells,CD14+ Monocytes,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,Dendritic cells,CD4 T cells,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,Dendritic cells,CD4 T cells,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,FCGR3A+ Monocytes,CD14+ Monocytes,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,FCGR3A+ Monocytes,CD14+ Monocytes,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,FCGR3A+ Monocytes,CD4 T cells,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,FCGR3A+ Monocytes,CD4 T cells,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,Megakaryocytes,CD14+ Monocytes,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,Megakaryocytes,CD14+ Monocytes,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,Megakaryocytes,CD4 T cells,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,Megakaryocytes,CD4 T cells,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,NK cells,CD14+ Monocytes,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,NK cells,CD14+ Monocytes,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,NK cells,CD4 T cells,simple:P33681,simple:P10747,NFKB1,0,,False,False,missing_receptor_prior
+GSE96583,stim-ctrl,CPI-SS0DC98E54D,NK cells,CD4 T cells,simple:P33681,simple:P10747,STAT1,0,,False,False,missing_receptor_prior

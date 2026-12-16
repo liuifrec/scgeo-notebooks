@@ -1,0 +1,422 @@
+{
+  "historical_run": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/final",
+  "historical_manifest_sha256": "bf49f2fe5e4a64bbfbd8e6122052365085cb9b5202aa32ea0716431b6cb43bb3",
+  "runs": [
+    {
+      "sample_id": "GSE96583::patient_1015::ctrl",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1015::ctrl",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1015_ctrl/counts.h5ad": "72682c41c226b3fa3ae8b47e07c42224ac14b1ce87693a07faac7e562b4e7363",
+        "cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted.tsv": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+        "cellphonedb/GSE96583_patient_1015_ctrl/deconvoluted_percents.tsv": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+        "cellphonedb/GSE96583_patient_1015_ctrl/means_result.tsv": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587",
+        "cellphonedb/GSE96583_patient_1015_ctrl/metadata.tsv": "bdee1bc250593308a0971f8534268d21de750159e3d5e1b7d7975dc50d748e79",
+        "cellphonedb/GSE96583_patient_1015_ctrl/run.json": "fc3e15cd822ed7fe5915f08a88b303bc877ba265d30259208e1ae9c36cf7c644",
+        "cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_frozen.txt": "93b4c3d21163341e45bf2e120cc51ea219f1db83f8c15cf81296caabb66010ed",
+        "cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": "a040b775aca13da4278f4277cdcbe217a1d328f3e608511c3ab3eb595934706f",
+        "cellphonedb/GSE96583_patient_1015_ctrl/simple_analysis_means_result_frozen.txt": "fba2b39897aad7af57395e30705f7e98989a3b0cb629e17fefb9f601659fb587"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1015::stim",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1015::stim",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1015_stim/counts.h5ad": "02c971807a453ae77a4bf0f6937986815610e7cff44e435d4ef93d86d8084725",
+        "cellphonedb/GSE96583_patient_1015_stim/deconvoluted.tsv": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+        "cellphonedb/GSE96583_patient_1015_stim/deconvoluted_percents.tsv": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+        "cellphonedb/GSE96583_patient_1015_stim/means_result.tsv": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f",
+        "cellphonedb/GSE96583_patient_1015_stim/metadata.tsv": "8e4f9538fa9c39a7bba497755366668727f5e835d91f91411a385c6a8a90eff9",
+        "cellphonedb/GSE96583_patient_1015_stim/run.json": "48e9c0958ffaf66a907c5c517e43bec52bee3c26896ad6cc184196699b0fe01b",
+        "cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_frozen.txt": "677431b219e438f4bcaf35a16f3aebee450e35b4c552fc376e9958e69b193d2f",
+        "cellphonedb/GSE96583_patient_1015_stim/simple_analysis_deconvoluted_percents_frozen.txt": "ce5d7d4bd034b4476d2b5235f1343103c0c760a3562c86c97996b6cad361955c",
+        "cellphonedb/GSE96583_patient_1015_stim/simple_analysis_means_result_frozen.txt": "7c54e33949eafc866e91638ec9f4b93af7de2b66c76119e4dd67e2601289418f"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1016::ctrl",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1016::ctrl",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1016_ctrl/counts.h5ad": "f8da9a59a8c31272ae1d6a6c6773cd73c5340e0b0f60806f9803e7ae544f13ad",
+        "cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted.tsv": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+        "cellphonedb/GSE96583_patient_1016_ctrl/deconvoluted_percents.tsv": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+        "cellphonedb/GSE96583_patient_1016_ctrl/means_result.tsv": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94",
+        "cellphonedb/GSE96583_patient_1016_ctrl/metadata.tsv": "306eec83b15c2402b6040ce205c30aaadf6a5e680c9723f2f5c0e620fd589ed3",
+        "cellphonedb/GSE96583_patient_1016_ctrl/run.json": "a1979b365be60d163ac49bbd8a18ab634f5ebbd912c5a3daa5e7a97f42e71bea",
+        "cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_frozen.txt": "c9ed7d724f62989afc670a8bd8da5f6711dd606fa9ea309f387977e8b7bf8ce7",
+        "cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": "d09785c5c8a9e2c2207fac43ba8620eba02b8c1dfdca35a0b507cec04e93a388",
+        "cellphonedb/GSE96583_patient_1016_ctrl/simple_analysis_means_result_frozen.txt": "b2d5e64f7c73ac21b30b617dd22ac948fddafb4a67c664b2efbc4e8095abea94"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1016::stim",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1016::stim",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1016_stim/counts.h5ad": "cb6757f08d4a5129771988337c77d7374f7ca9c9837fa488b9a7935674173b78",
+        "cellphonedb/GSE96583_patient_1016_stim/deconvoluted.tsv": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+        "cellphonedb/GSE96583_patient_1016_stim/deconvoluted_percents.tsv": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+        "cellphonedb/GSE96583_patient_1016_stim/means_result.tsv": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814",
+        "cellphonedb/GSE96583_patient_1016_stim/metadata.tsv": "a7d935dad598f2471952cbf580c44acd3a18672ee653ca56c0c1215b47515ed2",
+        "cellphonedb/GSE96583_patient_1016_stim/run.json": "a0cd9eab3680aa0aabee3fa12a285007193b3b1e095dac5953cf15212a2ad3a6",
+        "cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_frozen.txt": "7228990f7a24632fdce7fd406a810c1c33952e3d225191cd0fd0d6dd5e53694c",
+        "cellphonedb/GSE96583_patient_1016_stim/simple_analysis_deconvoluted_percents_frozen.txt": "9ffe67c54a3a72b2f79187dee18e79e37a86710de8e431cae46f27ad7f060613",
+        "cellphonedb/GSE96583_patient_1016_stim/simple_analysis_means_result_frozen.txt": "a4472f59f0716298dbd2526012a7aa6138ac2fb234ba122cbe7c2c4f7987b814"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_101::ctrl",
+      "parameters": {
+        "sample_id": "GSE96583::patient_101::ctrl",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_101_ctrl/counts.h5ad": "21906e975b44f0e422c3d72d872a0cdd93f3d12f9e1b5f60f51f2fe33f27242f",
+        "cellphonedb/GSE96583_patient_101_ctrl/deconvoluted.tsv": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+        "cellphonedb/GSE96583_patient_101_ctrl/deconvoluted_percents.tsv": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+        "cellphonedb/GSE96583_patient_101_ctrl/means_result.tsv": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc",
+        "cellphonedb/GSE96583_patient_101_ctrl/metadata.tsv": "5f726b57f43a13e2c5d4e7cc9cd7d048b4df97a3f21a205d0833805d4e10ee6a",
+        "cellphonedb/GSE96583_patient_101_ctrl/run.json": "42b4a8f398079d7b8837bc05ad43ae36e714fea2034ed139207bd02435d6676b",
+        "cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_frozen.txt": "83f7ccf1f70fc86a665c7645b2ad97ad9afeeca60e18b7c5d1f3cff9400a25da",
+        "cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": "f2e4e34980f5283c8e5fa8e8026ad2bfc4a0b0a53225f281ccf53dbe643e1542",
+        "cellphonedb/GSE96583_patient_101_ctrl/simple_analysis_means_result_frozen.txt": "6cf14fc6d6f56942f2698f1c12c0f1d804bc8e2349e0a941bb827b4fe171ebcc"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_101::stim",
+      "parameters": {
+        "sample_id": "GSE96583::patient_101::stim",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_101_stim/counts.h5ad": "e93214547618d016f28383b2b786fcf216755354f02a7921937273ef80dfc0f6",
+        "cellphonedb/GSE96583_patient_101_stim/deconvoluted.tsv": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+        "cellphonedb/GSE96583_patient_101_stim/deconvoluted_percents.tsv": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+        "cellphonedb/GSE96583_patient_101_stim/means_result.tsv": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318",
+        "cellphonedb/GSE96583_patient_101_stim/metadata.tsv": "fe660b087607d83dd7e9642b828bcc6e0ab33e568b145eb70f94d45c2e519359",
+        "cellphonedb/GSE96583_patient_101_stim/run.json": "b25a29f9182027d0ee787d2a91205392dc0bbf84ebcd2e2fbf17657a6bb34bd2",
+        "cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_frozen.txt": "1bdd899336054c3d8f175982176fc93b22e4a3cddd0862f839f88023d9500e32",
+        "cellphonedb/GSE96583_patient_101_stim/simple_analysis_deconvoluted_percents_frozen.txt": "4a56001db17530013541ae8f4c330a5082f440ff477ab710e9d81fa5c29a792c",
+        "cellphonedb/GSE96583_patient_101_stim/simple_analysis_means_result_frozen.txt": "e8ed8b68bf3ae0e466807e65eba82a3f8074dd416ce3143ceb51ef3474e7c318"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1039::ctrl",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1039::ctrl",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1039_ctrl/counts.h5ad": "6639dfca6c8a5ced4b14f2e59f7eb096330d665b4e45a0c517363550596e22cd",
+        "cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted.tsv": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+        "cellphonedb/GSE96583_patient_1039_ctrl/deconvoluted_percents.tsv": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+        "cellphonedb/GSE96583_patient_1039_ctrl/means_result.tsv": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085",
+        "cellphonedb/GSE96583_patient_1039_ctrl/metadata.tsv": "929944f7b774254e734a123b3f10a9672df741dc348892876e6c6f53d0629d9a",
+        "cellphonedb/GSE96583_patient_1039_ctrl/run.json": "a99e49e5940593ad03916233d222df230da92058f5e7c85a8f6531674be6dfa7",
+        "cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_frozen.txt": "418fe637ea7ffd1ac41e74fb799cedfecb66bf62dd916f90e7c8e0404d722fe1",
+        "cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": "1c88f8b3237e6fa7fb8837a1c81909e0d742841df2abfc304594c0099d15f207",
+        "cellphonedb/GSE96583_patient_1039_ctrl/simple_analysis_means_result_frozen.txt": "6c6430b16c4fa369265c482614dff7e357f8d0eb4a6a98e3be6ec974aea60085"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1039::stim",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1039::stim",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1039_stim/counts.h5ad": "63a4e5e1ebd79d6946e867e4181d9f5e0e28150fae9c86ec4b5c2defde0f0e0c",
+        "cellphonedb/GSE96583_patient_1039_stim/deconvoluted.tsv": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+        "cellphonedb/GSE96583_patient_1039_stim/deconvoluted_percents.tsv": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+        "cellphonedb/GSE96583_patient_1039_stim/means_result.tsv": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0",
+        "cellphonedb/GSE96583_patient_1039_stim/metadata.tsv": "348f88624bcf2963a1e1fdcd32d0e8f602d3f57eba0d083e3acd230ca86c1415",
+        "cellphonedb/GSE96583_patient_1039_stim/run.json": "028f6d5f64d5cd897756a0033866a3ae8396dbb47ac0c1749efab90f26deaa9b",
+        "cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_frozen.txt": "56cf183b57f2abd2f72870e1d044d9b836f14da5b963eb0bde8e838c55ad5f39",
+        "cellphonedb/GSE96583_patient_1039_stim/simple_analysis_deconvoluted_percents_frozen.txt": "4c3e050d8f9c86888228726f4316a72678626969fc3440a97c3e211d1a614d4c",
+        "cellphonedb/GSE96583_patient_1039_stim/simple_analysis_means_result_frozen.txt": "2c49e73742614b7a9908eeb5470e1a50fde268dd2fd56ecc9e7d26d32d25d3a0"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_107::ctrl",
+      "parameters": {
+        "sample_id": "GSE96583::patient_107::ctrl",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_107_ctrl/counts.h5ad": "116267e8d7da9d486cdfffdb980a83a7a92a6ec401350fb49af5ac55f9bbe58c",
+        "cellphonedb/GSE96583_patient_107_ctrl/deconvoluted.tsv": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+        "cellphonedb/GSE96583_patient_107_ctrl/deconvoluted_percents.tsv": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+        "cellphonedb/GSE96583_patient_107_ctrl/means_result.tsv": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1",
+        "cellphonedb/GSE96583_patient_107_ctrl/metadata.tsv": "30ba029828adf995b45ae1cd03a96993ffb6ff3d17def3c66ffc6da37092c6d1",
+        "cellphonedb/GSE96583_patient_107_ctrl/run.json": "efdb23bceb56ab200d9844cda04ea59b953b84f409cd1a2cece322d0cb22c91d",
+        "cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_frozen.txt": "ff9dcd4974662ef2e58eb24b2cc34f6b53fdc1d15773c27e2b57f53e400c92f0",
+        "cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": "f6f82568f56b24ce6083e7082e9059cfb5f9d03e89ac47ebcd90fd15977924f9",
+        "cellphonedb/GSE96583_patient_107_ctrl/simple_analysis_means_result_frozen.txt": "f16bf5009a09e5617ca1f59949b7d3b60cee91d9e88da4e7c55060b31e55a6b1"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_107::stim",
+      "parameters": {
+        "sample_id": "GSE96583::patient_107::stim",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_107_stim/counts.h5ad": "e568652471a829a0825dc05d5c65cada79b3c46a8d4328d401eaca0f99a10280",
+        "cellphonedb/GSE96583_patient_107_stim/deconvoluted.tsv": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+        "cellphonedb/GSE96583_patient_107_stim/deconvoluted_percents.tsv": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+        "cellphonedb/GSE96583_patient_107_stim/means_result.tsv": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510",
+        "cellphonedb/GSE96583_patient_107_stim/metadata.tsv": "03f85e457c4a0a8ee93e8d83e61a1dea2a957f5275cc0e4bda47a67eea80b593",
+        "cellphonedb/GSE96583_patient_107_stim/run.json": "b5cc56fa2aa47066fbdf24d543628b3ca11dfbad16b974ad3ffb13798d918eca",
+        "cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_frozen.txt": "761b2cb7b0ed5c918bef0f35879a4eb358e615fbb2bae665556279d1b721ef34",
+        "cellphonedb/GSE96583_patient_107_stim/simple_analysis_deconvoluted_percents_frozen.txt": "304ffb05226ccaae33e321faeb61a5c0ee3e69c3457a9e5ebc85d0ca4bccd403",
+        "cellphonedb/GSE96583_patient_107_stim/simple_analysis_means_result_frozen.txt": "7d87933d4f9414eea389d43c3c31bc4f91d5b952d99129d3aa8a26fe5184e510"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1244::ctrl",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1244::ctrl",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1244_ctrl/counts.h5ad": "b25dbe70215757568db457b56c2c58ea1ba30464c4a2a2df73a6fe9ed44894b9",
+        "cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted.tsv": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+        "cellphonedb/GSE96583_patient_1244_ctrl/deconvoluted_percents.tsv": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+        "cellphonedb/GSE96583_patient_1244_ctrl/means_result.tsv": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614",
+        "cellphonedb/GSE96583_patient_1244_ctrl/metadata.tsv": "aa7b5f0bb6eb2db44d18445d7dabaac575629bc19f39ff513c92a8482eeadd56",
+        "cellphonedb/GSE96583_patient_1244_ctrl/run.json": "111c48e2dc577573f0c4d3449bedc9d68e42778b6ff1293cb6b5d894f76c0ba3",
+        "cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_frozen.txt": "d71f88e057d43cf290ac1a6cac69cb34e3a1e420b7861316c6598f34dffc8cc2",
+        "cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": "4da00716ae3cd894cd09103ff97abc99309e9235979eeee284ca5b08e1b086a7",
+        "cellphonedb/GSE96583_patient_1244_ctrl/simple_analysis_means_result_frozen.txt": "ab76604203c436b4a021b5d0d09fa51758db522cc6f3ed96e0d28a4dafe8c614"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1244::stim",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1244::stim",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1244_stim/counts.h5ad": "3727829d2868948790e1d8a938654c2e9e279e82da8bf6428cd078a1e8c6784e",
+        "cellphonedb/GSE96583_patient_1244_stim/deconvoluted.tsv": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+        "cellphonedb/GSE96583_patient_1244_stim/deconvoluted_percents.tsv": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+        "cellphonedb/GSE96583_patient_1244_stim/means_result.tsv": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b",
+        "cellphonedb/GSE96583_patient_1244_stim/metadata.tsv": "d94063153ba2731e9a6af527783bbfe02243555ba99dc3875f5a88d174d7f457",
+        "cellphonedb/GSE96583_patient_1244_stim/run.json": "1e20afb123d944f14b1df77c4215254011613a5ec1cc1732f8e6ed798c714423",
+        "cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_frozen.txt": "448b2a60083e22a905ea0b538b947d4b5a41494eb1da127f22554ab42cacee2b",
+        "cellphonedb/GSE96583_patient_1244_stim/simple_analysis_deconvoluted_percents_frozen.txt": "5a4c458599ae02f8c6b88fd1bc5439449b122d9058a6f7ad111f3042cb833e83",
+        "cellphonedb/GSE96583_patient_1244_stim/simple_analysis_means_result_frozen.txt": "b989001efb7a183670a460f15d721bf77e63bd2b1c724fa0762807b05d75db9b"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1256::ctrl",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1256::ctrl",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1256_ctrl/counts.h5ad": "58713a72f63177dcccac2d068e985dd7edb80305650ab66bcb0a469f5c0a69a1",
+        "cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted.tsv": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+        "cellphonedb/GSE96583_patient_1256_ctrl/deconvoluted_percents.tsv": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+        "cellphonedb/GSE96583_patient_1256_ctrl/means_result.tsv": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596",
+        "cellphonedb/GSE96583_patient_1256_ctrl/metadata.tsv": "0ebecd2e1009c78b2a9bf38148bc2f7beb0e3ab38f49350c20135af9c962f12c",
+        "cellphonedb/GSE96583_patient_1256_ctrl/run.json": "96f5b84ced39e87072af409a43bfc95aab8b597b34bbb6fded4aa75d51da4099",
+        "cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_frozen.txt": "75a24eb9394510f006c512f0bdbf180cefa25280fcbc79adbad3a7834d75990e",
+        "cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": "5fa2dedc230a503fcc159af642066fa87c69d4e6b416996320f2c5cca96bb400",
+        "cellphonedb/GSE96583_patient_1256_ctrl/simple_analysis_means_result_frozen.txt": "5497b2852cf449603b0f9d446b936e7520154b3fae4c57197e69b569d0d6d596"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1256::stim",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1256::stim",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1256_stim/counts.h5ad": "1351537b38fcb590449be5227e2f2ed0466a51358887e128b1d097f452b5c26f",
+        "cellphonedb/GSE96583_patient_1256_stim/deconvoluted.tsv": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+        "cellphonedb/GSE96583_patient_1256_stim/deconvoluted_percents.tsv": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+        "cellphonedb/GSE96583_patient_1256_stim/means_result.tsv": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061",
+        "cellphonedb/GSE96583_patient_1256_stim/metadata.tsv": "705e9c1a20238aa6f7257a4437a785621e8c9650b4ba89a8475bc864df6b97f2",
+        "cellphonedb/GSE96583_patient_1256_stim/run.json": "2c2e56afd4a70e22ff21675de106f1878dbf47daf0451974db23e43a9b4b7a3e",
+        "cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_frozen.txt": "a16a59f0e17408c1446d4f4727da022c185087e466eb5ded3f21ddfe5e5fe024",
+        "cellphonedb/GSE96583_patient_1256_stim/simple_analysis_deconvoluted_percents_frozen.txt": "9d0bc5e788818d89cffdc98de9e456d3a265dd5ead99c938089553bd93995747",
+        "cellphonedb/GSE96583_patient_1256_stim/simple_analysis_means_result_frozen.txt": "3e048913692a5da6a7bc59b3ec3902700fa48b2df4cb10f2a1417f8fb0740061"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1488::ctrl",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1488::ctrl",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1488_ctrl/counts.h5ad": "f3cfc4d0b2e3cb25c5dbfa8dbe1d623d9adf40c91315ff296c86d3cb5f18bc10",
+        "cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted.tsv": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+        "cellphonedb/GSE96583_patient_1488_ctrl/deconvoluted_percents.tsv": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+        "cellphonedb/GSE96583_patient_1488_ctrl/means_result.tsv": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d",
+        "cellphonedb/GSE96583_patient_1488_ctrl/metadata.tsv": "c659fe2682a380efd3062e9a9ffdaec9c5f462bef24d16cb8d97d8f0191b5085",
+        "cellphonedb/GSE96583_patient_1488_ctrl/run.json": "fda40c2c947851ff8367e555994f40ce25e4ef7244fde83c45345fb9f3cebb3a",
+        "cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_frozen.txt": "01702dab52a0be126209a89cbffe946df2b4455421275e240bfd36a7c8c58af3",
+        "cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_deconvoluted_percents_frozen.txt": "54add4e8880ac6fde37e08c8c1c29aff55bb396937bce1202cc09b6efd990485",
+        "cellphonedb/GSE96583_patient_1488_ctrl/simple_analysis_means_result_frozen.txt": "4a99e7cd34741a252f493b172cf536abdcce89421a0cc77279f5a05e8e161a9d"
+      },
+      "input_values_and_identity_exact": true
+    },
+    {
+      "sample_id": "GSE96583::patient_1488::stim",
+      "parameters": {
+        "sample_id": "GSE96583::patient_1488::stim",
+        "method": "method1",
+        "cellphonedb_version": "5.0.1",
+        "database_version": "5.0.0",
+        "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+        "threshold": 0.1,
+        "result_precision": 6,
+        "score_interactions": false,
+        "normalization": "log1p(CP10k)"
+      },
+      "files": {
+        "cellphonedb/GSE96583_patient_1488_stim/counts.h5ad": "e17b2f1e6f5e38e4cb2c096ec517d6788c8169d2c6446a379dbb48579e6bbe56",
+        "cellphonedb/GSE96583_patient_1488_stim/deconvoluted.tsv": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+        "cellphonedb/GSE96583_patient_1488_stim/deconvoluted_percents.tsv": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+        "cellphonedb/GSE96583_patient_1488_stim/means_result.tsv": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332",
+        "cellphonedb/GSE96583_patient_1488_stim/metadata.tsv": "e51ce6ff0931282f9374ed3474f85b92d7a7262119854a51e1be3b5761c028f9",
+        "cellphonedb/GSE96583_patient_1488_stim/run.json": "af7288a92706a4587b43c303e1c04f086521d4966c74447bd4f3ef6899700800",
+        "cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_frozen.txt": "97d25ffc7ff07fd5ba94d97d518d2d9bf11d1ee5b1564233249457b3845c91e1",
+        "cellphonedb/GSE96583_patient_1488_stim/simple_analysis_deconvoluted_percents_frozen.txt": "c745f0e6442d39c5d35aaac6281fb0be9bd8005649a6017ee88ac450505c3d41",
+        "cellphonedb/GSE96583_patient_1488_stim/simple_analysis_means_result_frozen.txt": "58f7beec539b0361d2dbcf99a367f9640318aad98417df9452e83fc545f81332"
+      },
+      "input_values_and_identity_exact": true
+    }
+  ]
+}

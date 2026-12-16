@@ -1,0 +1,8 @@
+.                                                                        [100%]
+=============================== warnings summary ===============================
+results/regulatory_communication/reconciliation_closeout_v3/notebooks/tests/test_regulatory_communication_executor.py::test_completed_manifest_and_execution_receipt_agree
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/env_kang/lib/python3.11/site-packages/IPython/paths.py:60: UserWarning: IPython dir '/home/liuyuchen/.ipython' is not a writable location, using a temp directory.
+    warn("IPython dir '{}' is not a writable location,"
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 passed, 1 warning in 0.13s

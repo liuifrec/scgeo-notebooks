@@ -1,0 +1,23 @@
+{
+  "duplicate_candidate_keys": 0,
+  "eligible_states": [
+    "myeloid",
+    "epithelial",
+    "endothelial",
+    "lymphoid",
+    "fibroblast/stromal"
+  ],
+  "identity_conflicts": 0,
+  "max_native_direct_mean_abs_residual": 1.1791971843422289e-06,
+  "n_candidates": 5900,
+  "n_native_direct_mean_checks": 3052,
+  "n_native_returned": 5900,
+  "n_supported": 184,
+  "native_input_cells": 7858,
+  "native_input_genes": 1074,
+  "native_mean_check_atol": 1e-05,
+  "native_mean_check_rtol": 1e-05,
+  "native_run_status": "completed",
+  "runtime_seconds": 1.7520221449958626,
+  "sample_id": "GSM6499609"
+}

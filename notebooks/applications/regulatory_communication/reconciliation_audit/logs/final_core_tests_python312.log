@@ -1,0 +1,53 @@
+........................................................................ [  8%]
+........................................................................ [ 16%]
+........................................................................ [ 24%]
+........................................................................ [ 32%]
+........................................................................ [ 40%]
+........................................................................ [ 48%]
+........................................................................ [ 56%]
+........................................................................ [ 64%]
+........................................................................ [ 72%]
+...........................................s............................ [ 80%]
+........................................................................ [ 88%]
+........................................................................ [ 96%]
+.............................                                            [100%]
+=============================== warnings summary ===============================
+tests/pl/test_recovery_compass.py::test_recovery_compass_accepts_existing_ax
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo/tests/pl/test_recovery_compass.py:211: RuntimeWarning: More than 20 figures have been opened. Figures created through the pyplot interface (`matplotlib.pyplot.figure`) are retained until explicitly closed and may consume too much memory. (To control this warning, see the rcParam `figure.max_open_warning`). Consider using `matplotlib.pyplot.close()`.
+    fig, ax = plt.subplots(figsize=(5, 5))
+
+tests/test_consensus_subspace.py::test_consensus_subspace_recovers_direction
+tests/test_map_knn.py::test_map_knn_basic
+tests/test_mixscore.py::test_mixscore_knn_mode
+tests/test_shift.py::test_shift_basic
+  /home/liuyuchen/micromamba/envs/scgeo_v020_applications/lib/python3.12/functools.py:912: ImplicitModificationWarning: Transforming to str index.
+    return dispatch(args[0].__class__)(*args, **kw)
+
+tests/test_explain_shift.py::test_cell_duplication_within_sample_does_not_increase_bootstrap_evidence
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo/tests/test_explain_shift.py:310: UserWarning: Observation names are not unique. To make them unique, call `.obs_names_make_unique`.
+    other = a[np.concatenate([np.arange(a.n_obs), np.tile(selected, 6)])].copy()
+
+tests/test_geometry_velocity_interpretation.py::test_velocity_conditions_share_grid_and_do_not_pool_opposing_vectors
+tests/test_geometry_velocity_interpretation.py::test_velocity_comparison_streamlines_and_absent_velocity
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo/scgeo/pl/_velocity_condition_compare.py:155: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+  See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+    paired.rename(columns={c: f"{c}_reference" for c in
+
+tests/test_score_embedding.py::test_score_embedding_basic
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo/scgeo/pl/_score.py:270: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+    plt.show()
+
+tests/tl/test_analyze_shift.py::test_analyze_shift_smoke
+tests/tl/test_analyze_shift.py::test_analyze_shift_smoke
+tests/tl/test_analyze_shift.py::test_analyze_shift_smoke
+tests/tl/test_analyze_shift.py::test_analyze_shift_with_robustness
+tests/tl/test_analyze_shift.py::test_analyze_shift_with_robustness
+tests/tl/test_analyze_shift.py::test_analyze_shift_with_robustness
+tests/tl/test_analyze_shift.py::test_analyze_shift_overwrite_false_raises
+tests/tl/test_analyze_shift.py::test_analyze_shift_overwrite_false_raises
+tests/tl/test_analyze_shift.py::test_analyze_shift_overwrite_false_raises
+  /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo/scgeo/tl/_analyze_shift.py:25: Pandas4Warning: is_categorical_dtype is deprecated and will be removed in a future version. Use isinstance(dtype, pd.CategoricalDtype) instead
+    if pd.api.types.is_categorical_dtype(s):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+892 passed, 1 skipped, 18 warnings in 63.59s (0:01:03)

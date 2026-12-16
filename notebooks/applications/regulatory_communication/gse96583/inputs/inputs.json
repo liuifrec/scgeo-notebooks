@@ -1,0 +1,18 @@
+{
+  "rna": {
+    "url": "https://scverse-exampledata.s3.eu-west-1.amazonaws.com/pertpy/kang_2018.h5ad",
+    "sha256": "e6a5adac64dcdeb36eaba27db49b63e0c64bb0ed4a64c6705971506b41c39830"
+  },
+  "cellphonedb_database": {
+    "url": "https://github.com/ventolab/cellphonedb-data/archive/refs/tags/v5.0.0.zip",
+    "sha256": "e258118f4cc6858040e5216c3c85506961a99939cebf2de0ca1c5ee011adb942"
+  },
+  "dorothea": {
+    "url": "https://raw.githubusercontent.com/saezlab/dorothea/master/data/dorothea_hs.rda",
+    "sha256": "fd7512dd18f0efcf01be210b652472bf750d70da5c91af12dab455919033f9b0",
+    "selected_tsv_sha256": "05aac6ffc574db35d8502a760538cffaa953d87cc0a36d6a879f069c86fc4938",
+    "filter": "human; STAT1,NFKB1; confidence A,B; exclude conflicting signs; deduplicate tf,target",
+    "conflicting_edges_removed": 0,
+    "source_semantics": "signed target prior, not inferred activity"
+  }
+}

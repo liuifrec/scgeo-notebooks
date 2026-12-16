@@ -1,0 +1,87 @@
+{
+  "ok": true,
+  "new_report_local_links_checked": [
+    {
+      "file": "RECONCILIATION.md",
+      "target": "RECONCILIATION_REPORT.md"
+    },
+    {
+      "file": "RECONCILIATION.md",
+      "target": "notebooks/applications/regulatory_communication/gse96583/application.ipynb"
+    },
+    {
+      "file": "RECONCILIATION.md",
+      "target": "notebooks/applications/regulatory_communication/gse96583/SPECIFICATION.md"
+    },
+    {
+      "file": "RECONCILIATION.md",
+      "target": "notebooks/applications/regulatory_communication/01_gse211713_regulatory_communication.ipynb"
+    },
+    {
+      "file": "RECONCILIATION.md",
+      "target": "configs/gse211713_regulatory_communication_v1.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/starting_state.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/package_identity.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/directionality_all_1475.csv"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/kang_displayed_reconciled.csv"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/targeted_bridge_audit.csv"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/role_mapping_both_applications.csv"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/paired_estimator_validation.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/mouse_reproduction_discrepancy.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/published_mouse_join_replay.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/historical_kang/receipt.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/gse96583/review_final/README.md"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/results/gse211713/communication_reconciliation_final/README.md"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/retained_full_artifacts_final.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "notebooks/applications/regulatory_communication/reconciliation_audit/validation.json"
+    },
+    {
+      "file": "RECONCILIATION_REPORT.md",
+      "target": "RECONCILIATION.md"
+    }
+  ],
+  "reproduction_shell_blocks_syntax_checked": true,
+  "source_and_documentation_whitespace_check": "passed; unmodified generated SVG excluded to preserve artifact hashes"
+}

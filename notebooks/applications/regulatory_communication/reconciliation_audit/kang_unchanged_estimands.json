@@ -1,0 +1,17 @@
+{
+  "geometry": {
+    "geometric_effect": 0.0,
+    "geometry_ci_low": 0.0,
+    "geometry_ci_high": 0.0
+  },
+  "program_summary": {
+    "paired_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  },
+  "composition": {
+    "paired_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+  }
+}

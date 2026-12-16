@@ -1,0 +1,26 @@
+/home/liuyuchen/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-0hpd2paa because there was an issue with the default path (/home/liuyuchen/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+{
+  "checks": {
+    "affine_reconstruction": true,
+    "rotation_invariance": true,
+    "sample_duplication_invariance": true,
+    "opposing_local_expression_signs": true,
+    "composition_only_local_expression_unchanged": true
+  },
+  "metrics": {
+    "maximum_reconstruction_error": 2.4772926083662017e-09,
+    "maximum_gene_contribution_rotation_error": 2.5954982108000735e-08,
+    "maximum_gene_contribution_sample_duplication_error": 3.729655473350135e-17,
+    "local_program_expression_contrasts": {
+      "early": -0.5534657905613608,
+      "late": 0.6014965050147989
+    }
+  },
+  "plot_manifests": {
+    "gene_shift_curves": "gene_shift_curves.json",
+    "program_shift_curves": "program_shift_curves.json",
+    "state_shift_embedding": "state_shift_embedding.json",
+    "local_expression_contrasts": "local_expression_contrasts.json"
+  }
+}

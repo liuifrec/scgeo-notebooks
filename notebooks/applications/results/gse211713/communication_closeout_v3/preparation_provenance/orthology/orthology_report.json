@@ -1,0 +1,14 @@
+{
+  "join_key": "mouse_ensembl_id",
+  "mapping_rows": 83845,
+  "retained_rows": 16030,
+  "source_raw_sha256": "c9c5fca938d6c1a2619ea7d173f135d56a676ee6e4847bcc0fae9affacc48fe1",
+  "status": "passed",
+  "status_counts": {
+    "excluded_ambiguous_identifier_or_symbol": 2,
+    "excluded_non_one2one_or_low_confidence": 67813,
+    "retained_confident_one2one": 16030
+  },
+  "strict_mapping_sha256": "91ad5722b2a566578d9b520cde9025779cf3cb7e1209eb6571a7ff07de367823",
+  "unique_mapping_before_measured_feature_intersection": true
+}

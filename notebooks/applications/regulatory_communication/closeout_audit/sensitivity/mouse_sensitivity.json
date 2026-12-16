@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "comparison": "independent reproduction, not exact historical preprocessing",
+  "historical_input": "335ef14dc775e4961edd65de66a1fb00f71cc83fedfc69d49f55457e1a996843",
+  "new_input": "1ae7e9ee6d07b8775806a53529a4c20999f74388945345d0691ac643cf824227",
+  "historical_cells": 57618,
+  "new_cells": 57630,
+  "earliest_observed_divergence": "after doublet filtering, before annotation and geometry",
+  "historical_preprocessing_cause": "unresolved; original per-cell records unavailable",
+  "late_epithelial_cells": {
+    "n_cells_historical": 2534,
+    "n_cells_new": 1420
+  },
+  "eligible_contrasts": [
+    99,
+    117
+  ],
+  "complete_contrasts": [
+    70,
+    82
+  ],
+  "historically_complete_still_complete": 70,
+  "high_confidence_stromal_cells": [
+    2714,
+    2712
+  ],
+  "same_contrast_keys": 5900,
+  "jointly_eligible": 98,
+  "lost_eligibility": 1,
+  "gained_eligibility": 19,
+  "effect_sign_changes": 8,
+  "jointly_eligible_effect_correlation": 0.96981737666766,
+  "displayed_overlap": 6,
+  "boundary_correction": {
+    "supported_rows": [
+      1407,
+      1406
+    ],
+    "changed_rows": 1,
+    "all_raw_means_equal": true,
+    "all_effects_intervals_and_displayed_eight_equal": true,
+    "detected_count": 34,
+    "population_denominator": 340
+  },
+  "interpretation": [
+    "Population changes cannot establish individual cell annotation transitions.",
+    "Norms summarized within each fitted representation; coordinate vectors are not directly compared.",
+    "Signed/defined program expression is not measured TF activity or independent validation.",
+    "Receiver-specificity sensitivity remains post hoc; ambient RNA is unresolved."
+  ],
+  "inputs_sha256": {
+    "notebooks/notebooks/applications/results/gse211713/communication/population_coverage.csv": "e89652452a9f5527d8165df92e64e7feeef634872e558f64707f022f7d2fa5d4",
+    "mouse_run_closeout/population_coverage.csv": "5abfc76271d9b90ac5596aeed2176eb67f04cad92d490306c18111b2a48a9dc0",
+    "notebooks/notebooks/applications/results/gse211713/communication/state_effects.csv": "7490f517f2e5ccb6a2a5002b40469a8948d5b85862a274936aca3bbd2aa59383",
+    "mouse_run_closeout/state_effects.csv": "66cba78f8464160493f8fd9d7df890eef9fcd4e8764d3be9534297af714b6765",
+    "notebooks/notebooks/applications/results/gse211713/communication/program_contrasts.csv": "3706e04e8f997b0f46ed2ae721d16a4a131d8557db9f2ced32036d3b235d1f69",
+    "mouse_run_closeout/program_contrasts.csv": "4ead30c890bb7f9d411d6edb3ad6ff1b39b85a9a72d99a3b29d74fb243dfcaef",
+    "notebooks/notebooks/applications/results/gse211713/communication/sample_programs.csv": "cdffe9128eaaee70a687b5b9abcef987655188719210120b1d2f7db118035bb5",
+    "mouse_run_closeout/sample_programs.csv": "2c8e100c181d59e3d2fa608169851202339bea16b2d8673b70080b3602500ed9",
+    "notebooks/notebooks/applications/results/gse211713/communication/communication_condition_contrasts.csv.gz": "9fe56a4f45f28a593f7be89991a9a2a2ca2f7865e04b3fc14b198985f0b3c6f0",
+    "mouse_run_closeout/communication_condition_contrasts.csv": "4471867c293fda82cb1ddb7455cae83756a484459359c22e7106abbd40d3e963",
+    "notebooks/notebooks/applications/results/gse211713/communication/displayed_candidates.csv": "810fa3c5d4e88b2bee3a6dbe0014f30b798fb9c0b195dc6f0ba68b92ef4893ee",
+    "mouse_run_closeout/displayed_candidates.csv": "4d839381da7732d5b28d33a75160167e05d9556cbe3ca98cd12a20a0dedac85b",
+    "../reconciliation_v2/mouse_run_final/communication_candidate_samples.csv.gz": "b91a7c116490daaa3c1f374f1f1e3ff820b1350f07d85089d67891bb97468c32",
+    "mouse_run_closeout/communication_candidate_samples.csv.gz": "f33d37250a2498a4d15e714b334ac61c7c8e42e3f4ff3012a8c275d9d82ead85",
+    "../reconciliation_v2/mouse_run_final/communication_condition_contrasts.csv": "10a4bd621a0ec96b5f049b873569d5e0e4ca8422c9cf8975b91c4555e3b01977",
+    "../reconciliation_v2/mouse_run_final/population_coverage.csv": "5abfc76271d9b90ac5596aeed2176eb67f04cad92d490306c18111b2a48a9dc0",
+    "../reconciliation_v2/mouse_run_final/state_effects.csv": "66cba78f8464160493f8fd9d7df890eef9fcd4e8764d3be9534297af714b6765",
+    "../reconciliation_v2/mouse_run_final/program_contrasts.csv": "4ead30c890bb7f9d411d6edb3ad6ff1b39b85a9a72d99a3b29d74fb243dfcaef",
+    "../reconciliation_v2/mouse_run_final/sample_programs.csv": "2c8e100c181d59e3d2fa608169851202339bea16b2d8673b70080b3602500ed9",
+    "../reconciliation_v2/mouse_run_final/displayed_candidates.csv": "75f17dea25195cb7fcec96b3b1c6c0503aa431391507506d3f5db628b8163b0c"
+  }
+}

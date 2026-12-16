@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "software_validation_passed": true,
+  "merge_ready": false,
+  "remote_ci_for_local_commits": false,
+  "package_identity": {
+    "core_execution_commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+    "core_review_head": "419757b7504d9cffaeb9530e2a8cbdd90dda9e32",
+    "post_execution_core_changes": "documentation only; package source tree identical",
+    "core_is_published": false,
+    "remote_ci_passed": false,
+    "applications_execution_source": "f0aab763ee772e4d66b5db9b8a8bf8d1f52dc719",
+    "wheel": {
+      "file": "dist/scgeo-0.2.1-py3-none-any.whl",
+      "local_file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/dist_final/scgeo-0.2.1-py3-none-any.whl",
+      "sha256": "2ba330672ec67de6b02a4a80824ad2b0b35f53a013cf5e26386789dba0587497"
+    },
+    "sdist": {
+      "file": "dist/scgeo-0.2.1.tar.gz",
+      "sha256": "33580cefbac677314586ed420b5595fc46b1126ea6b4fe15eebee0f77cfce8bf"
+    },
+    "environments": {
+      "kang": {
+        "preflight_ok": true,
+        "scgeo": {
+          "file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/env_kang/lib/python3.11/site-packages/scgeo/__init__.py",
+          "version": "0.2.1",
+          "distribution_version": "0.2.1"
+        },
+        "source": {
+          "checkout": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo",
+          "expected_commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+          "verified": true,
+          "commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+          "dirty": false,
+          "installation": "installed_copy",
+          "package_files": 89,
+          "package_sha256": "fe49831d207d0ce2e47828f96ed9830d846e145b1edf534c9353a84fc9fe27a3",
+          "mismatched_files": [],
+          "unexpected_files": []
+        },
+        "preflight_sha256": "b446522f4bd6598ff7ffe7eb36222d6e625092f69496d7b358edc84410cc991c",
+        "full_environment_capture_sha256": "226cb376817db0a7a0dfc473afd55648d17d9e60bf63a6572a8b5723f8edf49b",
+        "dependency_lock_sha256": "ceb3a94b7febd2d489f311f7ff02a539f8214c322c07d6d6a74dba30d421dce0"
+      },
+      "mouse": {
+        "preflight_ok": true,
+        "scgeo": {
+          "file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/env_mouse/lib/python3.12/site-packages/scgeo/__init__.py",
+          "version": "0.2.1",
+          "distribution_version": "0.2.1"
+        },
+        "source": {
+          "checkout": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/scgeo",
+          "expected_commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+          "verified": true,
+          "commit": "ec71b9a613e821528757338c77da1b4d76b4bb83",
+          "dirty": false,
+          "installation": "installed_copy",
+          "package_files": 89,
+          "package_sha256": "fe49831d207d0ce2e47828f96ed9830d846e145b1edf534c9353a84fc9fe27a3",
+          "mismatched_files": [],
+          "unexpected_files": []
+        },
+        "preflight_sha256": "532a71867839e00fb9958b921369d58a0c53f11b972bb35bc0ffdd2a7d2e1c40",
+        "full_environment_capture_sha256": "ad7325b2a0e98a7756004e4a6f288671e387ac93399079bf299d8837fcd1ad82",
+        "dependency_lock_sha256": "228a33691458e9e5adc4f745824f4f5842c52b9dfc1d6129a58ffe3f4b543b1e"
+      }
+    }
+  },
+  "tests": {
+    "core_python311": {
+      "passed": 892,
+      "skipped": 1,
+      "log": "logs/final_core_tests_python311.log",
+      "log_sha256": "f672935df4e42096aec22282f76fb30743e6ccfa7cc95fa5c402186dde42e0e2"
+    },
+    "core_python312": {
+      "passed": 892,
+      "skipped": 1,
+      "log": "logs/final_core_tests_python312.log",
+      "log_sha256": "2b2f94296dbeaa121e4f22b8cab5a2d6959d223126e4163dc35cca0d8f427a45"
+    },
+    "applications_python312": {
+      "passed": 46,
+      "skipped": 0,
+      "log": "logs/final_application_tests.log",
+      "log_sha256": "a6c9f19fe1a3bb65228ad22cb650bcc9671e479cdfdc4f05509e1037ac4160e9"
+    }
+  },
+  "checks": {
+    "api": {
+      "passed": true,
+      "log": "logs/final_api_checks.log",
+      "log_sha256": "6831e0861b305b0c3f670615ee5001109c5c4d27dd7299ec3a343568f12a1428"
+    },
+    "generated_docs": {
+      "passed": true,
+      "log": "logs/final_generated_docs.log",
+      "log_sha256": "d145c5c2588292d774219ef321d7a70bbff161c80dcaf317a7dd99e937093dbe"
+    },
+    "documentation": {
+      "passed": true,
+      "log": "logs/final_documentation_checks.log",
+      "log_sha256": "233367e305d4802951a6b6315b4fbe7758a649ad4bb61909850622f22f0364aa"
+    },
+    "package_metadata": {
+      "passed": true,
+      "log": "logs/final_twine.log",
+      "log_sha256": "004e0c222cddde3474c264db815d062d07b8b6ed1f25760e76d49a8319ebf11d"
+    },
+    "installed_wheel": {
+      "passed": true,
+      "log": "logs/final_wheel_smoke.log",
+      "log_sha256": "2fcd920d7d409660b53497791f668e31096253c24f04acc96a86068b37a38731"
+    },
+    "both_artifact_sets": {
+      "passed": true,
+      "log": "logs/final_artifact_validation.log",
+      "log_sha256": "394024d7f4ac9c0b322c8ee7e369020146bf6d9c5d048edb882d29ccc3057292"
+    }
+  },
+  "synthetic_gallery": {
+    "checks": {
+      "affine_reconstruction": true,
+      "rotation_invariance": true,
+      "sample_duplication_invariance": true,
+      "opposing_local_expression_signs": true,
+      "composition_only_local_expression_unchanged": true
+    },
+    "summary_sha256": "d711c47f96f0a4c8c1d0b390746562c1ff1aad426ec4adbaab5cf0744133b0b0"
+  },
+  "directionality": {
+    "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+    "published_parser_sha256": "d3692bc7d88e129764ebf2f5de9d5569751d15d10ae4ff2776bca27e317ef170",
+    "published_core_commit": "69fbbd47e53b8171cba6255a9c67f2c123edd11a",
+    "interactions": 1475,
+    "receptor_flags": {
+      "(False, False)": 477,
+      "(False, True)": 919,
+      "(True, False)": 22,
+      "(True, True)": 57
+    },
+    "old_unresolved": 534,
+    "old_reversed": 22,
+    "new_unresolved": 0,
+    "published_policy_matches": true,
+    "published_application_ids_and_partner_flags_match": true,
+    "old_planned_contrasts": 15056,
+    "new_planned_contrasts": 23600,
+    "meaning": "database-directed compatibility, not measured signaling"
+  },
+  "GSE96583": {
+    "corrected": {
+      "sample_strata": 16,
+      "donors": 8,
+      "condition_pools": 2,
+      "catalog_interactions": 1475,
+      "unresolved_catalog_directions": 0,
+      "candidate_contrasts": 23600,
+      "coverage_eligible_contrasts": 50,
+      "insufficient_pair_contrasts": 23550,
+      "integrated_evidence_rows": 47200,
+      "eligible_cellsign_prior_rows": 0,
+      "cellsign_bridge_status_counts": {
+        "missing_receptor_prior": 39520,
+        "no_selected_TF_match": 6864,
+        "inadequate_component_or_population_pair_coverage": 816
+      },
+      "ifnb1_contrasts": 16,
+      "ifnb1_eligible_contrasts": 0,
+      "inference": "exploratory donor-paired expression compatibility; sequencing-pool confounding; no causal inference",
+      "public_only": true,
+      "join_checks": "passed; no unmatched geometry or program keys"
+    },
+    "paired_verification": {
+      "ok": true,
+      "biological_donors": 8,
+      "condition_specific_aliquots": 16,
+      "communication_pair_sets_checked": 23600,
+      "available_intervals_checked": 64,
+      "bootstrap_draws": 2000,
+      "seed": 37,
+      "weights": "equal biological donors",
+      "joint_resampling_verified": true,
+      "individual_unavailable_estimates_retained": true,
+      "all_complete_pair_id_sets_and_exclusion_rosters_verified": true,
+      "program_expansion_changes_donor_weight": false,
+      "paired_leave_one_out_produced": false,
+      "interval_producers": {
+        "geometry": "application.paired_geometry_summary; robust_shift n_boot=0",
+        "program_composition_communication": "application.paired_summary",
+        "explanation": "scgeo.tl._explain_shift._bootstrap_expression with explicit paired=True; library regression checked"
+      },
+      "script_sha256": "397239ef85b35440488d7df66331a2b3a6ffc4e485b86f14e954ce94688b7a16"
+    },
+    "unchanged_estimands_max_absolute_change": {
+      "geometry": {
+        "geometric_effect": 0.0,
+        "geometry_ci_low": 0.0,
+        "geometry_ci_high": 0.0
+      },
+      "program_summary": {
+        "paired_delta": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "composition": {
+        "paired_delta": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    "notebook": {
+      "ok": true,
+      "verified_run_files": 246,
+      "executed_code_cells": 6,
+      "executed_notebook_sha256": "518cd05f1019dc7857acbfee34cc8434795369da9c790b5d9a6eca0f6a23baf6",
+      "source_notebook_sha256": "c54e97bae9b63f673a76f864140f79238784626ffe1e224ee5a38091f05ce80e",
+      "code_cell_correspondence": true,
+      "successful_sequential_execution": true,
+      "checked_cpdb_scores": 56122,
+      "max_score_error": 2.1256015338977363e-06,
+      "upstream_scores_replaced": false,
+      "score_definition": "minimum required subunit mean per complex, then partner mean; zero when either partner mean is zero",
+      "verification_script_sha256": "0f4a122e6d3f3e294d819a8331d62d71f5bc517e3f65dd752f400220f3ee4fa6"
+    }
+  },
+  "GSE211713": {
+    "published_primary": {
+      "prepared_sha256": "335ef14dc775e4961edd65de66a1fb00f71cc83fedfc69d49f55457e1a996843",
+      "cells": 57618,
+      "candidate_contrasts": 5900,
+      "coverage_eligible_contrasts": 99,
+      "complete_nine_mouse_contrasts": 70,
+      "stromal_geometry": {
+        "delta_norm": 5.45779580945751,
+        "ci_low": 4.516640054002504,
+        "ci_high": 7.604006429589093
+      }
+    },
+    "independent_reproduction": {
+      "prepared_sha256": "1ae7e9ee6d07b8775806a53529a4c20999f74388945345d0691ac643cf824227",
+      "cells": 57630,
+      "candidate_contrasts": 5900,
+      "coverage_eligible_contrasts": 117,
+      "complete_nine_mouse_contrasts": 82,
+      "stromal_geometry": {
+        "delta_norm": 5.3994761645005465,
+        "ci_low": 4.60932837587559,
+        "ci_high": 7.149879484939937
+      }
+    },
+    "notebook": {
+      "status": "passed",
+      "execution_engine": "inprocess",
+      "kernel_transport": null,
+      "started_at_utc": "2026-12-15T05:04:47.481555+00:00",
+      "source_notebook_sha256": "76d8ab26c0e541768d1ce112a7318a7f776510c47ea09c0cdfc682114075f065",
+      "source_file_sha256": {
+        "configs/gse211713_annotation_markers_v1.json": "6e03f618083ce87df476322ea58797d8c09ae26f930ab9dcbd01c953c49f9f4d",
+        "configs/gse211713_dataset_c_v1.json": "f41934084752adb725e39151694d9ae46f193634d50f0979a8cc3339ec121d0a",
+        "configs/gse211713_regulatory_communication_v1.json": "cd67e459aeee01b67cbda459b176e6bca32ca3a896d33e1457c97a5e681c26da",
+        "configs/gse211713_representations_v1.json": "603d3bac1cf0a1955a6dfd38dfe98ee4fba06cdd70fea622383a25d5e9f577d2",
+        "configs/gse211713_scgeo_v1.json": "cb341f119db4a63a758e67d2f6e66391cd7451ded1d47786406e8a3c8a23ce84",
+        "environment/gse211713_communication_requirements.txt": "18f6d14e1020a941836389002b7422d2662f0c3c62609e630e10ec7a45828975",
+        "notebooks/applications/regulatory_communication/01_gse211713_regulatory_communication.ipynb": "76d8ab26c0e541768d1ce112a7318a7f776510c47ea09c0cdfc682114075f065",
+        "scripts/assemble_gse211713_manuscript_outputs.py": "c5d5855fa4af0bdc207aa5bc552220684be83a1bb09ecde96719b7adad858c4a",
+        "scripts/build_gse211713_sparse_h5ad.py": "9174e715798937a5684a308f1c302f0dee8ac56c0e320d00b66c20d2e877290b",
+        "scripts/download_gse211713_processed.py": "977ec1acb0a9f1b8e6a63c526fc23267570e5b2445078355f71a6029264fc20c",
+        "scripts/execute_gse211713_communication.py": "063e4638d2850c6a417d91839528362f8c1ee1478a413bb453db2d72fdd4e260",
+        "scripts/execute_gse211713_representations.py": "6a70c0d9f5e0c7be031c926e462b1ae8b486a2b43d386307aa375a8cfe9cfdf0",
+        "scripts/execute_gse211713_scgeo.py": "8dc315a7a79449fab508e2d00273a75a14b4a03588d4cdc48ca47b5d773094de",
+        "scripts/execute_gse211713_validation.py": "eefe3e4ab954789c85d1f8eb0b9f18ab242cd42cb0af3acd9a8b26e524dfb002",
+        "scripts/gse211713_annotation_common.py": "7c4addbde6065def2aff5407dfeda0b62b79092824c0d157d07fab835d7df3a6",
+        "scripts/gse211713_audit_common.py": "b4148320b33047869daa6ad35a707cc219330800adffd005257edd677b0a93b8",
+        "scripts/gse211713_communication_analysis.py": "ffea487d71b1f7e1012a46afb6eec45ee12986b34e7533ec827c45aa76350429",
+        "scripts/gse211713_communication_cpdb.py": "f4ec6bb132e3068ffd20e41f338c2201316d2edcd0fb41c23b94c9ef6ee9d5e8",
+        "scripts/gse211713_communication_data.py": "d9272760adaca7a42f933ddd786a6b6d450e8327d7d4014c931df8db0d8355f8",
+        "scripts/gse211713_communication_specificity.py": "9d9812279ac3545542ddbe3a60a40d5def95f820a7152ffe49260c0abeb3f95a",
+        "scripts/gse211713_qc_common.py": "786d3b658423b1d00c4c3ababe4a4e3212d0f3eebe2a84fc6e6cac5739b18082",
+        "scripts/gse211713_representation_common.py": "b44c83288871c2fd9d901364d3bcc6856f2ecba71ac856c35cba1925cb363cf0",
+        "scripts/gse211713_scgeo_common.py": "6451e0a7cdbadbac6c975b46c90cb75db072d8317beeb26c03dbaa4902f794c1",
+        "scripts/invalidate_gse211713_c6_c7.py": "72898050bf7f20f892fa38df7c133489a91a8e7674b8c1802bfd5d7aa165c902",
+        "scripts/snapshot_gse211713_communication.py": "f570959caaf53e97de8ea4ce1c82f70548f4c0b53038b226cdd579fda9a74c66",
+        "scripts/validate_gse211713_c6_c7_v2.py": "6d4e3fa55397ff4f6d82dc1cce530cf984988f6fdefc55f18c64d3a6b90bf95e"
+      },
+      "executed_notebook_sha256": "291df7971447189f6e1ffd7af8bdab7f13f5e394f55c2a63bc6d483c71c51cbc",
+      "completed_at_utc": "2026-12-15T05:05:51.196453+00:00",
+      "code_cells": 6
+    },
+    "primary_join_replay": {
+      "ok": true,
+      "kind": "replay_of_published_sample_level_evidence_join",
+      "scgeo_file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_v2/env_mouse/lib/python3.12/site-packages/scgeo/__init__.py",
+      "core_join_sha256": "6351dfd9db93f8da5f7ad8bbeec831961078af999e5d4fac4d5ec33180d00443",
+      "native_CPDB_reexecuted": false,
+      "native_tables_reconstructed": false,
+      "all_published_evidence_columns_preserved": true,
+      "source_snapshot_sha256": "9666b3630352922396acd8bee34395a86b9d61a948c29096f0a1aa682c1b738d",
+      "primary_geometry_and_communication_results_unchanged": true,
+      "interpretation": "Checks the integrated core join on the published primary inputs; does not resolve fresh QC/annotation reproducibility."
+    },
+    "reproduction_discrepancy": {
+      "pre_doublet_aggregate_metrics_identical": true,
+      "published_prepared_sha256": "335ef14dc775e4961edd65de66a1fb00f71cc83fedfc69d49f55457e1a996843",
+      "new_prepared_sha256": "1ae7e9ee6d07b8775806a53529a4c20999f74388945345d0691ac643cf824227",
+      "published_cells": 57618,
+      "new_cells": 57630,
+      "recorded_versions_identical": true,
+      "versions": {
+        "anndata": "0.13.5",
+        "igraph": "1.0.0",
+        "leidenalg": "0.12.0",
+        "numpy": "2.3.5",
+        "pandas": "3.1.2",
+        "scikit-learn": "1.8.0",
+        "scipy": "1.18.1",
+        "scrublet": "0.2.3"
+      },
+      "source_helpers_identical": true,
+      "config_hash_identical": true,
+      "earliest_observed_count_divergence": "post-doublet cell retention, before annotation and geometry",
+      "exact_cause_established": false,
+      "original_nine_mouse_per_cell_doublet_scores_available": false,
+      "original_prepared_input_available": false,
+      "older_twenty_mouse_files_are_not_nine_mouse_input": true,
+      "unrecorded_dependency_candidates": [
+        "annoy build/version/platform",
+        "BLAS/platform details"
+      ],
+      "candidates_are_not_established_causes": true,
+      "scientific_review_required": true,
+      "action": "preserve original primary results; retain independent reproduction, complete prepared matrix and native runs; do not force counts"
+    }
+  },
+  "boundaries": {
+    "private_data_access": false,
+    "frozen_manuscript_changes": false,
+    "statistical_methods_changed": false,
+    "new_dataset": false,
+    "pushed": false,
+    "merged": false,
+    "released": false
+  },
+  "blockers": [
+    "Original nine-mouse prepared matrix and per-cell doublet records are unavailable.",
+    "Independent reproduction retains 12 more cells; exact doublet-stage cause unresolved.",
+    "Publication approval and CI on the actual published candidates are still required."
+  ],
+  "collection_script_sha256": "590116655559e49704e6dfef33ad6ab46b1d62b5a2eae78949d67091f698cb88"
+}

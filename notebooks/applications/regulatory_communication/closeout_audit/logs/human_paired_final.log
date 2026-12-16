@@ -1,0 +1,25 @@
+/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/notebooks/scripts/regulatory_communication/verify_paired_receipt.py:12: DtypeWarning: Columns (12) have mixed types. Specify dtype option on import or set low_memory=False.
+  read = lambda name: pd.read_csv(out/'tables'/(name+'.csv.gz'))
+/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/notebooks/scripts/regulatory_communication/verify_paired_receipt.py:12: DtypeWarning: Columns (3) have mixed types. Specify dtype option on import or set low_memory=False.
+  read = lambda name: pd.read_csv(out/'tables'/(name+'.csv.gz'))
+{
+  "ok": true,
+  "biological_donors": 8,
+  "condition_specific_aliquots": 16,
+  "communication_pair_sets_checked": 23600,
+  "available_intervals_checked": 64,
+  "bootstrap_draws": 2000,
+  "seed": 37,
+  "weights": "equal biological donors",
+  "joint_resampling_verified": true,
+  "individual_unavailable_estimates_retained": true,
+  "all_complete_pair_id_sets_and_exclusion_rosters_verified": true,
+  "program_expansion_changes_donor_weight": false,
+  "paired_leave_one_out_produced": false,
+  "interval_producers": {
+    "geometry": "application.paired_geometry_summary; robust_shift n_boot=0",
+    "program_composition_communication": "application.paired_summary",
+    "explanation": "scgeo.tl._explain_shift._bootstrap_expression with explicit paired=True; library regression checked"
+  },
+  "script_sha256": "397239ef85b35440488d7df66331a2b3a6ffc4e485b86f14e954ce94688b7a16"
+}

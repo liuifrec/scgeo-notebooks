@@ -1,0 +1,5 @@
+/home/liuyuchen/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-bk9f2pv7 because there was an issue with the default path (/home/liuyuchen/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/notebooks/scripts/regulatory_communication/role_audit.py:13: DtypeWarning: Columns (12) have mixed types. Specify dtype option on import or set low_memory=False.
+  samples=pd.read_csv(run/'tables/communication_samples.csv.gz')
+Verified role cases: ['explicit_LR_equal_flags_HBEGF_EGFR', 'explicit_LR_opposing_flags_CD80_CD28', 'complete_receptor_complex', 'same-population_not_autocrine_proof', 'native_explicit_unsupported_category']

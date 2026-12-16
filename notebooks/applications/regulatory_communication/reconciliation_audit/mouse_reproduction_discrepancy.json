@@ -1,0 +1,32 @@
+{
+  "pre_doublet_aggregate_metrics_identical": true,
+  "published_prepared_sha256": "335ef14dc775e4961edd65de66a1fb00f71cc83fedfc69d49f55457e1a996843",
+  "new_prepared_sha256": "1ae7e9ee6d07b8775806a53529a4c20999f74388945345d0691ac643cf824227",
+  "published_cells": 57618,
+  "new_cells": 57630,
+  "recorded_versions_identical": true,
+  "versions": {
+    "anndata": "0.13.5",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0",
+    "numpy": "2.3.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.18.1",
+    "scrublet": "0.2.3"
+  },
+  "source_helpers_identical": true,
+  "config_hash_identical": true,
+  "earliest_observed_count_divergence": "post-doublet cell retention, before annotation and geometry",
+  "exact_cause_established": false,
+  "original_nine_mouse_per_cell_doublet_scores_available": false,
+  "original_prepared_input_available": false,
+  "older_twenty_mouse_files_are_not_nine_mouse_input": true,
+  "unrecorded_dependency_candidates": [
+    "annoy build/version/platform",
+    "BLAS/platform details"
+  ],
+  "candidates_are_not_established_causes": true,
+  "scientific_review_required": true,
+  "action": "preserve original primary results; retain independent reproduction, complete prepared matrix and native runs; do not force counts"
+}

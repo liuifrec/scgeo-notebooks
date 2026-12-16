@@ -1,0 +1,17 @@
+state,condition,sample,n_cells,n_coordinate_cells,sample_in_roster,biological_sample,status
+GSE96583::CD14+ Monocytes,ctrl,GSE96583::patient_101,207,207,True,True,observed
+GSE96583::CD14+ Monocytes,ctrl,GSE96583::patient_107,210,210,True,True,observed
+GSE96583::CD14+ Monocytes,ctrl,GSE96583::patient_1015,859,859,True,True,observed
+GSE96583::CD14+ Monocytes,ctrl,GSE96583::patient_1016,393,393,True,True,observed
+GSE96583::CD14+ Monocytes,ctrl,GSE96583::patient_1039,126,126,True,True,observed
+GSE96583::CD14+ Monocytes,ctrl,GSE96583::patient_1244,418,418,True,True,observed
+GSE96583::CD14+ Monocytes,ctrl,GSE96583::patient_1256,402,402,True,True,observed
+GSE96583::CD14+ Monocytes,ctrl,GSE96583::patient_1488,317,317,True,True,observed
+GSE96583::CD14+ Monocytes,stim,GSE96583::patient_101,269,269,True,True,observed
+GSE96583::CD14+ Monocytes,stim,GSE96583::patient_107,179,179,True,True,observed
+GSE96583::CD14+ Monocytes,stim,GSE96583::patient_1015,718,718,True,True,observed
+GSE96583::CD14+ Monocytes,stim,GSE96583::patient_1016,355,355,True,True,observed
+GSE96583::CD14+ Monocytes,stim,GSE96583::patient_1039,164,164,True,True,observed
+GSE96583::CD14+ Monocytes,stim,GSE96583::patient_1244,300,300,True,True,observed
+GSE96583::CD14+ Monocytes,stim,GSE96583::patient_1256,387,387,True,True,observed
+GSE96583::CD14+ Monocytes,stim,GSE96583::patient_1488,393,393,True,True,observed

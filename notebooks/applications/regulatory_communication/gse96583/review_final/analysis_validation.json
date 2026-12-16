@@ -1,0 +1,22 @@
+{
+  "mapping": {
+    "kind": "verified_affine",
+    "intercept": "[  2.55794031   0.43126214  26.68664758  -9.06566835 -13.58590879\n   7.32619986  -2.99643347  -6.25936279   2.666241    -7.03800934\n  -4.22319442  -2.11397219  -2.24575951  -2.01421183   3.49646817\n   3.64537727  -1.67552075  -1.68571864   0.50998952  -0.53121933\n   1.20306718  -0.25394385   0.13953153  -0.3225275    1.27072821\n   0.05394997  -0.85527454   0.36783728   0.41913981  -0.09607466]",
+    "max_abs_residual": 9.57238632359747e-07,
+    "tolerance": 0.0003110597240984078,
+    "centered_representation_scale": 31.005972409840773,
+    "analysis_coordinate_dtype": "float32 converted to float64, matching robust_shift",
+    "loadings_source": "varm['PCs']"
+  },
+  "max_reconstruction_error": 1.4875158211360558e-08,
+  "n_boot": 2000,
+  "seed": 37,
+  "paired": true,
+  "representation_comparison": "scalar sensitivity only; no cross-coordinate vector comparisons",
+  "geometry_scope": [
+    "CD14+ Monocytes",
+    "CD4 T cells"
+  ],
+  "core_statistical_methods_modified": false,
+  "biological_claim_scope": "paired donor response; shared condition sequencing pools; exploratory"
+}

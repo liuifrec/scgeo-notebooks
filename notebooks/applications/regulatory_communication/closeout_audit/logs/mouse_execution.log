@@ -1,0 +1,15 @@
+/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/env_mouse/lib/python3.12/site-packages/IPython/paths.py:60: UserWarning: IPython dir '/home/liuyuchen/.ipython' is not a writable location, using a temp directory.
+  warn("IPython dir '{}' is not a writable location,"
+Executing code cell 1
+Completed code cell 1
+Executing code cell 2
+Completed code cell 2
+Executing code cell 3
+Completed code cell 3
+Executing code cell 4
+Completed code cell 4
+Executing code cell 5
+Completed code cell 5
+Executing code cell 6
+Completed code cell 6
+Executed 6 code cells: ../mouse_run_closeout/application.executed.ipynb

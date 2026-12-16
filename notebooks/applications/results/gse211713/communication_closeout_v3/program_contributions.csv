@@ -1,0 +1,3 @@
+state,program,n_genes,expression_delta,contribution,ci_low,ci_high,status
+fibroblast/stromal,stromal_matrix_markers,7,0.07469529923190175,-0.0018954266354223853,-0.018454921241712104,0.011712962755002422,ok
+fibroblast/stromal,myofibroblast_markers,5,-0.048398835956684406,0.007208625915285455,-0.013103877519084895,0.02727161101164003,ok

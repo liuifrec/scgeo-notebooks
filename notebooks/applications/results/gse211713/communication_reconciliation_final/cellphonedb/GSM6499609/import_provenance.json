@@ -1,0 +1,54 @@
+{
+  "biological_sample_resolved": true,
+  "condition": "late_17Gy",
+  "condition_test_performed": false,
+  "counts_data": "ensembl",
+  "database_release_url": "https://github.com/ventolab/cellphonedb-data/archive/refs/tags/v5.0.0.zip",
+  "database_sha256": "b726745421b6c8f091f9b464e1d20fc676908d18a6669a969eb08877f6dff07f",
+  "database_version": "5.0.0",
+  "direction_policy": "Explicit Ligand-Receptor: A ligand/sender, B receptor/receiver. Unequal receptor flags only when directionality is absent; other categories unresolved. Database annotations are not measured signaling.",
+  "donor_id": "GSM6499609",
+  "expression_threshold": 0.1,
+  "input_feature_policy": "participating unique database proteins with unambiguous genes and strict orthology",
+  "input_files": {
+    "interaction_catalog": {
+      "hash_encoding": "pandas CSV UTF-8, index=False",
+      "kind": "dataframe",
+      "n_columns": 25,
+      "n_rows": 1475,
+      "sha256": "a10fbcc000a6927defcbb0d9ec52a855bb7105086d87770ebe309f3b3e8525d7"
+    },
+    "means": {
+      "hash_encoding": "pandas CSV UTF-8, index=False",
+      "kind": "dataframe",
+      "n_columns": 38,
+      "n_rows": 763,
+      "sha256": "665741b08c7e3d32c46b9900c332a48059c8bf7a4399a11049b1f2693cdf8336"
+    },
+    "population_coverage": {
+      "hash_encoding": "pandas CSV UTF-8, index=False",
+      "kind": "dataframe",
+      "n_columns": 6,
+      "n_rows": 8,
+      "sha256": "1e80776e3b096266e1e87667c5fa7e280929f461a1908107f7194a37737ed521"
+    }
+  },
+  "mean_semantics": "upstream partner-expression mean; not an interaction probability",
+  "method": "analysis",
+  "method_version": "5.0.1",
+  "native_input_sha256": "9c3441e291d7d93a9d3da42a595a61015bf5702ef1065003c03b8cfe656bd909",
+  "native_run_status": "completed",
+  "normalization": "log1p(10000 * raw counts / full deposited gene-library total)",
+  "orthology_sha256": "91ad5722b2a566578d9b520cde9025779cf3cb7e1209eb6571a7ff07de367823",
+  "permutations_performed": false,
+  "pool_id": null,
+  "pvalue_semantics": "cell_label_permutation_specificity; p=1 may also indicate threshold failure",
+  "result_precision": 6,
+  "sample_id": "GSM6499609",
+  "score_interactions": false,
+  "score_semantics": "upstream within-run scaled expression product; not calibrated between runs",
+  "separator": "|",
+  "source_id": "GSE211713",
+  "species_translation": "strict_bijective_mouse_to_human_orthology",
+  "subunit_coverage": "not_assessed; requires explicit component identities and measured expression"
+}

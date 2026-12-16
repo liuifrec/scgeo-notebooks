@@ -1,0 +1,189 @@
+{
+  "annotation": {
+    "method": "existing condition-blind marker/Leiden helpers",
+    "retain_ambiguous": true,
+    "source": "configs/gse211713_annotation_markers_v1.json",
+    "status": "marker_inferred_not_publication_barcode_mapped",
+    "umap": false
+  },
+  "application": "New nine-mouse regulatory-program and CellPhoneDB communication application; not reproduction of frozen all-20 analysis",
+  "biological_unit": "independent mouse lung/GSM",
+  "candidate_sender_scope": "measured, sufficiently covered major compartments; no unmeasured niche populations",
+  "condition0": "control",
+  "condition1": "late_17Gy",
+  "contrast_id": "control_vs_late_17Gy",
+  "design_recorded_date": "2026-12-15",
+  "interpretation_limits": [
+    "Cross-sectional independent mice; no pairing or longitudinal inference",
+    "Late condition includes months 4 and 5",
+    "Control individual month/age correspondence unavailable",
+    "Sample-specific technical batch and chemistry unavailable",
+    "Dissociation/capture bias limits abundance interpretation",
+    "Filtered deposit lacks empty droplets for original SoupX reproduction",
+    "Marker-inferred labels and marker programs are not independent biological validation",
+    "Orthology-translated human interaction priors support candidate interactions from measured mouse RNA",
+    "CellPhoneDB label-permutation specificity does not test mouse-level condition effects"
+  ],
+  "minimum_cells_per_population_sample": 30,
+  "minimum_eligible_samples_per_condition": 3,
+  "organism": "Mus musculus",
+  "orthology": {
+    "dataset": "mmusculus_gene_ensembl",
+    "join": "mouse Ensembl stable ID",
+    "requirements": [
+      "ortholog_one2one",
+      "orthology_confidence=1",
+      "nonempty stable IDs and human symbols",
+      "one-to-one stable ID and human-symbol uniqueness before feature intersection"
+    ],
+    "source": "Ensembl BioMart",
+    "symbol_capitalization_is_mapping": false,
+    "url": "https://www.ensembl.org/biomart/martservice"
+  },
+  "paired": false,
+  "primary_receiver": "fibroblast/stromal",
+  "qc": {
+    "normalization": "log1p(10000 * raw counts / full deposited gene-library total)",
+    "raw_counts_layer": "counts",
+    "retain_full_deposited_gene_universe": true,
+    "source": "scripts/gse211713_qc_common.py::QC_RULES"
+  },
+  "reference_assembly": "mm10",
+  "representation": {
+    "affine_contract": "X_pca30 = X @ varm[PCs] + uns[pca][intercept]",
+    "feature_order": "deposited mouse Ensembl stable IDs",
+    "frozen_paper_representation": false,
+    "hvg_count": 3500,
+    "hvg_selection": "existing dispersion_hvgs, condition-blind raw-count dispersion",
+    "n_components": 30,
+    "name": "X_pca30",
+    "random_seed": 1729,
+    "solver": "arpack"
+  },
+  "samples": [
+    {
+      "barcode_file_bytes": 37624,
+      "biosample_accession": "SAMN30429819",
+      "deposited_filtered_cells": 7255,
+      "dose_gy": 0,
+      "geo_accession": "GSM6499593",
+      "matrix_file_bytes": 59256597,
+      "replicate_number": 1,
+      "sample_title": "Ctrl_1",
+      "sra_experiment": "SRX17163435",
+      "time_month": null
+    },
+    {
+      "barcode_file_bytes": 32562,
+      "biosample_accession": "SAMN30429818",
+      "deposited_filtered_cells": 6216,
+      "dose_gy": 0,
+      "geo_accession": "GSM6499594",
+      "matrix_file_bytes": 45570655,
+      "replicate_number": 2,
+      "sample_title": "Ctrl_2",
+      "sra_experiment": "SRX17163436",
+      "time_month": null
+    },
+    {
+      "barcode_file_bytes": 29758,
+      "biosample_accession": "SAMN30429817",
+      "deposited_filtered_cells": 5640,
+      "dose_gy": 0,
+      "geo_accession": "GSM6499595",
+      "matrix_file_bytes": 40161404,
+      "replicate_number": 3,
+      "sample_title": "Ctrl_3",
+      "sra_experiment": "SRX17163437",
+      "time_month": null
+    },
+    {
+      "barcode_file_bytes": 26124,
+      "biosample_accession": "SAMN30429816",
+      "deposited_filtered_cells": 4931,
+      "dose_gy": 0,
+      "geo_accession": "GSM6499596",
+      "matrix_file_bytes": 38046210,
+      "replicate_number": 4,
+      "sample_title": "Ctrl_4",
+      "sra_experiment": "SRX17163438",
+      "time_month": null
+    },
+    {
+      "barcode_file_bytes": 32812,
+      "biosample_accession": "SAMN30429815",
+      "deposited_filtered_cells": 6253,
+      "dose_gy": 0,
+      "geo_accession": "GSM6499597",
+      "matrix_file_bytes": 49913584,
+      "replicate_number": 5,
+      "sample_title": "Ctrl_5",
+      "sra_experiment": "SRX17163439",
+      "time_month": null
+    },
+    {
+      "barcode_file_bytes": 49571,
+      "biosample_accession": "SAMN30429803",
+      "deposited_filtered_cells": 9732,
+      "dose_gy": 17,
+      "geo_accession": "GSM6499609",
+      "matrix_file_bytes": 73663750,
+      "replicate_number": 1,
+      "sample_title": "IR_17Gy_4M_1",
+      "sra_experiment": "SRX17163443",
+      "time_month": 4
+    },
+    {
+      "barcode_file_bytes": 30474,
+      "biosample_accession": "SAMN30429802",
+      "deposited_filtered_cells": 5794,
+      "dose_gy": 17,
+      "geo_accession": "GSM6499610",
+      "matrix_file_bytes": 43354276,
+      "replicate_number": 2,
+      "sample_title": "IR_17Gy_4M_2",
+      "sra_experiment": "SRX17163444",
+      "time_month": 4
+    },
+    {
+      "barcode_file_bytes": 36498,
+      "biosample_accession": "SAMN30429801",
+      "deposited_filtered_cells": 7042,
+      "dose_gy": 17,
+      "geo_accession": "GSM6499611",
+      "matrix_file_bytes": 52026335,
+      "replicate_number": 1,
+      "sample_title": "IR_17Gy_5M_1",
+      "sra_experiment": "SRX17163445",
+      "time_month": 5
+    },
+    {
+      "barcode_file_bytes": 43013,
+      "biosample_accession": "SAMN30429800",
+      "deposited_filtered_cells": 8367,
+      "dose_gy": 17,
+      "geo_accession": "GSM6499612",
+      "matrix_file_bytes": 58825877,
+      "replicate_number": 2,
+      "sample_title": "IR_17Gy_5M_2",
+      "sra_experiment": "SRX17163446",
+      "time_month": 5
+    }
+  ],
+  "schema_version": "gse211713_regulatory_communication_v1",
+  "source_id": "GSE211713",
+  "sources": [
+    {
+      "role": "official sample design and processed counts",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211713"
+    },
+    {
+      "role": "primary study, prior CellChat application, experimental limitations",
+      "url": "https://doi.org/10.1038/s41467-023-38134-z"
+    },
+    {
+      "role": "orthology semantics",
+      "url": "https://www.ensembl.org/info/genome/compara/homology_types.html"
+    }
+  ]
+}

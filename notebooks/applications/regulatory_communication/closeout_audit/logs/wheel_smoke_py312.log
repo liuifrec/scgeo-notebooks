@@ -1,0 +1,12 @@
+/home/liuyuchen/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-o09ry29t because there was an issue with the default path (/home/liuyuchen/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+PASS: ScGeo 0.2.1 imported from /home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/env_mouse/lib/python3.12/site-packages/scgeo/__init__.py
+PASS: sample-aware displacement on tiny synthetic input; no Census access
+PASS: core import and helpful DE error with optional Scanpy blocked
+PASS: core import is independent of the Unix-only benchmark profiler
+PASS: stored sample centers, plotting API, and source-data figure export
+PASS: PAGA local velocity grid and exported graph/field sources
+PASS: stored compass evidence, sparse sample coverage, and threshold selection
+PASS: supported projected streamlines with selected-condition source export
+PASS: alluvial/chord count conservation and filtered-link source exports
+PASS: density contour counts, shared scale, and grid source export

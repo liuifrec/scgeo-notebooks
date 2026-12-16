@@ -1,0 +1,16 @@
+/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/notebooks/scripts/regulatory_communication/verify_review.py:37: DtypeWarning: Columns (12) have mixed types. Specify dtype option on import or set low_memory=False.
+  scores = pd.read_csv(tables / "communication_samples.csv.gz")
+{
+  "ok": true,
+  "verified_run_files": 246,
+  "executed_code_cells": 6,
+  "executed_notebook_sha256": "7433b5d9a3bb12de63d20ef78afdb6974c0f2206a0da91102ed02961446d761f",
+  "source_notebook_sha256": "c54e97bae9b63f673a76f864140f79238784626ffe1e224ee5a38091f05ce80e",
+  "code_cell_correspondence": true,
+  "successful_sequential_execution": true,
+  "checked_cpdb_scores": 56122,
+  "max_score_error": 2.1256015338977363e-06,
+  "upstream_scores_replaced": false,
+  "score_definition": "minimum required subunit mean per complex, then partner mean; zero when either partner mean is zero",
+  "verification_script_sha256": "357a17034fe09245c99a653029c0a69e0425d7c67e2a9dac48fe6c9b5b3c242c"
+}

@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "ScGeo's version string may still be 0.1.0; source verification, not that version, identifies this build."
+  ],
+  "python": {
+    "version": "3.11.15",
+    "executable": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/notebooks/../env_kang/bin/python",
+    "prefix": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/env_kang",
+    "base_prefix": "/home/liuyuchen/micromamba/envs/scgeo_pre",
+    "virtualenv": true,
+    "conda_environment": false,
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35"
+  },
+  "packages": [
+    {
+      "name": "anndata",
+      "version": "0.12.19"
+    },
+    {
+      "name": "array-api-compat",
+      "version": "1.16.0"
+    },
+    {
+      "name": "asttokens",
+      "version": "3.0.2"
+    },
+    {
+      "name": "attrs",
+      "version": "26.1.0"
+    },
+    {
+      "name": "backports.tarfile",
+      "version": "1.2.0"
+    },
+    {
+      "name": "biopython",
+      "version": "1.88"
+    },
+    {
+      "name": "build",
+      "version": "1.6.1"
+    },
+    {
+      "name": "cellphonedb",
+      "version": "5.0.1"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3"
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.3"
+    },
+    {
+      "name": "comm",
+      "version": "0.2.3"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.3"
+    },
+    {
+      "name": "cryptography",
+      "version": "51.0.1"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1"
+    },
+    {
+      "name": "debugpy",
+      "version": "1.8.22"
+    },
+    {
+      "name": "docutils",
+      "version": "0.23.1"
+    },
+    {
+      "name": "donfig",
+      "version": "0.8.1.post1"
+    },
+    {
+      "name": "executing",
+      "version": "2.3.0"
+    },
+    {
+      "name": "fastjsonschema",
+      "version": "2.22.3"
+    },
+    {
+      "name": "fbpca",
+      "version": "1.0"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.69.1"
+    },
+    {
+      "name": "formulaic",
+      "version": "1.2.2"
+    },
+    {
+      "name": "geosketch",
+      "version": "1.3"
+    },
+    {
+      "name": "google-crc32c",
+      "version": "1.9.1"
+    },
+    {
+      "name": "h5py",
+      "version": "3.16.0"
+    },
+    {
+      "name": "id",
+      "version": "1.6.1"
+    },
+    {
+      "name": "idna",
+      "version": "3.22"
+    },
+    {
+      "name": "importlib_metadata",
+      "version": "10.2.0"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1"
+    },
+    {
+      "name": "interface_meta",
+      "version": "2.0.1"
+    },
+    {
+      "name": "ipykernel",
+      "version": "7.4.0"
+    },
+    {
+      "name": "ipython",
+      "version": "9.19.1"
+    },
+    {
+      "name": "ipython_pygments_lexers",
+      "version": "1.2.0"
+    },
+    {
+      "name": "jaraco.classes",
+      "version": "3.4.0"
+    },
+    {
+      "name": "jaraco.context",
+      "version": "6.1.2"
+    },
+    {
+      "name": "jaraco.functools",
+      "version": "4.6.0"
+    },
+    {
+      "name": "jedi",
+      "version": "0.20.2"
+    },
+    {
+      "name": "jeepney",
+      "version": "0.9.0"
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0"
+    },
+    {
+      "name": "jsonschema",
+      "version": "4.26.0"
+    },
+    {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1"
+    },
+    {
+      "name": "jupyter_client",
+      "version": "8.10.0"
+    },
+    {
+      "name": "jupyter_core",
+      "version": "5.9.1"
+    },
+    {
+      "name": "keyring",
+      "version": "25.7.0"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1"
+    },
+    {
+      "name": "ktplotspy",
+      "version": "0.3.5"
+    },
+    {
+      "name": "lazy-importer",
+      "version": "0.1.0"
+    },
+    {
+      "name": "legacy-api-wrap",
+      "version": "1.5"
+    },
+    {
+      "name": "llvmlite",
+      "version": "0.50.0"
+    },
+    {
+      "name": "markdown-it-py",
+      "version": "4.3.0"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.11.2"
+    },
+    {
+      "name": "matplotlib-inline",
+      "version": "0.2.2"
+    },
+    {
+      "name": "mdurl",
+      "version": "0.1.2"
+    },
+    {
+      "name": "mizani",
+      "version": "0.14.6"
+    },
+    {
+      "name": "more-itertools",
+      "version": "11.2.1"
+    },
+    {
+      "name": "narwhals",
+      "version": "2.31.0"
+    },
+    {
+      "name": "natsort",
+      "version": "8.4.0"
+    },
+    {
+      "name": "nbclient",
+      "version": "0.11.0"
+    },
+    {
+      "name": "nbformat",
+      "version": "5.11.1"
+    },
+    {
+      "name": "nest-asyncio2",
+      "version": "1.7.4"
+    },
+    {
+      "name": "networkx",
+      "version": "3.6.1"
+    },
+    {
+      "name": "nh3",
+      "version": "0.3.8"
+    },
+    {
+      "name": "numba",
+      "version": "0.68.1"
+    },
+    {
+      "name": "numcodecs",
+      "version": "0.16.6"
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.6"
+    },
+    {
+      "name": "numpy-groupies",
+      "version": "0.17.2"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4"
+    },
+    {
+      "name": "pandas",
+      "version": "2.3.3"
+    },
+    {
+      "name": "parso",
+      "version": "0.8.8"
+    },
+    {
+      "name": "patsy",
+      "version": "1.0.3"
+    },
+    {
+      "name": "pexpect",
+      "version": "4.9.0"
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0"
+    },
+    {
+      "name": "pip",
+      "version": "24.0"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.15.1"
+    },
+    {
+      "name": "plotly",
+      "version": "7.2.0"
+    },
+    {
+      "name": "plotnine",
+      "version": "0.15.9"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0"
+    },
+    {
+      "name": "prompt_toolkit",
+      "version": "3.0.53"
+    },
+    {
+      "name": "psutil",
+      "version": "7.2.2"
+    },
+    {
+      "name": "ptyprocess",
+      "version": "0.7.0"
+    },
+    {
+      "name": "pure_eval",
+      "version": "0.2.4"
+    },
+    {
+      "name": "pyCirclize",
+      "version": "1.10.1"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.12"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0"
+    },
+    {
+      "name": "pynndescent",
+      "version": "0.8.0"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3"
+    },
+    {
+      "name": "pyproject_hooks",
+      "version": "1.3.3"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.5"
+    },
+    {
+      "name": "pyzmq",
+      "version": "27.3.0"
+    },
+    {
+      "name": "readme_renderer",
+      "version": "46.0"
+    },
+    {
+      "name": "referencing",
+      "version": "0.37.0"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2"
+    },
+    {
+      "name": "requests-toolbelt",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rfc3986",
+      "version": "2.0.0"
+    },
+    {
+      "name": "rich",
+      "version": "15.0.0"
+    },
+    {
+      "name": "rpds-py",
+      "version": "2026.9.1"
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.7"
+    },
+    {
+      "name": "scanpy",
+      "version": "1.11.5"
+    },
+    {
+      "name": "scgeo",
+      "version": "0.2.1"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.9.1"
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1"
+    },
+    {
+      "name": "scverse-misc",
+      "version": "0.0.3"
+    },
+    {
+      "name": "seaborn",
+      "version": "0.13.2"
+    },
+    {
+      "name": "SecretStorage",
+      "version": "3.5.0"
+    },
+    {
+      "name": "session-info2",
+      "version": "0.4.1"
+    },
+    {
+      "name": "setuptools",
+      "version": "79.0.1"
+    },
+    {
+      "name": "stack-data",
+      "version": "0.6.3"
+    },
+    {
+      "name": "statsmodels",
+      "version": "0.15.0"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.8.0"
+    },
+    {
+      "name": "tornado",
+      "version": "6.6.2"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.70.1"
+    },
+    {
+      "name": "traitlets",
+      "version": "5.16.1"
+    },
+    {
+      "name": "twine",
+      "version": "7.0.0"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6"
+    },
+    {
+      "name": "umap-learn",
+      "version": "0.6.0"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0"
+    },
+    {
+      "name": "wcwidth",
+      "version": "0.9.6"
+    },
+    {
+      "name": "wrapt",
+      "version": "2.5.2"
+    },
+    {
+      "name": "zarr",
+      "version": "3.1.6"
+    },
+    {
+      "name": "zipp",
+      "version": "4.1.2"
+    }
+  ],
+  "optional": {
+    "scanpy": {
+      "available": true,
+      "version": "1.11.5",
+      "import_checked": false
+    },
+    "scvelo": {
+      "available": false,
+      "version": null,
+      "import_checked": false
+    },
+    "ipykernel": {
+      "available": true,
+      "version": "7.4.0",
+      "import_checked": false
+    },
+    "pynndescent": {
+      "available": true,
+      "version": "0.8.0",
+      "import_checked": false
+    },
+    "statsmodels": {
+      "available": true,
+      "version": "0.15.0",
+      "import_checked": false
+    }
+  },
+  "scgeo": {
+    "file": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/env_kang/lib/python3.11/site-packages/scgeo/__init__.py",
+    "version": "0.2.1",
+    "distribution_version": "0.2.1"
+  },
+  "source": {
+    "checkout": "/home/liuyuchen/Github/scgeo/results/regulatory_communication/reconciliation_closeout_v3/scgeo",
+    "expected_commit": "f2e33b6f399cb724b92c037a794bec272b80e0b6",
+    "verified": true,
+    "commit": "f2e33b6f399cb724b92c037a794bec272b80e0b6",
+    "dirty": false,
+    "installation": "installed_copy",
+    "package_files": 89,
+    "package_sha256": "86b2f3b69e639347467d6e49a8398b4666ff3601075161c62692b34e21d72ca8",
+    "mismatched_files": [],
+    "unexpected_files": []
+  },
+  "features": {
+    "sample_shift": true,
+    "representation_stability": true,
+    "local_geometry_stability": true,
+    "state_report": true,
+    "input_contract": true,
+    "plot_result": true
+  },
+  "anndata": {
+    "version": "0.12.19",
+    "sparse_and_obsm_probe": "passed"
+  },
+  "pip_check": {
+    "returncode": 0,
+    "output": "No broken requirements found.\nWARNING: The directory '/home/liuyuchen/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag."
+  },
+  "application": {
+    "source_commit": "67d561aaedaff84cc3f6f6d2f1e764f5b836f29e",
+    "script_sha256": "569bc35bdb715ddee7b9a192dac0d434ae3376ee5b93425817fb4275c1f18769",
+    "cellphonedb_version": "5.0.1"
+  }
+}
