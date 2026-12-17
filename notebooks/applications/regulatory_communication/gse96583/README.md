@@ -1,8 +1,14 @@
-# GSE96583 reconciliation
+# GSE96583 · Paired donor responses to IFN-β
 
-Use the [shared reconciliation guide](../../../../RECONCILIATION.md) for the new source notebook and versioned execution. The earlier results/review snapshot below is historical; its core pin and direction-dependent counts are not the corrected run.
+[Both studies](../README.md) · [Executed notebook](review_closeout_v3/application.executed.ipynb) · [Paired shifts](review_closeout_v3/figures/state_geometry.svg) · [Target expression](review_closeout_v3/figures/regulatory_programs.svg)
 
-# Public RNA regulatory and communication application
+The [corrected analysis](review_closeout_v3/integration_validation.json) retained 50 of 23,600 candidate contrasts after coverage checks. None had an eligible CellSign link to the selected STAT1 or NFKB1 programs. Pairing controls for donor identity. Sequencing pool remains confounded with condition.
+
+Use the [analysis record](../../../../RECONCILIATION_CLOSEOUT.md) and [replay commands](../../../../RECONCILIATION_CLOSEOUT_COMMANDS.md) for the corrected results. The [earlier comparison](../../../../RECONCILIATION.md) explains the changes to interaction direction and coverage.
+
+## Public RNA regulatory and communication application
+
+The following original setup and [historical results](RESULTS.md) document the earlier importer and its original thresholds.
 
 This is a bounded KUSANAGI application, separate from the frozen paper workflows.
 It connects measured state geometry, supplied regulatory priors and candidate

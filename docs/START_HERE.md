@@ -1,96 +1,97 @@
 # Start here
 
-This companion helps you move from the ScGeo paper to the workflow behind a
-result. Choose a path below according to what you want to do.
+[Repository home](../README.md) · [Public results](../notebooks/applications/results/README.md) · [Workflow catalog](DATASET_MAP.md) · [Paper results](RESULTS_OVERVIEW.md) · [Cite and reuse](PUBLICATION_GUIDE.md)
 
-[Repository home](../README.md) · [Workflow catalog](DATASET_MAP.md) ·
-[Results guide](RESULTS_OVERVIEW.md) · [Cite and reuse](PUBLICATION_GUIDE.md)
+## Read a figure before running code
+
+**How similar are the shifts associated with TNF and LPS?**
+In the [activated hematopoietic stem cell panel](../notebooks/applications/results/gse249479/figures/02_direction.svg),
+the shifts from the PBS reference measure 2.67 units for TNF and 2.83 for
+LPS. The angle between the two shifts is 58.8°.
+The arrows summarize pooled cell groups in a shared coordinate system.
+Biological replicate IDs were unavailable.
+
+Use the [results notebook](../notebooks/applications/results/gse249479/GSE249479_inflammation_results.ipynb)
+to check the numbers against the stored data. The [public galleries](../notebooks/applications/results/README.md)
+also cover mouse lung, hematopoietic recovery and two studies of
+[candidate cell communication](../notebooks/applications/results/README.md#regulatory-programs-and-candidate-communication).
+You can browse the figures on GitHub without installing ScGeo.
 
 ## Use ScGeo on your own data
 
-Start with the package [installation guide](https://github.com/liuifrec/scgeo/blob/main/docs/INSTALLATION.md)
-and [quick start](https://github.com/liuifrec/scgeo/blob/main/docs/QUICKSTART.md).
-They introduce the AnnData inputs, sample identifiers, analysis functions, and
-result tables. You can use the package without downloading the manuscript
-analysis data or cloning this companion.
-
-For a new study, choose the biological contrast, sample unit, state labels,
-and quantitative representations before interpreting the output. The
-[analysis-layer guide](https://github.com/liuifrec/scgeo/blob/main/docs/ANALYSIS_LAYERS.md)
-explains what each evidence layer measures.
+The [installation guide](https://github.com/liuifrec/scgeo/blob/main/docs/INSTALLATION.md)
+and [package quick start](https://github.com/liuifrec/scgeo/blob/main/docs/QUICKSTART.md)
+work independently of this repository. Before running a contrast, identify
+the reference condition, the independent biological samples and any pairing.
+Check how many samples contribute to each cell state. Choose a quantitative
+representation shared across conditions and reserve UMAP for display.
+The [analysis guide](https://github.com/liuifrec/scgeo/blob/main/docs/ANALYSIS_LAYERS.md)
+explains how to interpret displacement, uncertainty and representation sensitivity.
 
 ## Learn the released 0.2.0 API
 
-Before running a notebook, read [How the tutorial data are generated](SIMULATION_DESIGN.md): an illustrated explanation of planted geometric shifts, supplied velocity vectors, opposing local gene responses and uneven sample capture. It links to the exact source generators and distinguishes a controlled simulation from biological evidence.
+The [tutorial series](../notebooks/tutorials/v0.2.0/README.md) pins ScGeo 0.2.0.
+Lessons 00–10 use [simulated inputs](SIMULATION_DESIGN.md) and run independently.
+Lesson 11 optionally renders local public data with verified checksums.
 
-The [new notebook series](../notebooks/tutorials/v0.2.0/README.md) starts with the read-only input contract and sample-aware displacement, then builds representation and graph views, matched velocity fields, state associations, facets, the atlas, molecular explanations, sparse-state PAGA pies and the stored-evidence compass. The final lesson is optional public-data rendering. Use the separate tutorial environment; all synthetic lessons run without data downloads, and no frozen manuscript outputs are read.
-
-## Try the earlier conceptual report example
-
-The [synthetic report tutorial](../notebooks/tutorials/01_quickstart_perturbation_report.ipynb)
-creates its input at runtime. It demonstrates descriptive state-shift ranking,
-sample-level resampling, and export of a figure, source CSV, alt text, and
-metadata. Its calculations use NumPy and pandas; it is a conceptual report
-example rather than an API tutorial or a reproduction of the paper.
-
-In a fresh Python 3.12 environment:
+With Git and Python 3.12 on Linux or macOS, run the first two lessons in a
+separate environment. The [setup guide](../notebooks/tutorials/v0.2.0/README.md#install-in-a-separate-environment)
+also covers Windows and JupyterLab.
 
 ```bash
 git clone https://github.com/liuifrec/scgeo-notebooks.git
 cd scgeo-notebooks
-python -m pip install "scgeo[scanpy,notebook]==0.2.0"
-python -m ipykernel install --user --name scgeo-tutorial --display-name "ScGeo tutorial"
-python scripts/execute_revision_notebooks.py --notebook notebooks/tutorials/01_quickstart_perturbation_report.ipynb --kernel scgeo-tutorial --output-dir results/tutorial_quickstart --keep-executed
+python3.12 -m venv .venv-tutorials
+source .venv-tutorials/bin/activate
+python -m pip install -r environment/scgeo_v020_tutorials.txt
+python -m pip check
+python -m ipykernel install --sys-prefix --name scgeo-v020-tutorial --display-name "ScGeo 0.2.0 tutorials"
+python scripts/execute_scgeo_v020_tutorials.py --lesson 00 01 --kernel scgeo-v020-tutorial
 ```
 
-The selected tutorial needs no external dataset or frozen benchmark directory.
-The runner writes outputs beneath `results/tutorial_quickstart/`, including an
-executed copy under `executed_notebooks/`. The tracked notebook stays
-output-free. See [notebook architecture](THIN_NOTEBOOK_ARCHITECTURE.md) for the
-source/output convention.
+Open the executed copies under `results/scgeo_v020_tutorials/`. Compare the
+[input coverage](../notebooks/tutorials/v0.2.0/00_input_contract.ipynb) with the
+[sample centers](../notebooks/tutorials/v0.2.0/01_robust_shift_report.ipynb).
+Then try [signed gene contributions](../notebooks/tutorials/v0.2.0/08_shift_explanations.ipynb)
+or [sparse reference states](../notebooks/tutorials/v0.2.0/09_sparse_states.ipynb).
+
+<a name="try-a-small-report-example"></a>
+
+## Try the earlier conceptual report example
+
+The [synthetic report](../notebooks/tutorials/01_quickstart_perturbation_report.ipynb)
+uses NumPy, pandas and Matplotlib to demonstrate state ranking and sample
+resampling. Run it from the repository root in the tutorial environment above.
+
+```bash
+python scripts/execute_revision_notebooks.py \
+  --notebook notebooks/tutorials/01_quickstart_perturbation_report.ipynb \
+  --kernel scgeo-v020-tutorial --output-dir results/tutorial_quickstart --keep-executed
+```
+
+The runner saves the figure, source CSV, alt text, metadata and an executed
+copy under `results/tutorial_quickstart/`. The [source notebook stays unchanged](THIN_NOTEBOOK_ARCHITECTURE.md).
 
 ## Redraw existing result tables
 
-For the released plotting API, see [plotting workflows](PLOTTING_WORKFLOWS.md).
-It includes an executable renderer for existing CSVs and links to the [0.2.0 tutorials](../notebooks/tutorials/v0.2.0/README.md). The earlier 0.1.0 release does not include these plotting extensions.
+Use the [plotting guide](PLOTTING_WORKFLOWS.md) for the CSV renderer introduced
+after ScGeo 0.1.0. The [public application guide](../notebooks/applications/v0.2.0/README.md)
+lists the local inputs and source versions for regenerating the native figures.
 
 ## Read the published evidence
 
-Begin with the [results guide](RESULTS_OVERVIEW.md), then use the linked dataset
-README to find its ordered notebooks and underlying implementation. Read each
-result with its analysis unit and inference scope:
-
-| Evidence | Interpretation |
-|---|---|
-| Synthetic benchmark | Controlled method behavior under specified simulations |
-| GSE280305 | Original post-irradiation case study, with D8 as a post-exposure reference |
-| Public pancreatic development | Descriptive comparison with developmental dynamics |
-| GSE249479 human HSPC inflammation | Descriptive treatment geometry; valid biological-replicate identity is unavailable |
-| GSE211713 mouse-lung radiation | Replicate-aware, cross-sectional associations across independent mice |
-
-The evidence-ledger and figure-source locations are described in the results
-guide. Large generated artifacts are usually ignored by Git, so a source
-notebook may refer to files that must first be generated or recovered from the
-recorded analysis environment.
+The [paper results guide](RESULTS_OVERVIEW.md) connects claims to datasets,
+evidence ledgers and figure sources. The [workflow catalog](DATASET_MAP.md)
+separates the paper analyses from later applications of the same datasets.
 
 ## Reproduce a dataset or rebuild a figure
 
-1. Choose a workflow from the [dataset map](DATASET_MAP.md).
-2. Read its folder README and identify the required raw/processed inputs.
-3. Follow the [reproducibility guide](REPRODUCIBILITY_GUIDE.md) for checkpoints,
-   environments, checksums, and path configuration.
-4. Run the numbered stages through the matching executor; inspect each
-   stage's metadata before moving to the next.
-5. For figure assembly, use the recorded numerical inputs and verify their
-   checksums before regenerating presentation outputs.
-
-Full manuscript workflows require the recorded data, package environment, and
-sometimes workstation paths. A current pip installation is a learning and
-new-analysis route; it does not by itself reproduce the frozen manuscript.
+1. Find the dataset and its first notebook in the [workflow catalog](DATASET_MAP.md#workflow-entry-points).
+2. Match both repository revisions, inputs, checksums and environments using the [reproducibility guide](REPRODUCIBILITY_GUIDE.md). Some stages require external files or workstation paths.
+3. Run the numbered stages in order. Check each execution report and the numerical source tables before assembling a figure.
 
 ## Cite or adapt a workflow
 
-Use the [citation and reuse guide](PUBLICATION_GUIDE.md) for the paper citation,
-reference-manager downloads, and the information to record in your Methods.
-When adapting a workflow, identify changed parameters or preprocessing steps
-and describe the resulting analysis as your adaptation.
+Use the [citation and reuse guide](PUBLICATION_GUIDE.md) for citation files and
+Methods reporting. Record the dataset, both commits and any changes to the
+sample design, preprocessing or parameter settings.

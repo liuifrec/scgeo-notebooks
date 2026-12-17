@@ -1,18 +1,21 @@
-# Shared regulatory/communication applications
-
-The [bounded closeout](../../../RECONCILIATION_CLOSEOUT.md) is the current local
-review candidate. It fixes the independently reproduced contracts and strict
-mouse detection boundary, with new executions, preserved historical snapshots
-and a quantified mouse sensitivity comparison. Remote CI is still pending.
-
-See the [local reconciliation guide](../../../RECONCILIATION.md) for both applications, shared contracts, exact local-wheel installation and limitations.
-
-- [GSE96583 paired biological donors](gse96583/application.ipynb)
-- [GSE211713 independent mice](01_gse211713_regulatory_communication.ipynb)
-
-The original mouse application guide follows as historical context. Its published core pin identifies the original run, not the local reconciled candidate.
-
 # Regulatory programs and candidate communication
+
+[Workflow home](../../../README.md) · [Public figures](../results/README.md#regulatory-programs-and-candidate-communication) · [Design and inputs](../../../docs/DATASET_MAP.md) · [ScGeo API](https://github.com/liuifrec/scgeo/blob/main/docs/COMMUNICATION.md)
+
+## Compare the two studies
+
+| Study | Sampling design | Source and results |
+| --- | --- | --- |
+| GSE96583 · human peripheral blood | Eight paired donors. Each condition used a separate sequencing pool. | [Source](gse96583/application.ipynb) · [Executed notebook](gse96583/review_closeout_v3/application.executed.ipynb) · [Coverage](gse96583/review_closeout_v3/integration_validation.json) |
+| GSE211713 · mouse lung | Five controls and four independent mice sampled late after irradiation. | [Source](01_gse211713_regulatory_communication.ipynb) · [Executed notebook](../results/gse211713/communication_closeout_v3/application.executed.ipynb) · [Summary](../results/gse211713/communication_closeout_v3/analysis_summary.json) |
+
+Trace each result from a biological sample to an ordered pair of cell populations, then to the ligand and receptor. The receiver program describes target RNA expression. The evidence cannot establish that a receptor was activated.
+
+Use the [execution record](../../../RECONCILIATION_CLOSEOUT.md) for the corrected results and the [replay instructions](../../../RECONCILIATION_CLOSEOUT_COMMANDS.md) for retained inputs. These runs require the ScGeo [development source](https://github.com/liuifrec/scgeo/blob/main/docs/INSTALLATION.md#development-installation). The [earlier comparison](../../../RECONCILIATION.md) documents how the two workflows were aligned.
+
+## Original mouse workflow
+
+The guide below preserves the original source pin and commands. For the corrected detection threshold and updated mouse preparation, use the executed notebook above.
 
 This application links observed cell-state geometry, supplied receiver programs,
 and candidate incoming interactions in **GSE211713**, a public whole-lung
