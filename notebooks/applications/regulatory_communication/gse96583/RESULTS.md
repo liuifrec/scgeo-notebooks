@@ -1,5 +1,7 @@
 # Review of the public RNA application
 
+> **Historical analysis.** The counts below belong to the original importer. For the corrected candidate set, see the [executed notebook](review_closeout_v3/application.executed.ipynb), [coverage counts](review_closeout_v3/integration_validation.json) and [comparison of versions](../../../../RECONCILIATION_CLOSEOUT.md).
+
 This review accompanies the isolated regulatory-communication feature branch.
 The exact executed result and machine-readable validation report are generated
 by the [source notebook](application.ipynb), using the
